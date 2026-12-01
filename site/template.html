@@ -102,7 +102,7 @@
   }
 
   * { box-sizing: border-box; }
-  body { background: var(--bg); color: var(--ink); font: 400 15.5px/1.55 var(--body); padding-inline: 16px; padding-block: 0 56px; }
+  body { background: var(--bg); color: var(--ink); font: 400 15.5px/1.55 var(--body); padding-inline: 16px; padding-block: 0 calc(80px + env(safe-area-inset-bottom, 0px)); }
   .wrap { max-width: 1000px; margin: 0 auto; }
   /* flow-root: the phone header's compensating margin must not collapse into the page's first margin */
   body > .wrap { display: flow-root; }
@@ -170,6 +170,22 @@
   .va-toast { position: fixed; z-index: 60; left: 50%; bottom: max(16px, env(safe-area-inset-bottom, 0px)); transform: translateX(-50%); display: flex; align-items: center; gap: 12px; max-width: calc(100vw - 32px);
     background: var(--board); color: var(--on-board); border: 2px solid var(--edge); border-radius: 999px; box-shadow: 3px 3px 0 var(--drop); padding: 8px 8px 8px 16px; font: 600 14px/1.2 var(--body); }
   .va-toast[hidden] { display: none; }
+
+  /* ---------- back to top: a cobalt sticker in the bottom-right corner ----------
+     Shows once you're well down a long page; one tap scrolls home. Sits under the toast (z 60)
+     so a toast on a narrow phone covers it instead of the other way round. */
+  .to-top { position: fixed; z-index: 50; right: max(16px, env(safe-area-inset-right, 0px)); bottom: max(16px, env(safe-area-inset-bottom, 0px));
+    display: grid; place-items: center; width: 48px; height: 48px; padding: 0; cursor: pointer;
+    color: var(--on-accent); background: var(--accent); border: 2px solid var(--edge); border-radius: 999px; box-shadow: 3px 3px 0 var(--drop); }
+  .to-top svg { width: 22px; height: 22px; }
+  .to-top:hover { transform: translate(-1px, -1px); box-shadow: 4px 4px 0 var(--drop); }
+  .to-top:active { transform: translate(2px, 2px); box-shadow: 1px 1px 0 var(--drop); }
+  .to-top[hidden] { display: none; }
+  @media (prefers-reduced-motion: no-preference) {
+    .to-top { transition: transform 0.12s ease, box-shadow 0.12s ease; animation: to-top-in 0.18s ease-out; }
+    @keyframes to-top-in { from { opacity: 0; transform: translateY(8px); } }
+  }
+  @media print { .to-top { display: none !important; } }
   .va-toast button { cursor: pointer; font: 800 13px/1 var(--body); color: var(--on-pop); background: var(--lime); border: 2px solid var(--edge); border-radius: 999px; padding: 6px 12px; }
 
   /* ---------- phone header: two rows at the top, one slim bar once you scroll ----------
@@ -1970,6 +1986,7 @@ __BTS_CSS__
   <main id="main" tabindex="-1"></main>
   <footer id="footer"></footer>
 </div>
+<button type="button" class="to-top" id="to-top" aria-label="Back to top" title="Back to top" hidden><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7"/></svg></button>
 
 __BTS_SPRITE__<template id="bts-tpl">__BTS_PAGE__</template>
 
@@ -4959,6 +4976,28 @@ __LIVE_JS__
     if (window.ResizeObserver) new ResizeObserver(sync).observe(document.getElementById('site-head'));
     if (document.fonts && document.fonts.ready) document.fonts.ready.then(() => { siteHead.measure(); sync(); });
     return { sync };
+  })();
+
+  /* ---------- back to top ----------
+     The body's bottom padding (80px) keeps it off the footer.
+     Appears past about a screen and a half of scroll, so short pages never show it. A tap scrolls
+     home (instantly under reduced motion) and hands focus back to the top of the page, so a
+     keyboard user doesn't stay parked on a button that just disappeared. */
+  (() => {
+    const btn = document.getElementById('to-top');
+    if (!btn) return;
+    const sync = () => {
+      const hide = window.scrollY < Math.max(600, window.innerHeight * 1.5);
+      if (hide && document.activeElement === btn) $('#main').focus({ preventScroll: true });
+      btn.hidden = hide;
+    };
+    window.addEventListener('scroll', sync, { passive: true });
+    window.addEventListener('resize', sync);
+    btn.addEventListener('click', () => {
+      window.scrollTo({ top: 0, behavior: noMotion() ? 'auto' : 'smooth' });
+      $('#main').focus({ preventScroll: true });
+    });
+    sync();
   })();
 
 __BTS_JS__
