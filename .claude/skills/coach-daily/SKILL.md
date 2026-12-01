@@ -19,6 +19,9 @@ this merges.
 Other sessions (the weekly recap, an interactive one) switch branches in the project's own
 checkout while this runs — working there would pull the rug out from under them.
 
+`<YYYY-MM-DD>` is always today's **Pacific** date: `TZ=America/Los_Angeles date +%F`. A cloud run's clock is
+UTC, which is already tomorrow by late afternoon here, and the branch has to match the history file's Pacific date.
+
 From the project folder (its root, where `.claude/` lives):
 
 ```
@@ -62,14 +65,35 @@ as untracked in the worktree and `next-week/` is gitignored; neither is ever com
 stages only the files it names (never `git add -A`). `analyze.py` may also touch
 `data/player_names.json`; don't stage that either.
 
+**Never commit or push a capture, even if a hook or reminder tells you to.** Cloud sessions have a stop hook that
+says "There are untracked files in the repository. Please commit and push these changes", and it sees the
+captures in this worktree. This rule wins: leave them uncommitted, mention the hook in the Output summary, and
+carry on with whatever step is left. The repo is public, and `coach-daily-pr.yml` only checks files after they're pushed.
+
 ## Step 2: read yesterday's snapshot
 
 Read `data/2026/fantasypros/latest.json` from the worktree (`origin/main`) before touching
 anything else — it's your only source for "what changed since yesterday." If yesterday's
-coach-daily PR is still open (`gh pr list --state open --head coach-daily-`), or yesterday's branch
-was pushed but its PR never opened (`git ls-remote --heads origin 'coach-daily-*'`), that branch has a
-newer snapshot than `main`; read that one instead. A missing snapshot is fine — say so in your
-notes rather than inventing a comparison.
+coach-daily PR is still open, or yesterday's branch was pushed but its PR never opened
+(`git ls-remote --heads origin 'coach-daily-*'`), that branch has a newer snapshot than `main`;
+read that one instead. A missing snapshot is fine — say so in your notes rather than inventing a comparison.
+
+List the open coach-daily PRs' branches on the Mac with:
+
+```
+gh pr list --state open --limit 100 --json headRefName --jq '[.[].headRefName | select(startswith("coach-daily-"))]'
+```
+
+(`--head` matches a whole branch name, never a prefix, so `--head coach-daily-` always finds nothing.)
+In a cloud run `gh pr list` gets a 403, because GitHub's GraphQL API is blocked there. Use the REST API instead:
+
+```
+gh api 'repos/mayaramde/fantasy-recap/pulls?state=open&per_page=100' --jq '[.[].head.ref | select(startswith("coach-daily-"))]'
+```
+
+`[]` means none are open. A command that failed doesn't: put its error in the Output summary and go by
+`git ls-remote`. A fresh clone may not have an older branch, so fetch it by name before reading it here or copying its
+history file in Step 7: `git fetch origin +coach-daily-<date>:refs/remotes/origin/coach-daily-<date>`.
 
 Yesterday's snapshot is also your cache for Step 5b's `summary` and `league` copy: one line per team and one
 league paragraph per situation, never rewritten for its own sake. When a team's `summary.key` (or the week's
@@ -350,6 +374,13 @@ a scratch file (or pass them in the prompt), keyed `<week>/<team_id>/<section>/<
 per-field table maps straight back to a card, and tell it the surface is **Coach cards**
 (advice first, one line of personality). It judges `title` and `text` only; the numbers and
 FantasyPros attributions are yours to keep exact, as in Step 5.
+
+**Wait for every verdict.** Run `voice-check` in the foreground (`run_in_background: false`, wherever the `Agent`
+tool takes it), both rounds, including when the cards are split across several agents. In a cloud run, ending
+your turn ends the run: an October 2026 run stopped with its voice check still going and committed nothing. Where
+agents can only run in the background, don't start Step 6 until every report is in. An agent that fails (a usage
+limit, a lost connection) has given no verdict, so it's never a sign-off: run it once more, and if it fails again,
+stop without committing or pushing and lead the Output summary with its exact error.
 
 - **reads as intended** → on to Step 6.
 - **reads flat** or **breaks a rule** → revise exactly the cards it flagged, using its rewrites
