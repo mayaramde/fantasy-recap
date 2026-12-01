@@ -55,7 +55,7 @@ Before anything else, sort the request:
    - **Present, `status: "draft"`** → a revision. If the request implies the underlying data might have changed (re-capture explicitly asked for, or the data looks stale), go to Phase 1 first; otherwise skip straight to Phase 2 (recap-write) with the existing draft as input.
    - **Present, `status: "published"`** → nothing left to draft or revise. A request to "redo" a published week is unusual — confirm with the user what they actually want (a correction PR is different from a normal draft cycle) rather than assuming.
 3. A request to **publish, approve, or ship** → Phase 3 (recap-ship) directly, using whatever draft already exists. If no draft exists yet, say so — there's nothing to ship.
-4. A request about **coach cards, waiver ideas, trade ideas, or "run coach-daily"** → Phase 4 (`coach-daily`), independent of the recap pipeline above.
+4. A request about **coach cards, waiver ideas, or "run coach-daily"** → Phase 4 (`coach-daily`), independent of the recap pipeline above. For **trade ideas**, say that `coach-daily` no longer makes them (the 2026 trade deadline is Dec 2).
 
 ### Phase 1: capture — runs `recap-capture`
 

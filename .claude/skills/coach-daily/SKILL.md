@@ -1,6 +1,6 @@
 ---
 name: coach-daily
-description: Writes the day's Coach cards for all 8 rosters, voice-checked: this week's advice for every computed card on the Coach page (swaps, injuries, byes, empty slots) plus FantasyPros-sourced start/sit and waiver ideas, trades evaluated for both teams by scripts/trade_eval.py, and injury/news deltas, and writes data/<season>/fantasypros/latest.json (plus a dated copy under fantasypros/history/), then commits it and pushes its coach-daily-<date> branch; the coach-daily-pr workflow opens the auto-merging PR. Invoked by fantasy-orchestrator for "run/update/refresh coach cards", "waiver ideas", "trade ideas", "what changed in the injury report". Independent of recap production — never touches a recap or commits any data/<season>/week-NN/ file (it captures the live week into its worktree when missing, uncommitted).
+description: Writes the day's Coach cards for all 8 rosters, voice-checked: this week's advice for every computed card on the Coach page (swaps, injuries, byes, empty slots) plus FantasyPros-sourced start/sit and waiver ideas and injury/news deltas (no trade ideas), and writes data/<season>/fantasypros/latest.json (plus a dated copy under fantasypros/history/), then commits it and pushes its coach-daily-<date> branch; the coach-daily-pr workflow opens the auto-merging PR. Invoked by fantasy-orchestrator for "run/update/refresh coach cards", "waiver ideas", "what changed in the injury report". Independent of recap production — never touches a recap or commits any data/<season>/week-NN/ file (it captures the live week into its worktree when missing, uncommitted).
 model: inherit
 ---
 
@@ -13,6 +13,12 @@ which of your cards to show and when. Data only otherwise: this skill
 never deploys, never touches a recap, and never commits any
 `data/<season>/week-NN/` file; the next live-update run picks up whatever
 this merges.
+
+**No trades.** The 2026 trade deadline is Dec 2, so this skill no longer looks for, scores or suggests trades: no
+rest-of-season projections for them, no `scripts/trade_eval.py`, no `kind: "trade"` cards, and no trade hints ("he's
+trade material", "shop him") in any copy, including copy carried forward from yesterday. Mentioning a trade that
+already happened is fine. If the prompt that invoked you asks for trades, it predates this; skip that part. The
+script and the site's trade code are still in the repo, and the old Step 5a is in git history, for next season.
 
 ## Step 1: work in your own worktree, never the project checkout
 
@@ -100,30 +106,18 @@ league paragraph per situation, never rewritten for its own sake. When a team's 
 `league.key`) in yesterday's file equals the key the brief prints today, carry that entry forward unchanged
 instead of writing it again. Write fresh copy only for a key that changed or a team that had none. A changed key
 means the situation moved (a swap made, a new injury), and a line about the old one would now be wrong.
-The one exception: if any carried-forward line suggests a trade, rewrite it even though its key is unchanged (a key
-doesn't know about the trade deadline).
+The one exception: if any carried-forward line suggests a trade, rewrite it even though its key is unchanged.
 
 ## Step 3: work out which week(s) to write cards for
 
 The current live week (the highest week in `data/2026/week-NN/facts.json` whose
 `recaps/2026/week-NN.json` has no *published* status yet), and, if `data/2026/next-week/espn.json`
 exists and its `week` is exactly one more than the live week, that week too — a full week of
-lead time is exactly when start/sit, waiver and (until the deadline) trade ideas matter most, so don't skip it just
+lead time is exactly when start/sit and waiver ideas matter most, so don't skip it just
 because the live week already got cards. If there's still no live week after Step 1's capture (the week's recap is already published, or ESPN had
 no new week), there are no week cards to write, but the season audit (Step 5b) still gets written every
 run. Say which of those it was at the top of the Output summary, so an audit-only day is never silent. If every week through 17 already has a
 published recap, the season's over: stop and say so.
-
-**Trades have a deadline.** From the worktree, check whether it has passed (it reads `league.json`'s `trade_deadline`):
-
-```
-python3 -c "import sys; sys.path.insert(0, 'site'); import build; print(build.past_trade_deadline())"
-```
-
-`True` means trades are **closed** for the rest of the season: skip Step 4's rest-of-season projections and all
-of Step 5a (no `trade_eval.py`, no trade cards), never suggest a trade anywhere, and say "trades closed" in the
-Output summary. Waiver ideas carry on as usual. If the command fails, treat trades as closed and report the error.
-Run it again right before Step 6: if the deadline passed during the run, drop every trade card.
 
 ## Step 4: pull FantasyPros data (free tier only)
 
@@ -131,7 +125,7 @@ First prove the connection: call `get_leagues` (sport `nfl`) and check that one 
 `league.json`'s `fantasypros_league_key`. Record the outcome for Step 6's `fantasypros` field. If the
 FantasyPros tools aren't available to this run, the call errors, or no league matches (or `get_leagues` lists it under `locked_leagues`), record
 `reached: false` with the exact error, skip the rest of this step, and carry on ESPN-only
-(`advice_cards` and `roster_ideas` stay empty (Steps 5 and 5a's FantasyPros-sourced cards and trades are skipped too; 5b and the audit still run from the ESPN brief), since nothing may be sourced from FantasyPros without a
+(`advice_cards` and `roster_ideas` stay empty (Step 5's FantasyPros-sourced cards are skipped too; 5b and the audit still run from the ESPN brief), since nothing may be sourced from FantasyPros without a
 tool call that returned it). Lead the Output summary with that failure; it must never read like a
 normal run. Don't use a premium-gated tool as the probe.
 
@@ -140,19 +134,13 @@ every call (never hardcode it): `get_projections` (weekly, target week, PPR), `i
 for rostered players and any candidate you're considering, `get_ecr` (ROS, PPR) for the
 relevant positions, `get_player_ownership` (confirm a pickup is actually unowned in *this*
 league), `get_leaders` (recent weeks, for real recent form over preseason rank), and
-`get_roster(all_teams=true)` to see all 8 rosters at once. For trades (Step 5a), and only while Step 3 says
-they're open, also `get_projections(projection_type="ros")` for each of QB, RB, WR, TE, K and DST with a `limit` big
-enough to cover every rostered player (200 does it): save the six responses, as returned, to one
-JSON list in the worktree's scratch space (not the repo), e.g. `../coach-daily-<date>.scratch/ros.json`.
+`get_roster(all_teams=true)` to see all 8 rosters at once.
 
 If `waiver_finder`/`trade_finder`/`trade_analyzer` return `status: "premium_required"`, don't
-retry them — building the idea yourself from the free tools above (and `scripts/trade_eval.py`
-for trades) is the point of this skill.
+retry them. Building waiver ideas yourself from the free tools above is the point of this skill, and
+the trade tools aren't needed at all.
 - Waiver Finder's upsell has already been shown to Maya — don't repeat it.
-- Trade Finder's disclosure **hasn't** been shown yet. If a call surfaces a
-  `required_user_disclosure` for it, relay it once, in this run's final summary, and persist
-  `trade_finder_disclosure_shown: true` in Step 6's file — check that flag before ever
-  showing it again.
+- Don't call the trade tools. Carry yesterday's `trade_finder_disclosure_shown` forward unchanged in Step 6's file.
 
 ## Step 4a: season stats for the matchup page's Key stats tiles
 
@@ -182,20 +170,19 @@ repo), e.g. `../coach-daily-<date>.scratch/matchups.json`. A team on a bye comes
 
 ## Step 5: do the actual roster analysis
 
-If Step 4 recorded `reached: false`, skip this step's FantasyPros-sourced cards and Step 5a's trades
+If Step 4 recorded `reached: false`, skip this step's FantasyPros-sourced cards
 entirely; Steps 5b and 5c and the audit still run from the ESPN brief.
 
 For each of the 8 teams (in `league.json` order): compare its position counts and bench depth
 against the rest of the league (from `get_roster(all_teams=true)`); cross-reference ECR,
 ownership, and recent performance for unowned adds tied to a *real* roster gap (a thin
-position, an injured starter with no backup, an RB1 with no handcuff rostered); trades are
-Step 5a's. This is judgment, not a formula: decide what's actually worth a manager's attention,
+position, an injured starter with no backup, an RB1 with no handcuff rostered). This is judgment, not a formula: decide what's actually worth a manager's attention,
 the way you would if she asked directly. An empty list for a team with no real gap is the right
 answer, not a stretch to fill one in.
 
 The brief (Step 5b) names each team's `weak_spot`: her lowest-ranked lineup group in today's lineup (each starter's average over the last three weeks). When a
-real waiver option (or trade, while they're open) exists at that group, prefer it, and set `pos` (`QB`, `RB`, `WR`, `TE`,
-`FLEX`, `DST` or `K`) on every waiver and trade card; the team profile puts a "fills your weak spot"
+real waiver option exists at that group, prefer it, and set `pos` (`QB`, `RB`, `WR`, `TE`,
+`FLEX`, `DST` or `K`) on every waiver card; the team profile puts a "fills your weak spot"
 sticker on the ones that match. Never invent an option to fill a weak spot.
 
 Write the cards in the site's voice (CLAUDE.md's Voice section: roast decisions, never people;
@@ -206,19 +193,13 @@ explain jargon in passing). Every card is `{kind, level, title, stat, text}`:
   agreement or disagreement with it — just state what FantasyPros' numbers say.
 - `kind: "waiver"` — an unowned player (confirmed via `get_player_ownership`) worth a claim,
   tied to a real gap on that specific roster.
-- `kind: "trade"` — an evaluated trade proposal from Step 5a, and only one that
-  `scripts/trade_eval.py` passed. Never a trade idea without its `trade` block: the site drops
-  those. **A trade card is the only place to suggest a trade, even before the deadline.** The site
-  hides trade cards once it passes but can't take a trade hint ("he's trade material", "shop him")
-  out of a `summary`, coach card, `league` paragraph, audit entry, or any other card. Mentioning a
-  trade that already happened is fine.
 - `kind: "fp_news"` / `"fp_back"` — a real day-over-day change in a rostered player's
   FantasyPros injury/news status since yesterday's snapshot (mirror the "that's new since Week
   N" pattern `site/build.py`'s `team_advice` already uses for ESPN's own injury field, but
   sourced from FantasyPros, across the league — not just each team's own roster where ESPN's
   field already covers it).
 
-Put `consensus`/`fp_news`/`fp_back` cards in `advice_cards`; put `waiver`/`trade` cards in
+Put `consensus`/`fp_news`/`fp_back` cards in `advice_cards`; put `waiver` cards in
 `roster_ideas`. **Every card whose text uses a FantasyPros number or claim must say so
 explicitly** ("FantasyPros' expert consensus has...", "nobody in the league owns him, per
 FantasyPros' ownership numbers") — never state a FantasyPros claim as if it were ESPN's, and
@@ -243,89 +224,6 @@ calibration recaps are for recap copy. The short version:
 - Check the FantasyPros attribution is still there **after** you punch up a line for humor —
   it's the single easiest thing to lose when reaching for a sharper joke, and it's a hard rule,
   not a style call.
-
-## Step 5a: find, evaluate and propose trades
-
-Skip this whole step once the trade deadline has passed (Step 3).
-
-The method is the trade-analyzer plugin's (`trade-finder`, `trade-evaluation`), adapted to a
-page the whole league reads. `scripts/trade_eval.py` does the evaluating; you do the finding
-and the writing. A trade card means "we scored this for both of you and it's good for both of
-you", so nothing ships that the script didn't pass.
-
-**Ground rules.** Every proposal follows all twelve. The script enforces the ones marked (s);
-the rest are yours.
-
-1. (s) **Both teams benefit.** Each side's best starting lineup gains at least about a point a
-   week (blended, rule 3). A trade that only helps the proposer is not a proposal.
-2. (s) **Not this week's opponents.** Partners she isn't playing this week rank first. A trade
-   with this week's opponent counts as a rival trade (rule 4) and is flagged "you play her this week".
-3. (s) **The next three to four weeks, not just this one.** Gains are scored week by week over
-   the next four (byes at zero) and over the rest of the season, the near term counted double,
-   the way a bubble team has to think. A deal that wins the season but loses the next four
-   weeks fails.
-4. (s) **Don't arm a rival.** A rival is this week's or next week's opponent, or a team as
-   unsure of the playoffs as she is (both somewhere between 10% and 90%). A rival may not gain
-   more from the deal, playoff plus title odds, than the proposer does.
-5. (s) **The odds go up.** The proposer's playoff or title odds rise; the partner's fall in
-   neither. Both rising ranks first.
-6. (s) **Fair-looking, never a fleece.** The two sides' rest-of-season value lands within 15%
-   of each other. The plugin's lowball "anchor" opener doesn't apply here: the partner reads the
-   same card, and most of this league is in its first season.
-7. (s, plus you) **No injury gambles.** Nobody OUT, on IR or suspended changes hands (the
-   script). And no trade whose case rests on an injury or a return date unless FantasyPros'
-   `injury_status` and ESPN's own designation agree (you).
-8. (s) **Count the roster cost.** A startable bench player keeps about a quarter of his value
-   as injury and bye cover, and a 2-for-1 that pushes a team over the roster limit costs her the
-   player she'd have to cut.
-9. (s, plus you) **Keep it simple.** 1-for-1 or 2-for-1 only (the script); at most one trade
-   card per team per day, and at most one per pair of teams (you).
-10. (s) **Respect the clock.** Nothing once ESPN's trade deadline has passed (`league.json`'s
-    `trade_deadline`, Dec 2 at 9am Eastern this season) or the regular season is over. The site
-    also hides every trade card from that moment, even one written that morning.
-11. **Stale cards disappear.** `site/build.py` drops a trade card as soon as a player in it
-    changes rosters or is ruled out, and this skill re-runs the whole evaluation every morning.
-12. (you) **Honest about both sides.** Each card says what the partner gets out of it too. If
-    she gains more per week than the proposer, say so; that's what a fair trade looks like.
-
-**Finding.** Two sources, both scored the same way:
-
-- `python3 scripts/trade_eval.py --ros <ros file> --scan` scores every 1-for-1 and 2-for-1 in
-  the league and prints up to three passing trades per team, best first. Use `--sims 4000` (the
-  default); `--byes '{"<abbr>": week}'` only if ESPN's scoreboard can't be reached.
-- Your own ideas, from the plugin's finder logic: each team's surplus against its starting slots
-  (weight running backs above receivers, since waivers refill receivers and not backs), and
-  mispriced players from `get_leaders` and ECR (buy: a top-15 share of targets or carries with a
-  points rank outside the top 30; sell: touchdowns running well ahead of the volume). Write them
-  as `[{"team_id", "partner_id", "give": [ESPN ids], "get": [ESPN ids]}]` and run
-  `trade_eval.py --ros <ros file> --proposals <file>`. `team_id` is the proposer.
-
-Check the output's header before trusting a result that leans on it: `no_fantasypros_projection`
-(players scored on ESPN's weekly number instead), `byes_known_for_weeks`, and
-`opponents_known_for_weeks` (rules 2 and 4 can only see opponents for the weeks listed; with this
-week or next missing, check ESPN's schedule yourself before shipping a trade between those two
-teams). `scored_from_week` is one past `week` once this week's games have started.
-
-**Choosing.** Of the passing trades (`"pass": true`), pick at most one per team (rule 9),
-preferring ones that fill her `weak_spot`, never a pair twice, and never one you couldn't
-explain to her in two sentences. If a trade passes for both teams as proposer, it may go on
-both pages, each from her own side. None passing is a normal day: no trade card.
-
-**Writing the card.** `kind: "trade"`, `pos` (the position she receives), `level: "watch"`
-(`"info"` when it's a rival trade), and a `trade` block copied from the script's result
-without changing a number: `partner_id`, `give` and `get` (each `{id, name, pos}`), `you` and
-`them` (each `{near, playoff, title}`), `week` and `flags`. The page prints those numbers itself, so the
-`title` and `text` carry none (no decimals, no `%`, same rule as Step 5b). The `title` is the
-offer ("Offer DeVonta Smith to Amie for D'Andre Swift"). The `text` leads with why it works for
-both rosters in plain words, gives the one-line pitch she could send ("you're deep at running
-back and thin at receiver"), and names a fallback version if there's a sensible one. Then one
-line of personality, at most, aimed at the rosters, the projections or the fantasy gods, never
-at either manager: the partner reads this card too. No fleece words ("steal", "fleece", "buy low
-from her", "sell her on"); they break rule 6's spirit in front of the person they describe. The
-`stat` pill is short, number-free, and says something true of *this* trade that isn't true of
-every one: "both odds go up" when both sides' playoff odds rise, "a straight 1-for-1" for a
-1-for-1. Never "both lineups improve": every card clears that bar. Credit FantasyPros for its
-projections.
 
 ## Step 5b: write this week's advice for the computed cards
 
@@ -407,7 +305,7 @@ stop without committing or pushing and lead the Output summary with its exact er
   overall verdict, and treat a problem it reports across several cards as a flag on each card it names.
 - **A card reads flat** → use `voice-check`'s rewrite **word for word**, but only if it keeps every fact,
   name, number and "per FantasyPros" attribution, adds no new claim, follows Step 5b's limits (a
-  `summary` is 110 characters at most), suggests no trade outside a trade card, and doesn't repeat another
+  `summary` is 110 characters at most), suggests no trade, and doesn't repeat another
   card's joke or phrasing. If it fails any of those, or there's no rewrite, drop the card. Don't fix the rewrite.
 - **A card breaks a rule** → drop it, even if there's a rewrite.
 - Dropping is safe: a dropped Step 5b entry (card, `summary`, `league` or audit) just leaves the site on its
@@ -424,7 +322,7 @@ under `history/`, which is the record a later reflection reads):
 {
   "generated_at": "<ISO-8601 UTC timestamp for right now>",
   "league_key": "<league.json's fantasypros_league_key>",
-  "trade_finder_disclosure_shown": <yesterday's value, or true if you relayed it this run>,
+  "trade_finder_disclosure_shown": <yesterday's value>,
   "fantasypros": {"reached": true, "checked_at": "<ISO-8601 UTC time of Step 4's get_leagues call>"},
   "weeks": {
     "<week number>": {
@@ -479,9 +377,8 @@ One top-level entry under `weeks` for each week you wrote cards for (Step 3), ea
 team entry for every `team_id` in `league.json` (all 8), even when both lists are empty.
 `coach_cards` and `summary` come from Step 5b; leave them out for a week the brief didn't cover. `league` (one per
 week, not per team) comes from Step 5b too; a missing or stale one just means the page words the paragraph itself.
-`audit` (top level, one entry per team) also comes from Step 5b; waiver and trade cards in
-`roster_ideas` carry `pos` (Step 5), and trade cards their `trade` block (Step 5a). A trade isn't
-tied to one week, so put it in `roster_ideas` under every week you write.
+`audit` (top level, one entry per team) also comes from Step 5b; waiver cards in `roster_ideas` carry
+`pos` (Step 5).
 
 ## Step 7: build, check, commit, push the branch
 
@@ -524,7 +421,6 @@ tied to one week, so put it in `roster_ideas` under every week you write.
 
 ## Output
 
-A short summary, opening with "FantasyPros reached" or the reason it wasn't: the branch you pushed (the `coach-daily-pr` workflow opens its PR; if it fails it opens a `coach-daily-pr failing` issue), which teams got a new waiver idea or
-an evaluated trade today (and how many trades the scan passed league-wide, or "trades closed" after the deadline), any FantasyPros injury/news changes worth knowing about, any card Step 5c dropped
-or swapped for `voice-check`'s rewrite (and why), any rostered player Step 6's stats script could not pair (or that Step 4a was skipped), whether Step 7's history copy was written, and — only the first time
-it comes up — Trade Finder's premium disclosure.
+A short summary, opening with "FantasyPros reached" or the reason it wasn't: the branch you pushed (the `coach-daily-pr` workflow opens its PR; if it fails it opens a `coach-daily-pr failing` issue), which teams got a new waiver idea
+today, any FantasyPros injury/news changes worth knowing about, any card Step 5c dropped
+or swapped for `voice-check`'s rewrite (and why), any rostered player Step 6's stats script could not pair (or that Step 4a was skipped), and whether Step 7's history copy was written.

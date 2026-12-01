@@ -47,11 +47,13 @@ ESPN's league settings, mirrored in `league.json` (the source of truth; edit it,
   there. Maya approves the preview before `recap-ship` publishes and opens the `Publish week NN recap` PR — merging
   that PR is what triggers the push-deploy above.
 - **`fantasy-coach-daily`** runs once a day: invokes `coach-daily`, which writes FantasyPros-sourced Coach cards
-  (start/sit, waiver ideas, evaluated trades, injury/news changes since yesterday) to `data/2026/fantasypros/latest.json`
+  (start/sit, waiver ideas, injury/news changes since yesterday) to `data/2026/fantasypros/latest.json`
   and archives a dated copy as `history/<date>.json` (plus a compact `history/index.json`), then commits and pushes a
   `coach-daily-<date>` branch. That push is all it does on GitHub: **`coach-daily-pr.yml`** (GitHub Actions) checks the
   branch changes only those snapshot files, re-runs `check.py`, opens the PR with auto-merge, and closes older
-  coach-daily PRs. A branch with no history copy still ships its cards, but gets a `coach-daily history copy
+  coach-daily PRs. Copy gets one `voice-check` round: a flat card takes the checker's rewrite word for word (if its facts
+  hold) or is dropped, and a rule break is always dropped. It makes no trade ideas (removed Dec 2026, at the trade
+  deadline). A branch with no history copy still ships its cards, but gets a `coach-daily history copy
   missing` issue so the archive can't silently stop again. Likewise it asks ESPN which week is live and opens a
   `coach-daily wrote no live-week cards` issue when that week has no published recap and the snapshot has nothing for it (Nov 9-11 2026 shipped none). It uses the `COACH_DAILY_PR_TOKEN` secret, not the built-in token, so `checks` runs on the PR and
   the merge fires the push deploy. On failure it opens (or comments on) a `coach-daily-pr failing` issue. Needs "Allow auto-merge"
@@ -59,6 +61,17 @@ ESPN's league settings, mirrored in `league.json` (the source of truth; edit it,
   file check keeps coach-daily honest but isn't a security boundary: anything that can push a `coach-daily-*` branch
   can get it merged unreviewed. It works in its own git worktree so it never switches branches under another
   session, and it never deploys itself — merging its PR triggers the push-deploy above, same as a recap.
+  It's scheduled on Maya's Mac, so it stalls when the Mac sleeps (a closed lid beats the app's keep-awake setting):
+  FantasyPros calls timed out that way on Nov 26-29 2026. A session marked "succeeded" may have pushed nothing, so check for the branch
+  or its PR. The skill can also run as a Claude cloud routine; smoke tests on 2026-12-01 passed for the connector, captures,
+  `voice-check`, and a worktree push, but not a full run. What a cloud routine needs:
+  - **Connectors:** only FantasyPros. Creating a routine without naming connectors attaches all of the account's.
+  - **Network:** with Limited access, allow `lm-api-reads.fantasy.espn.com`, `site.api.espn.com` and
+    `site.web.api.espn.com`. Connector and GitHub traffic don't need entries.
+  - **Differences:** the clock is UTC, `gh pr list` gets a 403 (GraphQL is blocked; REST works), and a stop hook asks
+    for untracked files to be committed. The skill handles all three, and never commits a capture.
+  - **One place at a time:** turn the Mac's task off before a full cloud run. Both push the same branch name.
+  - **Usage:** cloud runs draw on the same Claude plan, so a usage or spend limit can still stop one.
 - Every scheduled job works from `main`, so anything it depends on must be merged first.
 
 ## Live page
@@ -267,8 +280,9 @@ first kickoff, and again once every game is final and the recap isn't out yet.
   the page's own wording, so a failed generation never leaves a blank or a wrong card.
 - **Authored cards** (`consensus`, `waiver`, `trade`, `fp_news`, `fp_back`, and the "Worth a look" section) come
   from `coach-daily`'s snapshot. `site/build.py` only decides whether that day's snapshot is fresh enough to merge in.
-- **Trade cards** are evaluated proposals, never leads. `coach-daily` finds candidates (its own ideas plus
-  `scripts/trade_eval.py --scan`) and ships only trades the script passed against its ground rules: both
+- **Trade cards** are no longer made: `coach-daily` stopped in Dec 2026, at the trade deadline. The code below is kept for next
+  season. They were evaluated proposals, never leads: candidates (including `scripts/trade_eval.py --scan`'s) shipped only if
+  the script passed them against its ground rules: both
   lineups gain at least about a point a week, with the next four weeks counted double; the proposer's playoff
   or title odds rise and the partner's fall in neither (`site/playoffs.py`'s `trade_odds`, the same simulated
   seasons with and without each team's lineup gain); no rival (this or next week's opponent, or both teams on
