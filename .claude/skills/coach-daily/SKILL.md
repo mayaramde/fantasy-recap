@@ -100,17 +100,30 @@ league paragraph per situation, never rewritten for its own sake. When a team's 
 `league.key`) in yesterday's file equals the key the brief prints today, carry that entry forward unchanged
 instead of writing it again. Write fresh copy only for a key that changed or a team that had none. A changed key
 means the situation moved (a swap made, a new injury), and a line about the old one would now be wrong.
+The one exception: if any carried-forward line suggests a trade, rewrite it even though its key is unchanged (a key
+doesn't know about the trade deadline).
 
 ## Step 3: work out which week(s) to write cards for
 
 The current live week (the highest week in `data/2026/week-NN/facts.json` whose
 `recaps/2026/week-NN.json` has no *published* status yet), and, if `data/2026/next-week/espn.json`
 exists and its `week` is exactly one more than the live week, that week too — a full week of
-lead time is exactly when start/sit and waiver/trade ideas matter most, so don't skip it just
+lead time is exactly when start/sit, waiver and (until the deadline) trade ideas matter most, so don't skip it just
 because the live week already got cards. If there's still no live week after Step 1's capture (the week's recap is already published, or ESPN had
 no new week), there are no week cards to write, but the season audit (Step 5b) still gets written every
 run. Say which of those it was at the top of the Output summary, so an audit-only day is never silent. If every week through 17 already has a
 published recap, the season's over: stop and say so.
+
+**Trades have a deadline.** From the worktree, check whether it has passed (it reads `league.json`'s `trade_deadline`):
+
+```
+python3 -c "import sys; sys.path.insert(0, 'site'); import build; print(build.past_trade_deadline())"
+```
+
+`True` means trades are **closed** for the rest of the season: skip Step 4's rest-of-season projections and all
+of Step 5a (no `trade_eval.py`, no trade cards), never suggest a trade anywhere, and say "trades closed" in the
+Output summary. Waiver ideas carry on as usual. If the command fails, treat trades as closed and report the error.
+Run it again right before Step 6: if the deadline passed during the run, drop every trade card.
 
 ## Step 4: pull FantasyPros data (free tier only)
 
@@ -127,8 +140,8 @@ every call (never hardcode it): `get_projections` (weekly, target week, PPR), `i
 for rostered players and any candidate you're considering, `get_ecr` (ROS, PPR) for the
 relevant positions, `get_player_ownership` (confirm a pickup is actually unowned in *this*
 league), `get_leaders` (recent weeks, for real recent form over preseason rank), and
-`get_roster(all_teams=true)` to see all 8 rosters at once. For trades (Step 5a), also
-`get_projections(projection_type="ros")` for each of QB, RB, WR, TE, K and DST with a `limit` big
+`get_roster(all_teams=true)` to see all 8 rosters at once. For trades (Step 5a), and only while Step 3 says
+they're open, also `get_projections(projection_type="ros")` for each of QB, RB, WR, TE, K and DST with a `limit` big
 enough to cover every rostered player (200 does it): save the six responses, as returned, to one
 JSON list in the worktree's scratch space (not the repo), e.g. `../coach-daily-<date>.scratch/ros.json`.
 
@@ -181,7 +194,7 @@ the way you would if she asked directly. An empty list for a team with no real g
 answer, not a stretch to fill one in.
 
 The brief (Step 5b) names each team's `weak_spot`: her lowest-ranked lineup group in today's lineup (each starter's average over the last three weeks). When a
-real waiver or trade option exists at that group, prefer it, and set `pos` (`QB`, `RB`, `WR`, `TE`,
+real waiver option (or trade, while they're open) exists at that group, prefer it, and set `pos` (`QB`, `RB`, `WR`, `TE`,
 `FLEX`, `DST` or `K`) on every waiver and trade card; the team profile puts a "fills your weak spot"
 sticker on the ones that match. Never invent an option to fill a weak spot.
 
@@ -195,7 +208,10 @@ explain jargon in passing). Every card is `{kind, level, title, stat, text}`:
   tied to a real gap on that specific roster.
 - `kind: "trade"` — an evaluated trade proposal from Step 5a, and only one that
   `scripts/trade_eval.py` passed. Never a trade idea without its `trade` block: the site drops
-  those.
+  those. **A trade card is the only place to suggest a trade, even before the deadline.** The site
+  hides trade cards once it passes but can't take a trade hint ("he's trade material", "shop him")
+  out of a `summary`, coach card, `league` paragraph, audit entry, or any other card. Mentioning a
+  trade that already happened is fine.
 - `kind: "fp_news"` / `"fp_back"` — a real day-over-day change in a rostered player's
   FantasyPros injury/news status since yesterday's snapshot (mirror the "that's new since Week
   N" pattern `site/build.py`'s `team_advice` already uses for ESPN's own injury field, but
@@ -229,6 +245,8 @@ calibration recaps are for recap copy. The short version:
   not a style call.
 
 ## Step 5a: find, evaluate and propose trades
+
+Skip this whole step once the trade deadline has passed (Step 3).
 
 The method is the trade-analyzer plugin's (`trade-finder`, `trade-evaluation`), adapted to a
 page the whole league reads. `scripts/trade_eval.py` does the evaluating; you do the finding
@@ -501,6 +519,6 @@ tied to one week, so put it in `roster_ideas` under every week you write.
 ## Output
 
 A short summary, opening with "FantasyPros reached" or the reason it wasn't: the branch you pushed (the `coach-daily-pr` workflow opens its PR; if it fails it opens a `coach-daily-pr failing` issue), which teams got a new waiver idea or
-an evaluated trade today (and how many trades the scan passed league-wide), any FantasyPros injury/news changes worth knowing about, any card Step 5c dropped
+an evaluated trade today (and how many trades the scan passed league-wide, or "trades closed" after the deadline), any FantasyPros injury/news changes worth knowing about, any card Step 5c dropped
 for failing the voice gate twice, any rostered player Step 6's stats script could not pair (or that Step 4a was skipped), whether Step 7's history copy was written, and — only the first time
 it comes up — Trade Finder's premium disclosure.
