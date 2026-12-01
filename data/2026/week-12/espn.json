@@ -1,0 +1,6642 @@
+{
+ "season": 2026,
+ "week": 12,
+ "captured_at": "2026-12-01T19:30:54.575Z",
+ "espn_status": {
+  "current_matchup_period": 13,
+  "latest_scoring_period": 13
+ },
+ "complete": true,
+ "matchups": [
+  {
+   "id": 45,
+   "winner": "AWAY",
+   "home": {
+    "team_id": 7,
+    "points": 114.64,
+    "projected": 130.77,
+    "win_probability": null,
+    "lineup": [
+     {
+      "player_id": 4362628,
+      "name": "Ja'Marr Chase",
+      "pos": "WR",
+      "pro_team_id": 4,
+      "slot": "WR",
+      "injury_status": "ACTIVE",
+      "injury_type": null,
+      "injury_return": null,
+      "points": 2.5,
+      "projected": 23.54,
+      "played": true,
+      "scoring": [
+       {
+        "stat": 42,
+        "value": 15,
+        "points": 1.5
+       },
+       {
+        "stat": 53,
+        "value": 1,
+        "points": 1
+       },
+       {
+        "stat": 58,
+        "value": 5,
+        "points": 0
+       }
+      ],
+      "game_state": "post",
+      "game_clock": null,
+      "kickoff": "2026-11-29T18:00Z"
+     },
+     {
+      "player_id": 3918298,
+      "name": "Josh Allen",
+      "pos": "QB",
+      "pro_team_id": 2,
+      "slot": "QB",
+      "injury_status": "ACTIVE",
+      "injury_type": null,
+      "injury_return": null,
+      "points": 3.54,
+      "projected": 18.06,
+      "played": true,
+      "scoring": [
+       {
+        "stat": 24,
+        "value": 43,
+        "points": 4.3
+       },
+       {
+        "stat": 20,
+        "value": 2,
+        "points": -4
+       },
+       {
+        "stat": 3,
+        "value": 81,
+        "points": 3.24
+       },
+       {
+        "stat": 0,
+        "value": 21,
+        "points": 0
+       },
+       {
+        "stat": 1,
+        "value": 10,
+        "points": 0
+       },
+       {
+        "stat": 23,
+        "value": 7,
+        "points": 0
+       },
+       {
+        "stat": 64,
+        "value": 2,
+        "points": 0
+       }
+      ],
+      "game_state": "post",
+      "game_clock": null,
+      "kickoff": "2026-11-27T01:20Z"
+     },
+     {
+      "player_id": 4428331,
+      "name": "Rashee Rice",
+      "pos": "WR",
+      "pro_team_id": 12,
+      "slot": "BENCH",
+      "injury_status": "ACTIVE",
+      "injury_type": null,
+      "injury_return": null,
+      "points": 3.9,
+      "projected": 10.88,
+      "played": true,
+      "scoring": [
+       {
+        "stat": 53,
+        "value": 2,
+        "points": 2
+       },
+       {
+        "stat": 42,
+        "value": 19,
+        "points": 1.9
+       },
+       {
+        "stat": 58,
+        "value": 5,
+        "points": 0
+       }
+      ],
+      "game_state": "post",
+      "game_clock": null,
+      "kickoff": "2026-11-27T01:20Z"
+     },
+     {
+      "player_id": 4427366,
+      "name": "Breece Hall",
+      "pos": "RB",
+      "pro_team_id": 20,
+      "slot": "RB",
+      "injury_status": "ACTIVE",
+      "injury_type": null,
+      "injury_return": null,
+      "points": 2.3,
+      "projected": 13.84,
+      "played": true,
+      "scoring": [
+       {
+        "stat": 24,
+        "value": 23,
+        "points": 2.3
+       },
+       {
+        "stat": 23,
+        "value": 11,
+        "points": 0
+       },
+       {
+        "stat": 58,
+        "value": 2,
+        "points": 0
+       }
+      ],
+      "game_state": "post",
+      "game_clock": null,
+      "kickoff": "2026-11-29T18:00Z"
+     },
+     {
+      "player_id": 4882093,
+      "name": "Bhayshul Tuten",
+      "pos": "RB",
+      "pro_team_id": 30,
+      "slot": "BENCH",
+      "injury_status": "QUESTIONABLE",
+      "injury_type": "Ankle",
+      "injury_return": "2026-12-06",
+      "points": 0,
+      "projected": 0,
+      "played": true,
+      "scoring": [],
+      "game_state": "post",
+      "game_clock": null,
+      "kickoff": "2026-11-29T18:00Z"
+     },
+     {
+      "player_id": 4431299,
+      "name": "Rome Odunze",
+      "pos": "WR",
+      "pro_team_id": 3,
+      "slot": "BENCH",
+      "injury_status": "ACTIVE",
+      "injury_type": null,
+      "injury_return": null,
+      "points": 26.7,
+      "projected": 10.89,
+      "played": true,
+      "scoring": [
+       {
+        "stat": 43,
+        "value": 2,
+        "points": 12
+       },
+       {
+        "stat": 42,
+        "value": 87,
+        "points": 8.7
+       },
+       {
+        "stat": 53,
+        "value": 6,
+        "points": 6
+       },
+       {
+        "stat": 58,
+        "value": 9,
+        "points": 0
+       }
+      ],
+      "game_state": "post",
+      "game_clock": null,
+      "kickoff": "2026-11-26T18:00Z"
+     },
+     {
+      "player_id": 4430027,
+      "name": "Sam LaPorta",
+      "pos": "TE",
+      "pro_team_id": 8,
+      "slot": "TE",
+      "injury_status": "ACTIVE",
+      "injury_type": null,
+      "injury_return": null,
+      "points": 14.4,
+      "projected": 10.86,
+      "played": true,
+      "scoring": [
+       {
+        "stat": 43,
+        "value": 1,
+        "points": 6
+       },
+       {
+        "stat": 42,
+        "value": 44,
+        "points": 4.4
+       },
+       {
+        "stat": 53,
+        "value": 4,
+        "points": 4
+       },
+       {
+        "stat": 58,
+        "value": 5,
+        "points": 0
+       }
+      ],
+      "game_state": "post",
+      "game_clock": null,
+      "kickoff": "2026-11-26T18:00Z"
+     },
+     {
+      "player_id": 4678008,
+      "name": "Jonathon Brooks",
+      "pos": "RB",
+      "pro_team_id": 29,
+      "slot": "IR",
+      "injury_status": "INJURY_RESERVE",
+      "injury_type": "Groin",
+      "injury_return": "2026-12-06",
+      "points": 0,
+      "projected": 0,
+      "played": true,
+      "scoring": [],
+      "game_state": "post",
+      "game_clock": null,
+      "kickoff": "2026-12-01T01:15Z"
+     },
+     {
+      "player_id": 2976212,
+      "name": "Stefon Diggs",
+      "pos": "WR",
+      "pro_team_id": 28,
+      "slot": "BENCH",
+      "injury_status": "ACTIVE",
+      "injury_type": null,
+      "injury_return": null,
+      "points": 13.6,
+      "projected": 12.61,
+      "played": true,
+      "scoring": [
+       {
+        "stat": 53,
+        "value": 7,
+        "points": 7
+       },
+       {
+        "stat": 42,
+        "value": 66,
+        "points": 6.6
+       },
+       {
+        "stat": 58,
+        "value": 7,
+        "points": 0
+       }
+      ],
+      "game_state": "post",
+      "game_clock": null,
+      "kickoff": "2026-11-29T21:25Z"
+     },
+     {
+      "player_id": 4385690,
+      "name": "Dalton Kincaid",
+      "pos": "TE",
+      "pro_team_id": 2,
+      "slot": "BENCH",
+      "injury_status": "ACTIVE",
+      "injury_type": null,
+      "injury_return": null,
+      "points": 3.3,
+      "projected": 8.19,
+      "played": true,
+      "scoring": [
+       {
+        "stat": 53,
+        "value": 2,
+        "points": 2
+       },
+       {
+        "stat": 42,
+        "value": 13,
+        "points": 1.3
+       },
+       {
+        "stat": 58,
+        "value": 2,
+        "points": 0
+       }
+      ],
+      "game_state": "post",
+      "game_clock": null,
+      "kickoff": "2026-11-27T01:20Z"
+     },
+     {
+      "player_id": 4711533,
+      "name": "Ollie Gordon II",
+      "pos": "RB",
+      "pro_team_id": 15,
+      "slot": "BENCH",
+      "injury_status": "ACTIVE",
+      "injury_type": null,
+      "injury_return": null,
+      "points": 18.3,
+      "projected": 13.95,
+      "played": true,
+      "scoring": [
+       {
+        "stat": 53,
+        "value": 7,
+        "points": 7
+       },
+       {
+        "stat": 24,
+        "value": 65,
+        "points": 6.5
+       },
+       {
+        "stat": 42,
+        "value": 48,
+        "points": 4.8
+       },
+       {
+        "stat": 23,
+        "value": 16,
+        "points": 0
+       },
+       {
+        "stat": 58,
+        "value": 7,
+        "points": 0
+       }
+      ],
+      "game_state": "post",
+      "game_clock": null,
+      "kickoff": "2026-11-29T18:00Z"
+     },
+     {
+      "player_id": 4571557,
+      "name": "Spencer Shrader",
+      "pos": "K",
+      "pro_team_id": 11,
+      "slot": "K",
+      "injury_status": "ACTIVE",
+      "injury_type": null,
+      "injury_return": null,
+      "points": 14,
+      "projected": 9.56,
+      "played": true,
+      "scoring": [
+       {
+        "stat": 77,
+        "value": 2,
+        "points": 8
+       },
+       {
+        "stat": 80,
+        "value": 1,
+        "points": 3
+       },
+       {
+        "stat": 86,
+        "value": 3,
+        "points": 3
+       },
+       {
+        "stat": 84,
+        "value": 3,
+        "points": 0
+       },
+       {
+        "stat": 87,
+        "value": 3,
+        "points": 0
+       }
+      ],
+      "game_state": "post",
+      "game_clock": null,
+      "kickoff": "2026-11-29T18:00Z"
+     },
+     {
+      "player_id": 4248528,
+      "name": "Christian Watson",
+      "pos": "WR",
+      "pro_team_id": 9,
+      "slot": "WR",
+      "injury_status": "QUESTIONABLE",
+      "injury_type": "Concussion",
+      "injury_return": "2026-12-06",
+      "points": 16.5,
+      "projected": 13.56,
+      "played": true,
+      "scoring": [
+       {
+        "stat": 42,
+        "value": 65,
+        "points": 6.5
+       },
+       {
+        "stat": 43,
+        "value": 1,
+        "points": 6
+       },
+       {
+        "stat": 53,
+        "value": 4,
+        "points": 4
+       },
+       {
+        "stat": 58,
+        "value": 4,
+        "points": 0
+       }
+      ],
+      "game_state": "post",
+      "game_clock": null,
+      "kickoff": "2026-11-26T01:00Z"
+     },
+     {
+      "player_id": 4036378,
+      "name": "Jordan Love",
+      "pos": "QB",
+      "pro_team_id": 9,
+      "slot": "BENCH",
+      "injury_status": "ACTIVE",
+      "injury_type": null,
+      "injury_return": null,
+      "points": 8.62,
+      "projected": 12.25,
+      "played": true,
+      "scoring": [
+       {
+        "stat": 3,
+        "value": 198,
+        "points": 7.92
+       },
+       {
+        "stat": 4,
+        "value": 1,
+        "points": 4
+       },
+       {
+        "stat": 20,
+        "value": 2,
+        "points": -4
+       },
+       {
+        "stat": 24,
+        "value": 7,
+        "points": 0.7
+       },
+       {
+        "stat": 0,
+        "value": 29,
+        "points": 0
+       },
+       {
+        "stat": 1,
+        "value": 17,
+        "points": 0
+       },
+       {
+        "stat": 23,
+        "value": 1,
+        "points": 0
+       },
+       {
+        "stat": 64,
+        "value": 1,
+        "points": 0
+       }
+      ],
+      "game_state": "post",
+      "game_clock": null,
+      "kickoff": "2026-11-26T01:00Z"
+     },
+     {
+      "player_id": 4832955,
+      "name": "Emmett Johnson",
+      "pos": "RB",
+      "pro_team_id": 12,
+      "slot": "FLEX",
+      "injury_status": "ACTIVE",
+      "injury_type": null,
+      "injury_return": null,
+      "points": 19.6,
+      "projected": 17.74,
+      "played": true,
+      "scoring": [
+       {
+        "stat": 24,
+        "value": 72,
+        "points": 7.2
+       },
+       {
+        "stat": 25,
+        "value": 1,
+        "points": 6
+       },
+       {
+        "stat": 53,
+        "value": 4,
+        "points": 4
+       },
+       {
+        "stat": 42,
+        "value": 24,
+        "points": 2.4
+       },
+       {
+        "stat": 23,
+        "value": 17,
+        "points": 0
+       },
+       {
+        "stat": 58,
+        "value": 4,
+        "points": 0
+       }
+      ],
+      "game_state": "post",
+      "game_clock": null,
+      "kickoff": "2026-11-27T01:20Z"
+     },
+     {
+      "player_id": -16028,
+      "name": "Commanders D/ST",
+      "pos": "DST",
+      "pro_team_id": 28,
+      "slot": "DST",
+      "injury_status": null,
+      "injury_type": null,
+      "injury_return": null,
+      "points": 20,
+      "projected": 8.01,
+      "played": true,
+      "scoring": [
+       {
+        "stat": 95,
+        "value": 4,
+        "points": 8
+       },
+       {
+        "stat": 104,
+        "value": 1,
+        "points": 6
+       },
+       {
+        "stat": 96,
+        "value": 2,
+        "points": 4
+       },
+       {
+        "stat": 92,
+        "value": 1,
+        "points": 1
+       },
+       {
+        "stat": 99,
+        "value": 1,
+        "points": 1
+       },
+       {
+        "stat": 120,
+        "value": 17,
+        "points": 0
+       },
+       {
+        "stat": 127,
+        "value": 315,
+        "points": 0
+       }
+      ],
+      "game_state": "post",
+      "game_clock": null,
+      "kickoff": "2026-11-29T21:25Z"
+     },
+     {
+      "player_id": 4362619,
+      "name": "Chris Rodriguez Jr.",
+      "pos": "RB",
+      "pro_team_id": 30,
+      "slot": "RB",
+      "injury_status": "ACTIVE",
+      "injury_type": null,
+      "injury_return": null,
+      "points": 21.8,
+      "projected": 15.6,
+      "played": true,
+      "scoring": [
+       {
+        "stat": 25,
+        "value": 3,
+        "points": 18
+       },
+       {
+        "stat": 24,
+        "value": 38,
+        "points": 3.8
+       },
+       {
+        "stat": 23,
+        "value": 12,
+        "points": 0
+       },
+       {
+        "stat": 58,
+        "value": 1,
+        "points": 0
+       }
+      ],
+      "game_state": "post",
+      "game_clock": null,
+      "kickoff": "2026-11-29T18:00Z"
+     }
+    ]
+   },
+   "away": {
+    "team_id": 1,
+    "points": 139.92,
+    "projected": 122.99,
+    "win_probability": null,
+    "lineup": [
+     {
+      "player_id": 4374302,
+      "name": "Amon-Ra St. Brown",
+      "pos": "WR",
+      "pro_team_id": 8,
+      "slot": "WR",
+      "injury_status": "ACTIVE",
+      "injury_type": null,
+      "injury_return": null,
+      "points": 21.6,
+      "projected": 17.89,
+      "played": true,
+      "scoring": [
+       {
+        "stat": 42,
+        "value": 146,
+        "points": 14.6
+       },
+       {
+        "stat": 53,
+        "value": 7,
+        "points": 7
+       },
+       {
+        "stat": 58,
+        "value": 10,
+        "points": 0
+       }
+      ],
+      "game_state": "post",
+      "game_clock": null,
+      "kickoff": "2026-11-26T18:00Z"
+     },
+     {
+      "player_id": 4379399,
+      "name": "James Cook III",
+      "pos": "RB",
+      "pro_team_id": 2,
+      "slot": "RB",
+      "injury_status": "ACTIVE",
+      "injury_type": null,
+      "injury_return": null,
+      "points": 19.5,
+      "projected": 14.17,
+      "played": true,
+      "scoring": [
+       {
+        "stat": 24,
+        "value": 117,
+        "points": 11.7
+       },
+       {
+        "stat": 25,
+        "value": 1,
+        "points": 6
+       },
+       {
+        "stat": 53,
+        "value": 1,
+        "points": 1
+       },
+       {
+        "stat": 42,
+        "value": 8,
+        "points": 0.8
+       },
+       {
+        "stat": 23,
+        "value": 32,
+        "points": 0
+       },
+       {
+        "stat": 58,
+        "value": 1,
+        "points": 0
+       }
+      ],
+      "game_state": "post",
+      "game_clock": null,
+      "kickoff": "2026-11-27T01:20Z"
+     },
+     {
+      "player_id": 4426354,
+      "name": "George Pickens",
+      "pos": "WR",
+      "pro_team_id": 6,
+      "slot": "FLEX",
+      "injury_status": "ACTIVE",
+      "injury_type": null,
+      "injury_return": null,
+      "points": 11.7,
+      "projected": 14.98,
+      "played": true,
+      "scoring": [
+       {
+        "stat": 42,
+        "value": 67,
+        "points": 6.7
+       },
+       {
+        "stat": 53,
+        "value": 5,
+        "points": 5
+       },
+       {
+        "stat": 58,
+        "value": 9,
+        "points": 0
+       }
+      ],
+      "game_state": "post",
+      "game_clock": null,
+      "kickoff": "2026-11-26T21:30Z"
+     },
+     {
+      "player_id": 4361579,
+      "name": "Javonte Williams",
+      "pos": "RB",
+      "pro_team_id": 6,
+      "slot": "RB",
+      "injury_status": "ACTIVE",
+      "injury_type": null,
+      "injury_return": null,
+      "points": 33.3,
+      "projected": 17.03,
+      "played": true,
+      "scoring": [
+       {
+        "stat": 25,
+        "value": 2,
+        "points": 12
+       },
+       {
+        "stat": 24,
+        "value": 101,
+        "points": 10.1
+       },
+       {
+        "stat": 43,
+        "value": 1,
+        "points": 6
+       },
+       {
+        "stat": 53,
+        "value": 3,
+        "points": 3
+       },
+       {
+        "stat": 42,
+        "value": 22,
+        "points": 2.2
+       },
+       {
+        "stat": 23,
+        "value": 29,
+        "points": 0
+       },
+       {
+        "stat": 58,
+        "value": 3,
+        "points": 0
+       }
+      ],
+      "game_state": "post",
+      "game_clock": null,
+      "kickoff": "2026-11-26T21:30Z"
+     },
+     {
+      "player_id": 3915416,
+      "name": "DJ Moore",
+      "pos": "WR",
+      "pro_team_id": 2,
+      "slot": "WR",
+      "injury_status": "ACTIVE",
+      "injury_type": null,
+      "injury_return": null,
+      "points": 3.5,
+      "projected": 12.35,
+      "played": true,
+      "scoring": [
+       {
+        "stat": 53,
+        "value": 2,
+        "points": 2
+       },
+       {
+        "stat": 42,
+        "value": 15,
+        "points": 1.5
+       },
+       {
+        "stat": 58,
+        "value": 6,
+        "points": 0
+       }
+      ],
+      "game_state": "post",
+      "game_clock": null,
+      "kickoff": "2026-11-27T01:20Z"
+     },
+     {
+      "player_id": 3040151,
+      "name": "George Kittle",
+      "pos": "TE",
+      "pro_team_id": 25,
+      "slot": "TE",
+      "injury_status": "ACTIVE",
+      "injury_type": null,
+      "injury_return": null,
+      "points": 13.5,
+      "projected": 12.28,
+      "played": true,
+      "scoring": [
+       {
+        "stat": 43,
+        "value": 1,
+        "points": 6
+       },
+       {
+        "stat": 42,
+        "value": 55,
+        "points": 5.5
+       },
+       {
+        "stat": 53,
+        "value": 2,
+        "points": 2
+       },
+       {
+        "stat": 58,
+        "value": 8,
+        "points": 0
+       }
+      ],
+      "game_state": "post",
+      "game_clock": null,
+      "kickoff": "2026-11-29T21:25Z"
+     },
+     {
+      "player_id": 3046779,
+      "name": "Jared Goff",
+      "pos": "QB",
+      "pro_team_id": 8,
+      "slot": "QB",
+      "injury_status": "ACTIVE",
+      "injury_type": null,
+      "injury_return": null,
+      "points": 15.82,
+      "projected": 17.02,
+      "played": true,
+      "scoring": [
+       {
+        "stat": 3,
+        "value": 313,
+        "points": 12.52
+       },
+       {
+        "stat": 4,
+        "value": 1,
+        "points": 4
+       },
+       {
+        "stat": 20,
+        "value": 1,
+        "points": -2
+       },
+       {
+        "stat": 24,
+        "value": 10,
+        "points": 1
+       },
+       {
+        "stat": 42,
+        "value": 3,
+        "points": 0.3
+       },
+       {
+        "stat": 0,
+        "value": 36,
+        "points": 0
+       },
+       {
+        "stat": 1,
+        "value": 25,
+        "points": 0
+       },
+       {
+        "stat": 23,
+        "value": 3,
+        "points": 0
+       },
+       {
+        "stat": 64,
+        "value": 1,
+        "points": 0
+       }
+      ],
+      "game_state": "post",
+      "game_clock": null,
+      "kickoff": "2026-11-26T18:00Z"
+     },
+     {
+      "player_id": 4567104,
+      "name": "Will Reichard",
+      "pos": "K",
+      "pro_team_id": 16,
+      "slot": "K",
+      "injury_status": "ACTIVE",
+      "injury_type": null,
+      "injury_return": null,
+      "points": 4,
+      "projected": 10.98,
+      "played": true,
+      "scoring": [
+       {
+        "stat": 86,
+        "value": 4,
+        "points": 4
+       },
+       {
+        "stat": 87,
+        "value": 4,
+        "points": 0
+       }
+      ],
+      "game_state": "post",
+      "game_clock": null,
+      "kickoff": "2026-11-29T18:00Z"
+     },
+     {
+      "player_id": 4047365,
+      "name": "Josh Jacobs",
+      "pos": "RB",
+      "pro_team_id": 9,
+      "slot": "IR",
+      "injury_status": "QUESTIONABLE",
+      "injury_type": "Finger",
+      "injury_return": "2026-12-06",
+      "points": 0,
+      "projected": 0,
+      "played": true,
+      "scoring": [],
+      "game_state": "post",
+      "game_clock": null,
+      "kickoff": "2026-11-26T01:00Z"
+     },
+     {
+      "player_id": -16016,
+      "name": "Vikings D/ST",
+      "pos": "DST",
+      "pro_team_id": 16,
+      "slot": "DST",
+      "injury_status": null,
+      "injury_type": null,
+      "injury_return": null,
+      "points": 17,
+      "projected": 6.29,
+      "played": true,
+      "scoring": [
+       {
+        "stat": 95,
+        "value": 3,
+        "points": 6
+       },
+       {
+        "stat": 101,
+        "value": 1,
+        "points": 6
+       },
+       {
+        "stat": 99,
+        "value": 3,
+        "points": 3
+       },
+       {
+        "stat": 96,
+        "value": 1,
+        "points": 2
+       },
+       {
+        "stat": 92,
+        "value": 1,
+        "points": 1
+       },
+       {
+        "stat": 132,
+        "value": 1,
+        "points": -1
+       },
+       {
+        "stat": 120,
+        "value": 14,
+        "points": 0
+       },
+       {
+        "stat": 127,
+        "value": 352,
+        "points": 0
+       }
+      ],
+      "game_state": "post",
+      "game_clock": null,
+      "kickoff": "2026-11-29T18:00Z"
+     },
+     {
+      "player_id": 4428718,
+      "name": "Tre Tucker",
+      "pos": "WR",
+      "pro_team_id": 13,
+      "slot": "BENCH",
+      "injury_status": "ACTIVE",
+      "injury_type": null,
+      "injury_return": null,
+      "points": 3.4,
+      "projected": 8.23,
+      "played": true,
+      "scoring": [
+       {
+        "stat": 42,
+        "value": 24,
+        "points": 2.4
+       },
+       {
+        "stat": 53,
+        "value": 1,
+        "points": 1
+       },
+       {
+        "stat": 58,
+        "value": 2,
+        "points": 0
+       }
+      ],
+      "game_state": "post",
+      "game_clock": null,
+      "kickoff": "2026-11-30T01:20Z"
+     },
+     {
+      "player_id": 4569559,
+      "name": "Devaughn Vele",
+      "pos": "WR",
+      "pro_team_id": 18,
+      "slot": "BENCH",
+      "injury_status": "ACTIVE",
+      "injury_type": null,
+      "injury_return": null,
+      "points": 11.7,
+      "projected": 7.92,
+      "played": true,
+      "scoring": [
+       {
+        "stat": 43,
+        "value": 1,
+        "points": 6
+       },
+       {
+        "stat": 53,
+        "value": 3,
+        "points": 3
+       },
+       {
+        "stat": 42,
+        "value": 27,
+        "points": 2.7
+       },
+       {
+        "stat": 58,
+        "value": 8,
+        "points": 0
+       }
+      ],
+      "game_state": "post",
+      "game_clock": null,
+      "kickoff": "2026-11-29T18:00Z"
+     },
+     {
+      "player_id": 3054850,
+      "name": "Alvin Kamara",
+      "pos": "RB",
+      "pro_team_id": 18,
+      "slot": "BENCH",
+      "injury_status": "ACTIVE",
+      "injury_type": null,
+      "injury_return": null,
+      "points": 2.3,
+      "projected": 6.54,
+      "played": true,
+      "scoring": [
+       {
+        "stat": 42,
+        "value": 13,
+        "points": 1.3
+       },
+       {
+        "stat": 53,
+        "value": 1,
+        "points": 1
+       },
+       {
+        "stat": 58,
+        "value": 2,
+        "points": 0
+       }
+      ],
+      "game_state": "post",
+      "game_clock": null,
+      "kickoff": "2026-11-29T18:00Z"
+     },
+     {
+      "player_id": -16003,
+      "name": "Bears D/ST",
+      "pos": "DST",
+      "pro_team_id": 3,
+      "slot": "BENCH",
+      "injury_status": null,
+      "injury_type": null,
+      "injury_return": null,
+      "points": -4,
+      "projected": 3.71,
+      "played": true,
+      "scoring": [
+       {
+        "stat": 135,
+        "value": 1,
+        "points": -6
+       },
+       {
+        "stat": 95,
+        "value": 1,
+        "points": 2
+       },
+       {
+        "stat": 99,
+        "value": 1,
+        "points": 1
+       },
+       {
+        "stat": 123,
+        "value": 1,
+        "points": -1
+       },
+       {
+        "stat": 120,
+        "value": 33,
+        "points": 0
+       },
+       {
+        "stat": 127,
+        "value": 549,
+        "points": 0
+       }
+      ],
+      "game_state": "post",
+      "game_clock": null,
+      "kickoff": "2026-11-26T18:00Z"
+     },
+     {
+      "player_id": 5083754,
+      "name": "Ryan Flournoy",
+      "pos": "WR",
+      "pro_team_id": 6,
+      "slot": "BENCH",
+      "injury_status": "ACTIVE",
+      "injury_type": null,
+      "injury_return": null,
+      "points": 0,
+      "projected": 8,
+      "played": true,
+      "scoring": [],
+      "game_state": "post",
+      "game_clock": null,
+      "kickoff": "2026-11-26T21:30Z"
+     },
+     {
+      "player_id": 4688813,
+      "name": "Josh Downs",
+      "pos": "WR",
+      "pro_team_id": 12,
+      "slot": "BENCH",
+      "injury_status": "ACTIVE",
+      "injury_type": null,
+      "injury_return": null,
+      "points": 2.3,
+      "projected": 8.14,
+      "played": true,
+      "scoring": [
+       {
+        "stat": 42,
+        "value": 13,
+        "points": 1.3
+       },
+       {
+        "stat": 53,
+        "value": 1,
+        "points": 1
+       },
+       {
+        "stat": 58,
+        "value": 4,
+        "points": 0
+       }
+      ],
+      "game_state": "post",
+      "game_clock": null,
+      "kickoff": "2026-11-27T01:20Z"
+     },
+     {
+      "player_id": 4035538,
+      "name": "David Montgomery",
+      "pos": "RB",
+      "pro_team_id": 34,
+      "slot": "BENCH",
+      "injury_status": "ACTIVE",
+      "injury_type": null,
+      "injury_return": null,
+      "points": 6.9,
+      "projected": 11.26,
+      "played": true,
+      "scoring": [
+       {
+        "stat": 24,
+        "value": 35,
+        "points": 3.5
+       },
+       {
+        "stat": 53,
+        "value": 2,
+        "points": 2
+       },
+       {
+        "stat": 42,
+        "value": 14,
+        "points": 1.4
+       },
+       {
+        "stat": 23,
+        "value": 13,
+        "points": 0
+       },
+       {
+        "stat": 58,
+        "value": 3,
+        "points": 0
+       }
+      ],
+      "game_state": "post",
+      "game_clock": null,
+      "kickoff": "2026-11-29T18:00Z"
+     }
+    ]
+   }
+  },
+  {
+   "id": 46,
+   "winner": "HOME",
+   "home": {
+    "team_id": 3,
+    "points": 144.94,
+    "projected": 120.26,
+    "win_probability": null,
+    "lineup": [
+     {
+      "player_id": 4242335,
+      "name": "Jonathan Taylor",
+      "pos": "RB",
+      "pro_team_id": 11,
+      "slot": "BENCH",
+      "injury_status": "ACTIVE",
+      "injury_type": null,
+      "injury_return": null,
+      "points": 32.9,
+      "projected": 14.03,
+      "played": true,
+      "scoring": [
+       {
+        "stat": 24,
+        "value": 133,
+        "points": 13.3
+       },
+       {
+        "stat": 25,
+        "value": 2,
+        "points": 12
+       },
+       {
+        "stat": 42,
+        "value": 46,
+        "points": 4.6
+       },
+       {
+        "stat": 53,
+        "value": 3,
+        "points": 3
+       },
+       {
+        "stat": 23,
+        "value": 21,
+        "points": 0
+       },
+       {
+        "stat": 58,
+        "value": 4,
+        "points": 0
+       }
+      ],
+      "game_state": "post",
+      "game_clock": null,
+      "kickoff": "2026-11-29T18:00Z"
+     },
+     {
+      "player_id": 4362238,
+      "name": "Chase Brown",
+      "pos": "RB",
+      "pro_team_id": 4,
+      "slot": "RB",
+      "injury_status": "ACTIVE",
+      "injury_type": null,
+      "injury_return": null,
+      "points": 4,
+      "projected": 16.43,
+      "played": true,
+      "scoring": [
+       {
+        "stat": 24,
+        "value": 27,
+        "points": 2.7
+       },
+       {
+        "stat": 53,
+        "value": 1,
+        "points": 1
+       },
+       {
+        "stat": 42,
+        "value": 3,
+        "points": 0.3
+       },
+       {
+        "stat": 23,
+        "value": 12,
+        "points": 0
+       },
+       {
+        "stat": 58,
+        "value": 2,
+        "points": 0
+       }
+      ],
+      "game_state": "post",
+      "game_clock": null,
+      "kickoff": "2026-11-29T18:00Z"
+     },
+     {
+      "player_id": 4595348,
+      "name": "Malik Nabers",
+      "pos": "WR",
+      "pro_team_id": 19,
+      "slot": "WR",
+      "injury_status": "ACTIVE",
+      "injury_type": null,
+      "injury_return": null,
+      "points": 11.7,
+      "projected": 16.44,
+      "played": true,
+      "scoring": [
+       {
+        "stat": 42,
+        "value": 77,
+        "points": 7.7
+       },
+       {
+        "stat": 53,
+        "value": 4,
+        "points": 4
+       },
+       {
+        "stat": 58,
+        "value": 6,
+        "points": 0
+       }
+      ],
+      "game_state": "post",
+      "game_clock": null,
+      "kickoff": "2026-11-29T18:00Z"
+     },
+     {
+      "player_id": 4723086,
+      "name": "Colston Loveland",
+      "pos": "TE",
+      "pro_team_id": 3,
+      "slot": "BENCH",
+      "injury_status": "OUT",
+      "injury_type": "Knee",
+      "injury_return": "2026-12-25",
+      "points": -0.5,
+      "projected": 10.48,
+      "played": true,
+      "scoring": [
+       {
+        "stat": 72,
+        "value": 1,
+        "points": -2
+       },
+       {
+        "stat": 53,
+        "value": 1,
+        "points": 1
+       },
+       {
+        "stat": 42,
+        "value": 5,
+        "points": 0.5
+       },
+       {
+        "stat": 58,
+        "value": 1,
+        "points": 0
+       }
+      ],
+      "game_state": "post",
+      "game_clock": null,
+      "kickoff": "2026-11-26T18:00Z"
+     },
+     {
+      "player_id": 4372016,
+      "name": "Jaylen Waddle",
+      "pos": "WR",
+      "pro_team_id": 7,
+      "slot": "BENCH",
+      "injury_status": "ACTIVE",
+      "injury_type": null,
+      "injury_return": null,
+      "points": 10.3,
+      "projected": 9.77,
+      "played": true,
+      "scoring": [
+       {
+        "stat": 42,
+        "value": 53,
+        "points": 5.3
+       },
+       {
+        "stat": 53,
+        "value": 5,
+        "points": 5
+       },
+       {
+        "stat": 58,
+        "value": 8,
+        "points": 0
+       }
+      ],
+      "game_state": "post",
+      "game_clock": null,
+      "kickoff": "2026-11-27T20:00Z"
+     },
+     {
+      "player_id": 4047650,
+      "name": "DK Metcalf",
+      "pos": "WR",
+      "pro_team_id": 23,
+      "slot": "BENCH",
+      "injury_status": "ACTIVE",
+      "injury_type": null,
+      "injury_return": null,
+      "points": 12.6,
+      "projected": 9.53,
+      "played": true,
+      "scoring": [
+       {
+        "stat": 43,
+        "value": 1,
+        "points": 6
+       },
+       {
+        "stat": 42,
+        "value": 36,
+        "points": 3.6
+       },
+       {
+        "stat": 53,
+        "value": 3,
+        "points": 3
+       },
+       {
+        "stat": 58,
+        "value": 4,
+        "points": 0
+       }
+      ],
+      "game_state": "post",
+      "game_clock": null,
+      "kickoff": "2026-11-27T20:00Z"
+     },
+     {
+      "player_id": 4241416,
+      "name": "Chuba Hubbard",
+      "pos": "RB",
+      "pro_team_id": 29,
+      "slot": "RB",
+      "injury_status": "ACTIVE",
+      "injury_type": null,
+      "injury_return": null,
+      "points": 44,
+      "projected": 17.55,
+      "played": true,
+      "scoring": [
+       {
+        "stat": 24,
+        "value": 198,
+        "points": 19.8
+       },
+       {
+        "stat": 25,
+        "value": 3,
+        "points": 18
+       },
+       {
+        "stat": 53,
+        "value": 4,
+        "points": 4
+       },
+       {
+        "stat": 42,
+        "value": 22,
+        "points": 2.2
+       },
+       {
+        "stat": 23,
+        "value": 25,
+        "points": 0
+       },
+       {
+        "stat": 58,
+        "value": 5,
+        "points": 0
+       }
+      ],
+      "game_state": "post",
+      "game_clock": null,
+      "kickoff": "2026-12-01T01:15Z"
+     },
+     {
+      "player_id": 4360078,
+      "name": "Alec Pierce",
+      "pos": "WR",
+      "pro_team_id": 11,
+      "slot": "IR",
+      "injury_status": "INJURY_RESERVE",
+      "injury_type": "Heel",
+      "injury_return": "2027-01-10",
+      "points": 0,
+      "projected": 0,
+      "played": true,
+      "scoring": [],
+      "game_state": "post",
+      "game_clock": null,
+      "kickoff": "2026-11-29T18:00Z"
+     },
+     {
+      "player_id": 4685720,
+      "name": "Bryce Young",
+      "pos": "QB",
+      "pro_team_id": 29,
+      "slot": "BENCH",
+      "injury_status": "ACTIVE",
+      "injury_type": null,
+      "injury_return": null,
+      "points": 20.16,
+      "projected": 14.17,
+      "played": true,
+      "scoring": [
+       {
+        "stat": 3,
+        "value": 304,
+        "points": 12.16
+       },
+       {
+        "stat": 4,
+        "value": 2,
+        "points": 8
+       },
+       {
+        "stat": 0,
+        "value": 29,
+        "points": 0
+       },
+       {
+        "stat": 1,
+        "value": 22,
+        "points": 0
+       },
+       {
+        "stat": 64,
+        "value": 2,
+        "points": 0
+       }
+      ],
+      "game_state": "post",
+      "game_clock": null,
+      "kickoff": "2026-12-01T01:15Z"
+     },
+     {
+      "player_id": 4832800,
+      "name": "Denzel Boston",
+      "pos": "WR",
+      "pro_team_id": 5,
+      "slot": "BENCH",
+      "injury_status": "QUESTIONABLE",
+      "injury_type": "Quadriceps",
+      "injury_return": "2026-12-06",
+      "points": 0,
+      "projected": 0,
+      "played": true,
+      "scoring": [],
+      "game_state": "post",
+      "game_clock": null,
+      "kickoff": "2026-11-30T01:20Z"
+     },
+     {
+      "player_id": 4429615,
+      "name": "Zay Flowers",
+      "pos": "WR",
+      "pro_team_id": 33,
+      "slot": "FLEX",
+      "injury_status": "ACTIVE",
+      "injury_type": null,
+      "injury_return": null,
+      "points": 22,
+      "projected": 14.64,
+      "played": true,
+      "scoring": [
+       {
+        "stat": 42,
+        "value": 110,
+        "points": 11
+       },
+       {
+        "stat": 43,
+        "value": 1,
+        "points": 6
+       },
+       {
+        "stat": 53,
+        "value": 5,
+        "points": 5
+       },
+       {
+        "stat": 23,
+        "value": 2,
+        "points": 0
+       },
+       {
+        "stat": 58,
+        "value": 7,
+        "points": 0
+       }
+      ],
+      "game_state": "post",
+      "game_clock": null,
+      "kickoff": "2026-11-29T18:00Z"
+     },
+     {
+      "player_id": -16017,
+      "name": "Patriots D/ST",
+      "pos": "DST",
+      "pro_team_id": 17,
+      "slot": "BENCH",
+      "injury_status": null,
+      "injury_type": null,
+      "injury_return": null,
+      "points": 11,
+      "projected": 5.76,
+      "played": true,
+      "scoring": [
+       {
+        "stat": 96,
+        "value": 2,
+        "points": 4
+       },
+       {
+        "stat": 91,
+        "value": 1,
+        "points": 3
+       },
+       {
+        "stat": 95,
+        "value": 1,
+        "points": 2
+       },
+       {
+        "stat": 99,
+        "value": 2,
+        "points": 2
+       },
+       {
+        "stat": 120,
+        "value": 10,
+        "points": 0
+       },
+       {
+        "stat": 127,
+        "value": 312,
+        "points": 0
+       }
+      ],
+      "game_state": "post",
+      "game_clock": null,
+      "kickoff": "2026-11-29T21:05Z"
+     },
+     {
+      "player_id": 4361050,
+      "name": "Isaiah Likely",
+      "pos": "TE",
+      "pro_team_id": 19,
+      "slot": "TE",
+      "injury_status": "ACTIVE",
+      "injury_type": null,
+      "injury_return": null,
+      "points": 4,
+      "projected": 12.2,
+      "played": true,
+      "scoring": [
+       {
+        "stat": 42,
+        "value": 30,
+        "points": 3
+       },
+       {
+        "stat": 53,
+        "value": 1,
+        "points": 1
+       },
+       {
+        "stat": 58,
+        "value": 2,
+        "points": 0
+       }
+      ],
+      "game_state": "post",
+      "game_clock": null,
+      "kickoff": "2026-11-29T18:00Z"
+     },
+     {
+      "player_id": 4249087,
+      "name": "Matt Gay",
+      "pos": "K",
+      "pro_team_id": 13,
+      "slot": "K",
+      "injury_status": "ACTIVE",
+      "injury_type": null,
+      "injury_return": null,
+      "points": 13,
+      "projected": 7.14,
+      "played": true,
+      "scoring": [
+       {
+        "stat": 198,
+        "value": 1,
+        "points": 5
+       },
+       {
+        "stat": 77,
+        "value": 1,
+        "points": 4
+       },
+       {
+        "stat": 80,
+        "value": 1,
+        "points": 3
+       },
+       {
+        "stat": 86,
+        "value": 1,
+        "points": 1
+       },
+       {
+        "stat": 84,
+        "value": 3,
+        "points": 0
+       },
+       {
+        "stat": 87,
+        "value": 1,
+        "points": 0
+       }
+      ],
+      "game_state": "post",
+      "game_clock": null,
+      "kickoff": "2026-11-30T01:20Z"
+     },
+     {
+      "player_id": 2577417,
+      "name": "Dak Prescott",
+      "pos": "QB",
+      "pro_team_id": 6,
+      "slot": "QB",
+      "injury_status": "ACTIVE",
+      "injury_type": null,
+      "injury_return": null,
+      "points": 25.54,
+      "projected": 19.57,
+      "played": true,
+      "scoring": [
+       {
+        "stat": 3,
+        "value": 291,
+        "points": 11.64
+       },
+       {
+        "stat": 4,
+        "value": 2,
+        "points": 8
+       },
+       {
+        "stat": 25,
+        "value": 1,
+        "points": 6
+       },
+       {
+        "stat": 20,
+        "value": 1,
+        "points": -2
+       },
+       {
+        "stat": 24,
+        "value": 19,
+        "points": 1.9
+       },
+       {
+        "stat": 0,
+        "value": 28,
+        "points": 0
+       },
+       {
+        "stat": 1,
+        "value": 19,
+        "points": 0
+       },
+       {
+        "stat": 23,
+        "value": 2,
+        "points": 0
+       },
+       {
+        "stat": 64,
+        "value": 3,
+        "points": 0
+       }
+      ],
+      "game_state": "post",
+      "game_clock": null,
+      "kickoff": "2026-11-26T21:30Z"
+     },
+     {
+      "player_id": 4685472,
+      "name": "Tetairoa McMillan",
+      "pos": "WR",
+      "pro_team_id": 29,
+      "slot": "WR",
+      "injury_status": "ACTIVE",
+      "injury_type": null,
+      "injury_return": null,
+      "points": 13.7,
+      "projected": 13.38,
+      "played": true,
+      "scoring": [
+       {
+        "stat": 42,
+        "value": 77,
+        "points": 7.7
+       },
+       {
+        "stat": 53,
+        "value": 6,
+        "points": 6
+       },
+       {
+        "stat": 58,
+        "value": 6,
+        "points": 0
+       }
+      ],
+      "game_state": "post",
+      "game_clock": null,
+      "kickoff": "2026-12-01T01:15Z"
+     },
+     {
+      "player_id": -16033,
+      "name": "Ravens D/ST",
+      "pos": "DST",
+      "pro_team_id": 33,
+      "slot": "DST",
+      "injury_status": null,
+      "injury_type": null,
+      "injury_return": null,
+      "points": 7,
+      "projected": 2.9,
+      "played": true,
+      "scoring": [
+       {
+        "stat": 99,
+        "value": 8,
+        "points": 8
+       },
+       {
+        "stat": 132,
+        "value": 1,
+        "points": -1
+       },
+       {
+        "stat": 120,
+        "value": 26,
+        "points": 0
+       },
+       {
+        "stat": 127,
+        "value": 385,
+        "points": 0
+       }
+      ],
+      "game_state": "post",
+      "game_clock": null,
+      "kickoff": "2026-11-29T18:00Z"
+     }
+    ]
+   },
+   "away": {
+    "team_id": 5,
+    "points": 135.52,
+    "projected": 132.29,
+    "win_probability": null,
+    "lineup": [
+     {
+      "player_id": 4430807,
+      "name": "Bijan Robinson",
+      "pos": "RB",
+      "pro_team_id": 1,
+      "slot": "RB",
+      "injury_status": "ACTIVE",
+      "injury_type": null,
+      "injury_return": null,
+      "points": 26.3,
+      "projected": 17.78,
+      "played": true,
+      "scoring": [
+       {
+        "stat": 24,
+        "value": 151,
+        "points": 15.1
+       },
+       {
+        "stat": 25,
+        "value": 1,
+        "points": 6
+       },
+       {
+        "stat": 42,
+        "value": 32,
+        "points": 3.2
+       },
+       {
+        "stat": 53,
+        "value": 2,
+        "points": 2
+       },
+       {
+        "stat": 23,
+        "value": 27,
+        "points": 0
+       },
+       {
+        "stat": 58,
+        "value": 2,
+        "points": 0
+       }
+      ],
+      "game_state": "post",
+      "game_clock": null,
+      "kickoff": "2026-11-29T18:00Z"
+     },
+     {
+      "player_id": 4432665,
+      "name": "Brock Bowers",
+      "pos": "TE",
+      "pro_team_id": 13,
+      "slot": "BENCH",
+      "injury_status": "OUT",
+      "injury_type": "Ankle",
+      "injury_return": "2026-12-13",
+      "points": 0,
+      "projected": 0,
+      "played": true,
+      "scoring": [],
+      "game_state": "post",
+      "game_clock": null,
+      "kickoff": "2026-11-30T01:20Z"
+     },
+     {
+      "player_id": 4241478,
+      "name": "DeVonta Smith",
+      "pos": "WR",
+      "pro_team_id": 21,
+      "slot": "BENCH",
+      "injury_status": "QUESTIONABLE",
+      "injury_type": "Back",
+      "injury_return": "2026-12-06",
+      "points": 43,
+      "projected": 14.28,
+      "played": true,
+      "scoring": [
+       {
+        "stat": 42,
+        "value": 200,
+        "points": 20
+       },
+       {
+        "stat": 43,
+        "value": 2,
+        "points": 12
+       },
+       {
+        "stat": 53,
+        "value": 11,
+        "points": 11
+       },
+       {
+        "stat": 58,
+        "value": 14,
+        "points": 0
+       }
+      ],
+      "game_state": "post",
+      "game_clock": null,
+      "kickoff": "2026-11-26T21:30Z"
+     },
+     {
+      "player_id": 4596448,
+      "name": "Bucky Irving",
+      "pos": "RB",
+      "pro_team_id": 27,
+      "slot": "RB",
+      "injury_status": "ACTIVE",
+      "injury_type": null,
+      "injury_return": null,
+      "points": 29.7,
+      "projected": 20.97,
+      "played": true,
+      "scoring": [
+       {
+        "stat": 24,
+        "value": 144,
+        "points": 14.4
+       },
+       {
+        "stat": 25,
+        "value": 2,
+        "points": 12
+       },
+       {
+        "stat": 53,
+        "value": 2,
+        "points": 2
+       },
+       {
+        "stat": 42,
+        "value": 13,
+        "points": 1.3
+       },
+       {
+        "stat": 23,
+        "value": 15,
+        "points": 0
+       },
+       {
+        "stat": 58,
+        "value": 2,
+        "points": 0
+       }
+      ],
+      "game_state": "post",
+      "game_clock": null,
+      "kickoff": "2026-12-01T01:15Z"
+     },
+     {
+      "player_id": 16800,
+      "name": "Davante Adams",
+      "pos": "WR",
+      "pro_team_id": 14,
+      "slot": "IR",
+      "injury_status": "INJURY_RESERVE",
+      "injury_type": "Hamstring",
+      "injury_return": "2026-12-13",
+      "points": 0,
+      "projected": 0,
+      "played": true,
+      "scoring": [],
+      "game_state": "post",
+      "game_clock": null,
+      "kickoff": "2026-11-26T01:00Z"
+     },
+     {
+      "player_id": 4685278,
+      "name": "Luther Burden III",
+      "pos": "WR",
+      "pro_team_id": 3,
+      "slot": "BENCH",
+      "injury_status": "ACTIVE",
+      "injury_type": null,
+      "injury_return": null,
+      "points": 7.5,
+      "projected": 13.05,
+      "played": true,
+      "scoring": [
+       {
+        "stat": 42,
+        "value": 44,
+        "points": 4.4
+       },
+       {
+        "stat": 53,
+        "value": 3,
+        "points": 3
+       },
+       {
+        "stat": 24,
+        "value": 1,
+        "points": 0.1
+       },
+       {
+        "stat": 23,
+        "value": 1,
+        "points": 0
+       },
+       {
+        "stat": 58,
+        "value": 7,
+        "points": 0
+       }
+      ],
+      "game_state": "post",
+      "game_clock": null,
+      "kickoff": "2026-11-26T18:00Z"
+     },
+     {
+      "player_id": 16737,
+      "name": "Mike Evans",
+      "pos": "WR",
+      "pro_team_id": 25,
+      "slot": "WR",
+      "injury_status": "ACTIVE",
+      "injury_type": null,
+      "injury_return": null,
+      "points": 5.9,
+      "projected": 13.26,
+      "played": true,
+      "scoring": [
+       {
+        "stat": 42,
+        "value": 39,
+        "points": 3.9
+       },
+       {
+        "stat": 53,
+        "value": 2,
+        "points": 2
+       },
+       {
+        "stat": 58,
+        "value": 8,
+        "points": 0
+       }
+      ],
+      "game_state": "post",
+      "game_clock": null,
+      "kickoff": "2026-11-29T21:25Z"
+     },
+     {
+      "player_id": 4360310,
+      "name": "Trevor Lawrence",
+      "pos": "QB",
+      "pro_team_id": 30,
+      "slot": "QB",
+      "injury_status": "ACTIVE",
+      "injury_type": null,
+      "injury_return": null,
+      "points": 16.42,
+      "projected": 23.26,
+      "played": true,
+      "scoring": [
+       {
+        "stat": 3,
+        "value": 258,
+        "points": 10.32
+       },
+       {
+        "stat": 25,
+        "value": 1,
+        "points": 6
+       },
+       {
+        "stat": 24,
+        "value": 1,
+        "points": 0.1
+       },
+       {
+        "stat": 0,
+        "value": 31,
+        "points": 0
+       },
+       {
+        "stat": 1,
+        "value": 25,
+        "points": 0
+       },
+       {
+        "stat": 23,
+        "value": 2,
+        "points": 0
+       },
+       {
+        "stat": 64,
+        "value": 1,
+        "points": 0
+       }
+      ],
+      "game_state": "post",
+      "game_clock": null,
+      "kickoff": "2026-11-29T18:00Z"
+     },
+     {
+      "player_id": 4695883,
+      "name": "Jalen Coker",
+      "pos": "WR",
+      "pro_team_id": 29,
+      "slot": "BENCH",
+      "injury_status": "ACTIVE",
+      "injury_type": null,
+      "injury_return": null,
+      "points": 28.2,
+      "projected": 9.02,
+      "played": true,
+      "scoring": [
+       {
+        "stat": 42,
+        "value": 162,
+        "points": 16.2
+       },
+       {
+        "stat": 43,
+        "value": 1,
+        "points": 6
+       },
+       {
+        "stat": 53,
+        "value": 6,
+        "points": 6
+       },
+       {
+        "stat": 58,
+        "value": 7,
+        "points": 0
+       }
+      ],
+      "game_state": "post",
+      "game_clock": null,
+      "kickoff": "2026-12-01T01:15Z"
+     },
+     {
+      "player_id": 4432577,
+      "name": "C.J. Stroud",
+      "pos": "QB",
+      "pro_team_id": 34,
+      "slot": "BENCH",
+      "injury_status": "ACTIVE",
+      "injury_type": null,
+      "injury_return": null,
+      "points": 24.54,
+      "projected": 21.38,
+      "played": true,
+      "scoring": [
+       {
+        "stat": 3,
+        "value": 346,
+        "points": 13.84
+       },
+       {
+        "stat": 4,
+        "value": 2,
+        "points": 8
+       },
+       {
+        "stat": 24,
+        "value": 27,
+        "points": 2.7
+       },
+       {
+        "stat": 0,
+        "value": 42,
+        "points": 0
+       },
+       {
+        "stat": 1,
+        "value": 26,
+        "points": 0
+       },
+       {
+        "stat": 23,
+        "value": 5,
+        "points": 0
+       },
+       {
+        "stat": 64,
+        "value": 8,
+        "points": 0
+       }
+      ],
+      "game_state": "post",
+      "game_clock": null,
+      "kickoff": "2026-11-29T18:00Z"
+     },
+     {
+      "player_id": -16030,
+      "name": "Jaguars D/ST",
+      "pos": "DST",
+      "pro_team_id": 30,
+      "slot": "DST",
+      "injury_status": null,
+      "injury_type": null,
+      "injury_return": null,
+      "points": 2,
+      "projected": 6.7,
+      "played": true,
+      "scoring": [
+       {
+        "stat": 99,
+        "value": 3,
+        "points": 3
+       },
+       {
+        "stat": 132,
+        "value": 1,
+        "points": -1
+       },
+       {
+        "stat": 120,
+        "value": 20,
+        "points": 0
+       },
+       {
+        "stat": 127,
+        "value": 364,
+        "points": 0
+       }
+      ],
+      "game_state": "post",
+      "game_clock": null,
+      "kickoff": "2026-11-29T18:00Z"
+     },
+     {
+      "player_id": 4870653,
+      "name": "KC Concepcion",
+      "pos": "WR",
+      "pro_team_id": 5,
+      "slot": "BENCH",
+      "injury_status": "ACTIVE",
+      "injury_type": null,
+      "injury_return": null,
+      "points": 11.3,
+      "projected": 12.37,
+      "played": true,
+      "scoring": [
+       {
+        "stat": 42,
+        "value": 62,
+        "points": 6.2
+       },
+       {
+        "stat": 53,
+        "value": 5,
+        "points": 5
+       },
+       {
+        "stat": 24,
+        "value": 1,
+        "points": 0.1
+       },
+       {
+        "stat": 23,
+        "value": 1,
+        "points": 0
+       },
+       {
+        "stat": 58,
+        "value": 8,
+        "points": 0
+       }
+      ],
+      "game_state": "post",
+      "game_clock": null,
+      "kickoff": "2026-11-30T01:20Z"
+     },
+     {
+      "player_id": 4702555,
+      "name": "Jonah Coleman",
+      "pos": "RB",
+      "pro_team_id": 7,
+      "slot": "FLEX",
+      "injury_status": "ACTIVE",
+      "injury_type": null,
+      "injury_return": null,
+      "points": 15.2,
+      "projected": 15.95,
+      "played": true,
+      "scoring": [
+       {
+        "stat": 53,
+        "value": 8,
+        "points": 8
+       },
+       {
+        "stat": 42,
+        "value": 46,
+        "points": 4.6
+       },
+       {
+        "stat": 24,
+        "value": 26,
+        "points": 2.6
+       },
+       {
+        "stat": 23,
+        "value": 15,
+        "points": 0
+       },
+       {
+        "stat": 58,
+        "value": 10,
+        "points": 0
+       }
+      ],
+      "game_state": "post",
+      "game_clock": null,
+      "kickoff": "2026-11-27T20:00Z"
+     },
+     {
+      "player_id": 4258173,
+      "name": "Nico Collins",
+      "pos": "WR",
+      "pro_team_id": 34,
+      "slot": "WR",
+      "injury_status": "ACTIVE",
+      "injury_type": null,
+      "injury_return": null,
+      "points": 16.2,
+      "projected": 15.24,
+      "played": true,
+      "scoring": [
+       {
+        "stat": 42,
+        "value": 102,
+        "points": 10.2
+       },
+       {
+        "stat": 53,
+        "value": 6,
+        "points": 6
+       },
+       {
+        "stat": 58,
+        "value": 8,
+        "points": 0
+       }
+      ],
+      "game_state": "post",
+      "game_clock": null,
+      "kickoff": "2026-11-29T18:00Z"
+     },
+     {
+      "player_id": 2971573,
+      "name": "Ka'imi Fairbairn",
+      "pos": "K",
+      "pro_team_id": 34,
+      "slot": "K",
+      "injury_status": "ACTIVE",
+      "injury_type": null,
+      "injury_return": null,
+      "points": 17,
+      "projected": 9.76,
+      "played": true,
+      "scoring": [
+       {
+        "stat": 77,
+        "value": 2,
+        "points": 8
+       },
+       {
+        "stat": 198,
+        "value": 1,
+        "points": 5
+       },
+       {
+        "stat": 80,
+        "value": 1,
+        "points": 3
+       },
+       {
+        "stat": 86,
+        "value": 2,
+        "points": 2
+       },
+       {
+        "stat": 85,
+        "value": 1,
+        "points": -1
+       },
+       {
+        "stat": 84,
+        "value": 5,
+        "points": 0
+       },
+       {
+        "stat": 87,
+        "value": 2,
+        "points": 0
+       }
+      ],
+      "game_state": "post",
+      "game_clock": null,
+      "kickoff": "2026-11-29T18:00Z"
+     },
+     {
+      "player_id": 4360635,
+      "name": "Chig Okonkwo",
+      "pos": "TE",
+      "pro_team_id": 28,
+      "slot": "TE",
+      "injury_status": "ACTIVE",
+      "injury_type": null,
+      "injury_return": null,
+      "points": 6.8,
+      "projected": 9.37,
+      "played": true,
+      "scoring": [
+       {
+        "stat": 53,
+        "value": 4,
+        "points": 4
+       },
+       {
+        "stat": 42,
+        "value": 28,
+        "points": 2.8
+       },
+       {
+        "stat": 58,
+        "value": 7,
+        "points": 0
+       }
+      ],
+      "game_state": "post",
+      "game_clock": null,
+      "kickoff": "2026-11-29T21:25Z"
+     },
+     {
+      "player_id": 4612826,
+      "name": "Ladd McConkey",
+      "pos": "WR",
+      "pro_team_id": 24,
+      "slot": "BENCH",
+      "injury_status": "ACTIVE",
+      "injury_type": null,
+      "injury_return": null,
+      "points": 5.8,
+      "projected": 11.76,
+      "played": true,
+      "scoring": [
+       {
+        "stat": 42,
+        "value": 38,
+        "points": 3.8
+       },
+       {
+        "stat": 53,
+        "value": 2,
+        "points": 2
+       },
+       {
+        "stat": 58,
+        "value": 6,
+        "points": 0
+       }
+      ],
+      "game_state": "post",
+      "game_clock": null,
+      "kickoff": "2026-11-29T21:05Z"
+     }
+    ]
+   }
+  },
+  {
+   "id": 47,
+   "winner": "AWAY",
+   "home": {
+    "team_id": 2,
+    "points": 134.66,
+    "projected": 134.07,
+    "win_probability": null,
+    "lineup": [
+     {
+      "player_id": 4430878,
+      "name": "Jaxon Smith-Njigba",
+      "pos": "WR",
+      "pro_team_id": 26,
+      "slot": "FLEX",
+      "injury_status": "ACTIVE",
+      "injury_type": null,
+      "injury_return": null,
+      "points": 26.8,
+      "projected": 21.1,
+      "played": true,
+      "scoring": [
+       {
+        "stat": 42,
+        "value": 138,
+        "points": 13.8
+       },
+       {
+        "stat": 53,
+        "value": 7,
+        "points": 7
+       },
+       {
+        "stat": 43,
+        "value": 1,
+        "points": 6
+       },
+       {
+        "stat": 0,
+        "value": 1,
+        "points": 0
+       },
+       {
+        "stat": 58,
+        "value": 8,
+        "points": 0
+       }
+      ],
+      "game_state": "post",
+      "game_clock": null,
+      "kickoff": "2026-11-29T21:25Z"
+     },
+     {
+      "player_id": 4241389,
+      "name": "CeeDee Lamb",
+      "pos": "WR",
+      "pro_team_id": 6,
+      "slot": "WR",
+      "injury_status": "ACTIVE",
+      "injury_type": null,
+      "injury_return": null,
+      "points": 20.4,
+      "projected": 20.35,
+      "played": true,
+      "scoring": [
+       {
+        "stat": 42,
+        "value": 134,
+        "points": 13.4
+       },
+       {
+        "stat": 53,
+        "value": 7,
+        "points": 7
+       },
+       {
+        "stat": 58,
+        "value": 10,
+        "points": 0
+       }
+      ],
+      "game_state": "post",
+      "game_clock": null,
+      "kickoff": "2026-11-26T21:30Z"
+     },
+     {
+      "player_id": 4890973,
+      "name": "Ashton Jeanty",
+      "pos": "RB",
+      "pro_team_id": 13,
+      "slot": "RB",
+      "injury_status": "ACTIVE",
+      "injury_type": null,
+      "injury_return": null,
+      "points": 13.8,
+      "projected": 15.66,
+      "played": true,
+      "scoring": [
+       {
+        "stat": 42,
+        "value": 66,
+        "points": 6.6
+       },
+       {
+        "stat": 24,
+        "value": 42,
+        "points": 4.2
+       },
+       {
+        "stat": 53,
+        "value": 3,
+        "points": 3
+       },
+       {
+        "stat": 23,
+        "value": 15,
+        "points": 0
+       },
+       {
+        "stat": 58,
+        "value": 3,
+        "points": 0
+       }
+      ],
+      "game_state": "post",
+      "game_clock": null,
+      "kickoff": "2026-11-30T01:20Z"
+     },
+     {
+      "player_id": 4567048,
+      "name": "Kenneth Walker III",
+      "pos": "RB",
+      "pro_team_id": 12,
+      "slot": "BENCH",
+      "injury_status": "ACTIVE",
+      "injury_type": null,
+      "injury_return": null,
+      "points": 0,
+      "projected": 0,
+      "played": true,
+      "scoring": [],
+      "game_state": "post",
+      "game_clock": null,
+      "kickoff": "2026-11-27T01:20Z"
+     },
+     {
+      "player_id": 4567750,
+      "name": "Emeka Egbuka",
+      "pos": "WR",
+      "pro_team_id": 27,
+      "slot": "BENCH",
+      "injury_status": "ACTIVE",
+      "injury_type": null,
+      "injury_return": null,
+      "points": 20.4,
+      "projected": 10.35,
+      "played": true,
+      "scoring": [
+       {
+        "stat": 42,
+        "value": 74,
+        "points": 7.4
+       },
+       {
+        "stat": 53,
+        "value": 7,
+        "points": 7
+       },
+       {
+        "stat": 43,
+        "value": 1,
+        "points": 6
+       },
+       {
+        "stat": 58,
+        "value": 9,
+        "points": 0
+       }
+      ],
+      "game_state": "post",
+      "game_clock": null,
+      "kickoff": "2026-12-01T01:15Z"
+     },
+     {
+      "player_id": 4259545,
+      "name": "D'Andre Swift",
+      "pos": "RB",
+      "pro_team_id": 3,
+      "slot": "BENCH",
+      "injury_status": "ACTIVE",
+      "injury_type": null,
+      "injury_return": null,
+      "points": 29.2,
+      "projected": 14.15,
+      "played": true,
+      "scoring": [
+       {
+        "stat": 42,
+        "value": 97,
+        "points": 9.7
+       },
+       {
+        "stat": 53,
+        "value": 7,
+        "points": 7
+       },
+       {
+        "stat": 24,
+        "value": 65,
+        "points": 6.5
+       },
+       {
+        "stat": 25,
+        "value": 1,
+        "points": 6
+       },
+       {
+        "stat": 23,
+        "value": 9,
+        "points": 0
+       },
+       {
+        "stat": 58,
+        "value": 8,
+        "points": 0
+       }
+      ],
+      "game_state": "post",
+      "game_clock": null,
+      "kickoff": "2026-11-26T18:00Z"
+     },
+     {
+      "player_id": 4696981,
+      "name": "Cam Skattebo",
+      "pos": "RB",
+      "pro_team_id": 19,
+      "slot": "RB",
+      "injury_status": "QUESTIONABLE",
+      "injury_type": "Calf",
+      "injury_return": "2026-12-06",
+      "points": 7.3,
+      "projected": 17.4,
+      "played": true,
+      "scoring": [
+       {
+        "stat": 24,
+        "value": 53,
+        "points": 5.3
+       },
+       {
+        "stat": 42,
+        "value": 10,
+        "points": 1
+       },
+       {
+        "stat": 53,
+        "value": 1,
+        "points": 1
+       },
+       {
+        "stat": 23,
+        "value": 13,
+        "points": 0
+       },
+       {
+        "stat": 58,
+        "value": 1,
+        "points": 0
+       }
+      ],
+      "game_state": "post",
+      "game_clock": null,
+      "kickoff": "2026-11-29T18:00Z"
+     },
+     {
+      "player_id": 4431611,
+      "name": "Caleb Williams",
+      "pos": "QB",
+      "pro_team_id": 3,
+      "slot": "BENCH",
+      "injury_status": "QUESTIONABLE",
+      "injury_type": "Abdomen",
+      "injury_return": "2026-12-06",
+      "points": 25.3,
+      "projected": 15.9,
+      "played": true,
+      "scoring": [
+       {
+        "stat": 3,
+        "value": 345,
+        "points": 13.8
+       },
+       {
+        "stat": 4,
+        "value": 2,
+        "points": 8
+       },
+       {
+        "stat": 26,
+        "value": 1,
+        "points": 2
+       },
+       {
+        "stat": 24,
+        "value": 15,
+        "points": 1.5
+       },
+       {
+        "stat": 0,
+        "value": 44,
+        "points": 0
+       },
+       {
+        "stat": 1,
+        "value": 30,
+        "points": 0
+       },
+       {
+        "stat": 23,
+        "value": 3,
+        "points": 0
+       },
+       {
+        "stat": 64,
+        "value": 4,
+        "points": 0
+       }
+      ],
+      "game_state": "post",
+      "game_clock": null,
+      "kickoff": "2026-11-26T18:00Z"
+     },
+     {
+      "player_id": 4701936,
+      "name": "Matthew Golden",
+      "pos": "WR",
+      "pro_team_id": 9,
+      "slot": "WR",
+      "injury_status": "ACTIVE",
+      "injury_type": null,
+      "injury_return": null,
+      "points": 4.9,
+      "projected": 16.02,
+      "played": true,
+      "scoring": [
+       {
+        "stat": 42,
+        "value": 39,
+        "points": 3.9
+       },
+       {
+        "stat": 53,
+        "value": 1,
+        "points": 1
+       },
+       {
+        "stat": 58,
+        "value": 5,
+        "points": 0
+       }
+      ],
+      "game_state": "post",
+      "game_clock": null,
+      "kickoff": "2026-11-26T01:00Z"
+     },
+     {
+      "player_id": -16023,
+      "name": "Steelers D/ST",
+      "pos": "DST",
+      "pro_team_id": 23,
+      "slot": "DST",
+      "injury_status": null,
+      "injury_type": null,
+      "injury_return": null,
+      "points": 26,
+      "projected": 6.7,
+      "played": true,
+      "scoring": [
+       {
+        "stat": 103,
+        "value": 1,
+        "points": 6
+       },
+       {
+        "stat": 104,
+        "value": 1,
+        "points": 6
+       },
+       {
+        "stat": 90,
+        "value": 1,
+        "points": 4
+       },
+       {
+        "stat": 95,
+        "value": 2,
+        "points": 4
+       },
+       {
+        "stat": 96,
+        "value": 1,
+        "points": 2
+       },
+       {
+        "stat": 99,
+        "value": 2,
+        "points": 2
+       },
+       {
+        "stat": 130,
+        "value": 1,
+        "points": 2
+       },
+       {
+        "stat": 120,
+        "value": 3,
+        "points": 0
+       },
+       {
+        "stat": 127,
+        "value": 205,
+        "points": 0
+       }
+      ],
+      "game_state": "post",
+      "game_clock": null,
+      "kickoff": "2026-11-27T20:00Z"
+     },
+     {
+      "player_id": 4575131,
+      "name": "Jacory Croskey-Merritt",
+      "pos": "RB",
+      "pro_team_id": 28,
+      "slot": "IR",
+      "injury_status": "ACTIVE",
+      "injury_type": null,
+      "injury_return": null,
+      "points": 15.7,
+      "projected": 11.42,
+      "played": true,
+      "scoring": [
+       {
+        "stat": 25,
+        "value": 2,
+        "points": 12
+       },
+       {
+        "stat": 53,
+        "value": 2,
+        "points": 2
+       },
+       {
+        "stat": 24,
+        "value": 14,
+        "points": 1.4
+       },
+       {
+        "stat": 42,
+        "value": 3,
+        "points": 0.3
+       },
+       {
+        "stat": 23,
+        "value": 12,
+        "points": 0
+       },
+       {
+        "stat": 58,
+        "value": 4,
+        "points": 0
+       }
+      ],
+      "game_state": "post",
+      "game_clock": null,
+      "kickoff": "2026-11-29T21:25Z"
+     },
+     {
+      "player_id": 4608686,
+      "name": "Kyle Monangai",
+      "pos": "RB",
+      "pro_team_id": 3,
+      "slot": "BENCH",
+      "injury_status": "ACTIVE",
+      "injury_type": null,
+      "injury_return": null,
+      "points": 15.9,
+      "projected": 7.85,
+      "played": true,
+      "scoring": [
+       {
+        "stat": 25,
+        "value": 2,
+        "points": 12
+       },
+       {
+        "stat": 24,
+        "value": 15,
+        "points": 1.5
+       },
+       {
+        "stat": 42,
+        "value": 14,
+        "points": 1.4
+       },
+       {
+        "stat": 53,
+        "value": 1,
+        "points": 1
+       },
+       {
+        "stat": 23,
+        "value": 8,
+        "points": 0
+       },
+       {
+        "stat": 58,
+        "value": 2,
+        "points": 0
+       }
+      ],
+      "game_state": "post",
+      "game_clock": null,
+      "kickoff": "2026-11-26T18:00Z"
+     },
+     {
+      "player_id": 3139477,
+      "name": "Patrick Mahomes",
+      "pos": "QB",
+      "pro_team_id": 12,
+      "slot": "QB",
+      "injury_status": "ACTIVE",
+      "injury_type": null,
+      "injury_return": null,
+      "points": 7.16,
+      "projected": 17.28,
+      "played": true,
+      "scoring": [
+       {
+        "stat": 3,
+        "value": 174,
+        "points": 6.96
+       },
+       {
+        "stat": 24,
+        "value": 2,
+        "points": 0.2
+       },
+       {
+        "stat": 0,
+        "value": 29,
+        "points": 0
+       },
+       {
+        "stat": 1,
+        "value": 16,
+        "points": 0
+       },
+       {
+        "stat": 23,
+        "value": 3,
+        "points": 0
+       },
+       {
+        "stat": 64,
+        "value": 1,
+        "points": 0
+       }
+      ],
+      "game_state": "post",
+      "game_clock": null,
+      "kickoff": "2026-11-27T01:20Z"
+     },
+     {
+      "player_id": 17372,
+      "name": "Chris Boswell",
+      "pos": "K",
+      "pro_team_id": 23,
+      "slot": "K",
+      "injury_status": "ACTIVE",
+      "injury_type": null,
+      "injury_return": null,
+      "points": 10,
+      "projected": 8.66,
+      "played": true,
+      "scoring": [
+       {
+        "stat": 77,
+        "value": 1,
+        "points": 4
+       },
+       {
+        "stat": 80,
+        "value": 1,
+        "points": 3
+       },
+       {
+        "stat": 86,
+        "value": 3,
+        "points": 3
+       },
+       {
+        "stat": 84,
+        "value": 2,
+        "points": 0
+       },
+       {
+        "stat": 87,
+        "value": 3,
+        "points": 0
+       }
+      ],
+      "game_state": "post",
+      "game_clock": null,
+      "kickoff": "2026-11-27T20:00Z"
+     },
+     {
+      "player_id": 3046439,
+      "name": "Hunter Henry",
+      "pos": "TE",
+      "pro_team_id": 17,
+      "slot": "BENCH",
+      "injury_status": "ACTIVE",
+      "injury_type": null,
+      "injury_return": null,
+      "points": 8.8,
+      "projected": 7.1,
+      "played": true,
+      "scoring": [
+       {
+        "stat": 53,
+        "value": 5,
+        "points": 5
+       },
+       {
+        "stat": 42,
+        "value": 38,
+        "points": 3.8
+       },
+       {
+        "stat": 58,
+        "value": 5,
+        "points": 0
+       }
+      ],
+      "game_state": "post",
+      "game_clock": null,
+      "kickoff": "2026-11-29T21:05Z"
+     },
+     {
+      "player_id": 4685512,
+      "name": "Jadarian Price",
+      "pos": "RB",
+      "pro_team_id": 26,
+      "slot": "BENCH",
+      "injury_status": "ACTIVE",
+      "injury_type": null,
+      "injury_return": null,
+      "points": 4.4,
+      "projected": 7.92,
+      "played": true,
+      "scoring": [
+       {
+        "stat": 24,
+        "value": 27,
+        "points": 2.7
+       },
+       {
+        "stat": 53,
+        "value": 1,
+        "points": 1
+       },
+       {
+        "stat": 42,
+        "value": 7,
+        "points": 0.7
+       },
+       {
+        "stat": 23,
+        "value": 8,
+        "points": 0
+       },
+       {
+        "stat": 58,
+        "value": 1,
+        "points": 0
+       }
+      ],
+      "game_state": "post",
+      "game_clock": null,
+      "kickoff": "2026-11-29T21:25Z"
+     },
+     {
+      "player_id": 4036133,
+      "name": "T.J. Hockenson",
+      "pos": "TE",
+      "pro_team_id": 16,
+      "slot": "TE",
+      "injury_status": "ACTIVE",
+      "injury_type": null,
+      "injury_return": null,
+      "points": 18.3,
+      "projected": 10.89,
+      "played": true,
+      "scoring": [
+       {
+        "stat": 42,
+        "value": 73,
+        "points": 7.3
+       },
+       {
+        "stat": 43,
+        "value": 1,
+        "points": 6
+       },
+       {
+        "stat": 53,
+        "value": 5,
+        "points": 5
+       },
+       {
+        "stat": 58,
+        "value": 6,
+        "points": 0
+       }
+      ],
+      "game_state": "post",
+      "game_clock": null,
+      "kickoff": "2026-11-29T18:00Z"
+     }
+    ]
+   },
+   "away": {
+    "team_id": 6,
+    "points": 163.54,
+    "projected": 135.4,
+    "win_probability": null,
+    "lineup": [
+     {
+      "player_id": 4429795,
+      "name": "Jahmyr Gibbs",
+      "pos": "RB",
+      "pro_team_id": 8,
+      "slot": "RB",
+      "injury_status": "ACTIVE",
+      "injury_type": null,
+      "injury_return": null,
+      "points": 48.2,
+      "projected": 26.18,
+      "played": true,
+      "scoring": [
+       {
+        "stat": 24,
+        "value": 205,
+        "points": 20.5
+       },
+       {
+        "stat": 25,
+        "value": 3,
+        "points": 18
+       },
+       {
+        "stat": 53,
+        "value": 5,
+        "points": 5
+       },
+       {
+        "stat": 42,
+        "value": 47,
+        "points": 4.7
+       },
+       {
+        "stat": 23,
+        "value": 21,
+        "points": 0
+       },
+       {
+        "stat": 58,
+        "value": 5,
+        "points": 0
+       }
+      ],
+      "game_state": "post",
+      "game_clock": null,
+      "kickoff": "2026-11-26T18:00Z"
+     },
+     {
+      "player_id": 4426502,
+      "name": "Drake London",
+      "pos": "WR",
+      "pro_team_id": 1,
+      "slot": "WR",
+      "injury_status": "ACTIVE",
+      "injury_type": null,
+      "injury_return": null,
+      "points": 16.8,
+      "projected": 14.18,
+      "played": true,
+      "scoring": [
+       {
+        "stat": 42,
+        "value": 108,
+        "points": 10.8
+       },
+       {
+        "stat": 53,
+        "value": 6,
+        "points": 6
+       },
+       {
+        "stat": 58,
+        "value": 10,
+        "points": 0
+       }
+      ],
+      "game_state": "post",
+      "game_clock": null,
+      "kickoff": "2026-11-29T18:00Z"
+     },
+     {
+      "player_id": 4047646,
+      "name": "A.J. Brown",
+      "pos": "WR",
+      "pro_team_id": 17,
+      "slot": "IR",
+      "injury_status": "INJURY_RESERVE",
+      "injury_type": "Hamstring",
+      "injury_return": "2026-12-27",
+      "points": 0,
+      "projected": 0,
+      "played": true,
+      "scoring": [],
+      "game_state": "post",
+      "game_clock": null,
+      "kickoff": "2026-11-29T21:05Z"
+     },
+     {
+      "player_id": 4430737,
+      "name": "Kyren Williams",
+      "pos": "RB",
+      "pro_team_id": 14,
+      "slot": "BENCH",
+      "injury_status": "QUESTIONABLE",
+      "injury_type": "Toe",
+      "injury_return": "2026-12-03",
+      "points": 16.5,
+      "projected": 17.09,
+      "played": true,
+      "scoring": [
+       {
+        "stat": 25,
+        "value": 1,
+        "points": 6
+       },
+       {
+        "stat": 24,
+        "value": 46,
+        "points": 4.6
+       },
+       {
+        "stat": 53,
+        "value": 4,
+        "points": 4
+       },
+       {
+        "stat": 42,
+        "value": 19,
+        "points": 1.9
+       },
+       {
+        "stat": 23,
+        "value": 12,
+        "points": 0
+       },
+       {
+        "stat": 58,
+        "value": 5,
+        "points": 0
+       }
+      ],
+      "game_state": "post",
+      "game_clock": null,
+      "kickoff": "2026-11-26T01:00Z"
+     },
+     {
+      "player_id": 4569618,
+      "name": "Garrett Wilson",
+      "pos": "WR",
+      "pro_team_id": 20,
+      "slot": "WR",
+      "injury_status": "ACTIVE",
+      "injury_type": null,
+      "injury_return": null,
+      "points": 11.4,
+      "projected": 14.27,
+      "played": true,
+      "scoring": [
+       {
+        "stat": 42,
+        "value": 94,
+        "points": 9.4
+       },
+       {
+        "stat": 53,
+        "value": 4,
+        "points": 4
+       },
+       {
+        "stat": 72,
+        "value": 1,
+        "points": -2
+       },
+       {
+        "stat": 58,
+        "value": 5,
+        "points": 0
+       }
+      ],
+      "game_state": "post",
+      "game_clock": null,
+      "kickoff": "2026-11-29T18:00Z"
+     },
+     {
+      "player_id": 4431459,
+      "name": "Tyler Warren",
+      "pos": "TE",
+      "pro_team_id": 11,
+      "slot": "BENCH",
+      "injury_status": "ACTIVE",
+      "injury_type": null,
+      "injury_return": null,
+      "points": 12.3,
+      "projected": 7.49,
+      "played": true,
+      "scoring": [
+       {
+        "stat": 42,
+        "value": 63,
+        "points": 6.3
+       },
+       {
+        "stat": 53,
+        "value": 6,
+        "points": 6
+       },
+       {
+        "stat": 58,
+        "value": 9,
+        "points": 0
+       }
+      ],
+      "game_state": "post",
+      "game_clock": null,
+      "kickoff": "2026-11-29T18:00Z"
+     },
+     {
+      "player_id": 3915511,
+      "name": "Joe Burrow",
+      "pos": "QB",
+      "pro_team_id": 4,
+      "slot": "QB",
+      "injury_status": "QUESTIONABLE",
+      "injury_type": "Ankle",
+      "injury_return": "2026-12-06",
+      "points": 19.14,
+      "projected": 22.38,
+      "played": true,
+      "scoring": [
+       {
+        "stat": 25,
+        "value": 1,
+        "points": 6
+       },
+       {
+        "stat": 3,
+        "value": 141,
+        "points": 5.64
+       },
+       {
+        "stat": 4,
+        "value": 1,
+        "points": 4
+       },
+       {
+        "stat": 24,
+        "value": 35,
+        "points": 3.5
+       },
+       {
+        "stat": 0,
+        "value": 19,
+        "points": 0
+       },
+       {
+        "stat": 1,
+        "value": 11,
+        "points": 0
+       },
+       {
+        "stat": 23,
+        "value": 8,
+        "points": 0
+       },
+       {
+        "stat": 64,
+        "value": 2,
+        "points": 0
+       }
+      ],
+      "game_state": "post",
+      "game_clock": null,
+      "kickoff": "2026-11-29T18:00Z"
+     },
+     {
+      "player_id": 4569987,
+      "name": "Jaylen Warren",
+      "pos": "RB",
+      "pro_team_id": 23,
+      "slot": "RB",
+      "injury_status": "ACTIVE",
+      "injury_type": null,
+      "injury_return": null,
+      "points": 5.6,
+      "projected": 14.48,
+      "played": true,
+      "scoring": [
+       {
+        "stat": 24,
+        "value": 46,
+        "points": 4.6
+       },
+       {
+        "stat": 53,
+        "value": 1,
+        "points": 1
+       },
+       {
+        "stat": 23,
+        "value": 20,
+        "points": 0
+       },
+       {
+        "stat": 58,
+        "value": 2,
+        "points": 0
+       }
+      ],
+      "game_state": "post",
+      "game_clock": null,
+      "kickoff": "2026-11-27T20:00Z"
+     },
+     {
+      "player_id": 5083076,
+      "name": "Harold Fannin Jr.",
+      "pos": "TE",
+      "pro_team_id": 5,
+      "slot": "TE",
+      "injury_status": "ACTIVE",
+      "injury_type": null,
+      "injury_return": null,
+      "points": 10.9,
+      "projected": 11.46,
+      "played": true,
+      "scoring": [
+       {
+        "stat": 53,
+        "value": 6,
+        "points": 6
+       },
+       {
+        "stat": 42,
+        "value": 52,
+        "points": 5.2
+       },
+       {
+        "stat": 24,
+        "value": -3,
+        "points": -0.3
+       },
+       {
+        "stat": 23,
+        "value": 1,
+        "points": 0
+       },
+       {
+        "stat": 58,
+        "value": 7,
+        "points": 0
+       }
+      ],
+      "game_state": "post",
+      "game_clock": null,
+      "kickoff": "2026-11-30T01:20Z"
+     },
+     {
+      "player_id": 12483,
+      "name": "Matthew Stafford",
+      "pos": "QB",
+      "pro_team_id": 14,
+      "slot": "BENCH",
+      "injury_status": "ACTIVE",
+      "injury_type": null,
+      "injury_return": null,
+      "points": 3.6,
+      "projected": 14.73,
+      "played": true,
+      "scoring": [
+       {
+        "stat": 3,
+        "value": 140,
+        "points": 5.6
+       },
+       {
+        "stat": 20,
+        "value": 1,
+        "points": -2
+       },
+       {
+        "stat": 0,
+        "value": 23,
+        "points": 0
+       },
+       {
+        "stat": 1,
+        "value": 16,
+        "points": 0
+       },
+       {
+        "stat": 23,
+        "value": 1,
+        "points": 0
+       },
+       {
+        "stat": 64,
+        "value": 1,
+        "points": 0
+       }
+      ],
+      "game_state": "post",
+      "game_clock": null,
+      "kickoff": "2026-11-26T01:00Z"
+     },
+     {
+      "player_id": 4429096,
+      "name": "Blake Corum",
+      "pos": "RB",
+      "pro_team_id": 14,
+      "slot": "FLEX",
+      "injury_status": "ACTIVE",
+      "injury_type": null,
+      "injury_return": null,
+      "points": 28.5,
+      "projected": 14.14,
+      "played": true,
+      "scoring": [
+       {
+        "stat": 24,
+        "value": 184,
+        "points": 18.4
+       },
+       {
+        "stat": 25,
+        "value": 1,
+        "points": 6
+       },
+       {
+        "stat": 42,
+        "value": 21,
+        "points": 2.1
+       },
+       {
+        "stat": 53,
+        "value": 2,
+        "points": 2
+       },
+       {
+        "stat": 23,
+        "value": 32,
+        "points": 0
+       },
+       {
+        "stat": 58,
+        "value": 3,
+        "points": 0
+       }
+      ],
+      "game_state": "post",
+      "game_clock": null,
+      "kickoff": "2026-11-26T01:00Z"
+     },
+     {
+      "player_id": 4686361,
+      "name": "Cam Little",
+      "pos": "K",
+      "pro_team_id": 30,
+      "slot": "K",
+      "injury_status": "ACTIVE",
+      "injury_type": null,
+      "injury_return": null,
+      "points": 15,
+      "projected": 12.55,
+      "played": true,
+      "scoring": [
+       {
+        "stat": 80,
+        "value": 2,
+        "points": 6
+       },
+       {
+        "stat": 198,
+        "value": 1,
+        "points": 5
+       },
+       {
+        "stat": 86,
+        "value": 4,
+        "points": 4
+       },
+       {
+        "stat": 84,
+        "value": 3,
+        "points": 0
+       },
+       {
+        "stat": 87,
+        "value": 4,
+        "points": 0
+       }
+      ],
+      "game_state": "post",
+      "game_clock": null,
+      "kickoff": "2026-11-29T18:00Z"
+     },
+     {
+      "player_id": 15818,
+      "name": "Keenan Allen",
+      "pos": "WR",
+      "pro_team_id": 25,
+      "slot": "BENCH",
+      "injury_status": "ACTIVE",
+      "injury_type": null,
+      "injury_return": null,
+      "points": 3.3,
+      "projected": 5.91,
+      "played": true,
+      "scoring": [
+       {
+        "stat": 53,
+        "value": 2,
+        "points": 2
+       },
+       {
+        "stat": 42,
+        "value": 13,
+        "points": 1.3
+       },
+       {
+        "stat": 58,
+        "value": 3,
+        "points": 0
+       }
+      ],
+      "game_state": "post",
+      "game_clock": null,
+      "kickoff": "2026-11-29T21:25Z"
+     },
+     {
+      "player_id": 4880281,
+      "name": "Jordyn Tyson",
+      "pos": "WR",
+      "pro_team_id": 18,
+      "slot": "BENCH",
+      "injury_status": "ACTIVE",
+      "injury_type": null,
+      "injury_return": null,
+      "points": 6.8,
+      "projected": 9.93,
+      "played": true,
+      "scoring": [
+       {
+        "stat": 42,
+        "value": 38,
+        "points": 3.8
+       },
+       {
+        "stat": 53,
+        "value": 3,
+        "points": 3
+       },
+       {
+        "stat": 58,
+        "value": 7,
+        "points": 0
+       }
+      ],
+      "game_state": "post",
+      "game_clock": null,
+      "kickoff": "2026-11-29T18:00Z"
+     },
+     {
+      "player_id": 3116365,
+      "name": "Mark Andrews",
+      "pos": "TE",
+      "pro_team_id": 33,
+      "slot": "BENCH",
+      "injury_status": "ACTIVE",
+      "injury_type": null,
+      "injury_return": null,
+      "points": 4,
+      "projected": 6.82,
+      "played": true,
+      "scoring": [
+       {
+        "stat": 42,
+        "value": 20,
+        "points": 2
+       },
+       {
+        "stat": 53,
+        "value": 2,
+        "points": 2
+       },
+       {
+        "stat": 58,
+        "value": 3,
+        "points": 0
+       }
+      ],
+      "game_state": "post",
+      "game_clock": null,
+      "kickoff": "2026-11-29T18:00Z"
+     },
+     {
+      "player_id": -16007,
+      "name": "Broncos D/ST",
+      "pos": "DST",
+      "pro_team_id": 7,
+      "slot": "DST",
+      "injury_status": null,
+      "injury_type": null,
+      "injury_return": null,
+      "points": 8,
+      "projected": 5.77,
+      "played": true,
+      "scoring": [
+       {
+        "stat": 96,
+        "value": 1,
+        "points": 2
+       },
+       {
+        "stat": 98,
+        "value": 1,
+        "points": 2
+       },
+       {
+        "stat": 130,
+        "value": 1,
+        "points": 2
+       },
+       {
+        "stat": 92,
+        "value": 1,
+        "points": 1
+       },
+       {
+        "stat": 99,
+        "value": 1,
+        "points": 1
+       },
+       {
+        "stat": 120,
+        "value": 15,
+        "points": 0
+       },
+       {
+        "stat": 127,
+        "value": 247,
+        "points": 0
+       }
+      ],
+      "game_state": "post",
+      "game_clock": null,
+      "kickoff": "2026-11-27T20:00Z"
+     },
+     {
+      "player_id": 4685382,
+      "name": "Omarion Hampton",
+      "pos": "RB",
+      "pro_team_id": 24,
+      "slot": "BENCH",
+      "injury_status": "ACTIVE",
+      "injury_type": null,
+      "injury_return": null,
+      "points": 19.9,
+      "projected": 13.97,
+      "played": true,
+      "scoring": [
+       {
+        "stat": 24,
+        "value": 100,
+        "points": 10
+       },
+       {
+        "stat": 25,
+        "value": 1,
+        "points": 6
+       },
+       {
+        "stat": 53,
+        "value": 2,
+        "points": 2
+       },
+       {
+        "stat": 42,
+        "value": 19,
+        "points": 1.9
+       },
+       {
+        "stat": 23,
+        "value": 22,
+        "points": 0
+       },
+       {
+        "stat": 58,
+        "value": 2,
+        "points": 0
+       }
+      ],
+      "game_state": "post",
+      "game_clock": null,
+      "kickoff": "2026-11-29T21:05Z"
+     }
+    ]
+   }
+  },
+  {
+   "id": 48,
+   "winner": "AWAY",
+   "home": {
+    "team_id": 4,
+    "points": 83.1,
+    "projected": 111.88,
+    "win_probability": null,
+    "lineup": [
+     {
+      "player_id": 3117251,
+      "name": "Christian McCaffrey",
+      "pos": "RB",
+      "pro_team_id": 25,
+      "slot": "RB",
+      "injury_status": "ACTIVE",
+      "injury_type": null,
+      "injury_return": null,
+      "points": 19.1,
+      "projected": 18.1,
+      "played": true,
+      "scoring": [
+       {
+        "stat": 43,
+        "value": 1,
+        "points": 6
+       },
+       {
+        "stat": 24,
+        "value": 55,
+        "points": 5.5
+       },
+       {
+        "stat": 53,
+        "value": 5,
+        "points": 5
+       },
+       {
+        "stat": 42,
+        "value": 26,
+        "points": 2.6
+       },
+       {
+        "stat": 23,
+        "value": 13,
+        "points": 0
+       },
+       {
+        "stat": 58,
+        "value": 6,
+        "points": 0
+       }
+      ],
+      "game_state": "post",
+      "game_clock": null,
+      "kickoff": "2026-11-29T21:25Z"
+     },
+     {
+      "player_id": 3929630,
+      "name": "Saquon Barkley",
+      "pos": "RB",
+      "pro_team_id": 21,
+      "slot": "RB",
+      "injury_status": "QUESTIONABLE",
+      "injury_type": "Neck",
+      "injury_return": "2026-12-06",
+      "points": 0.7,
+      "projected": 14.19,
+      "played": true,
+      "scoring": [
+       {
+        "stat": 24,
+        "value": 7,
+        "points": 0.7
+       },
+       {
+        "stat": 23,
+        "value": 5,
+        "points": 0
+       }
+      ],
+      "game_state": "post",
+      "game_clock": null,
+      "kickoff": "2026-11-26T21:30Z"
+     },
+     {
+      "player_id": 4361307,
+      "name": "Trey McBride",
+      "pos": "TE",
+      "pro_team_id": 22,
+      "slot": "TE",
+      "injury_status": "ACTIVE",
+      "injury_type": null,
+      "injury_return": null,
+      "points": 18.7,
+      "projected": 14.38,
+      "played": true,
+      "scoring": [
+       {
+        "stat": 42,
+        "value": 67,
+        "points": 6.7
+       },
+       {
+        "stat": 43,
+        "value": 1,
+        "points": 6
+       },
+       {
+        "stat": 53,
+        "value": 6,
+        "points": 6
+       },
+       {
+        "stat": 58,
+        "value": 9,
+        "points": 0
+       }
+      ],
+      "game_state": "post",
+      "game_clock": null,
+      "kickoff": "2026-11-29T21:25Z"
+     },
+     {
+      "player_id": 4361370,
+      "name": "Chris Olave",
+      "pos": "WR",
+      "pro_team_id": 18,
+      "slot": "WR",
+      "injury_status": "ACTIVE",
+      "injury_type": null,
+      "injury_return": null,
+      "points": 19.9,
+      "projected": 13.82,
+      "played": true,
+      "scoring": [
+       {
+        "stat": 42,
+        "value": 129,
+        "points": 12.9
+       },
+       {
+        "stat": 53,
+        "value": 7,
+        "points": 7
+       },
+       {
+        "stat": 58,
+        "value": 11,
+        "points": 0
+       }
+      ],
+      "game_state": "post",
+      "game_clock": null,
+      "kickoff": "2026-11-29T18:00Z"
+     },
+     {
+      "player_id": 4685702,
+      "name": "Quinshon Judkins",
+      "pos": "RB",
+      "pro_team_id": 5,
+      "slot": "FLEX",
+      "injury_status": "ACTIVE",
+      "injury_type": null,
+      "injury_return": null,
+      "points": 8.6,
+      "projected": 15.68,
+      "played": true,
+      "scoring": [
+       {
+        "stat": 24,
+        "value": 42,
+        "points": 4.2
+       },
+       {
+        "stat": 42,
+        "value": 24,
+        "points": 2.4
+       },
+       {
+        "stat": 53,
+        "value": 2,
+        "points": 2
+       },
+       {
+        "stat": 23,
+        "value": 12,
+        "points": 0
+       },
+       {
+        "stat": 58,
+        "value": 2,
+        "points": 0
+       }
+      ],
+      "game_state": "post",
+      "game_clock": null,
+      "kickoff": "2026-11-30T01:20Z"
+     },
+     {
+      "player_id": 4569173,
+      "name": "Rhamondre Stevenson",
+      "pos": "RB",
+      "pro_team_id": 17,
+      "slot": "BENCH",
+      "injury_status": "ACTIVE",
+      "injury_type": null,
+      "injury_return": null,
+      "points": 42,
+      "projected": 13.1,
+      "played": true,
+      "scoring": [
+       {
+        "stat": 25,
+        "value": 3,
+        "points": 18
+       },
+       {
+        "stat": 24,
+        "value": 109,
+        "points": 10.9
+       },
+       {
+        "stat": 43,
+        "value": 1,
+        "points": 6
+       },
+       {
+        "stat": 53,
+        "value": 4,
+        "points": 4
+       },
+       {
+        "stat": 42,
+        "value": 31,
+        "points": 3.1
+       },
+       {
+        "stat": 23,
+        "value": 18,
+        "points": 0
+       },
+       {
+        "stat": 58,
+        "value": 5,
+        "points": 0
+       }
+      ],
+      "game_state": "post",
+      "game_clock": null,
+      "kickoff": "2026-11-29T21:05Z"
+     },
+     {
+      "player_id": 4432620,
+      "name": "Parker Washington",
+      "pos": "WR",
+      "pro_team_id": 30,
+      "slot": "WR",
+      "injury_status": "QUESTIONABLE",
+      "injury_type": "Shoulder",
+      "injury_return": "2026-12-06",
+      "points": 0,
+      "projected": 0,
+      "played": true,
+      "scoring": [],
+      "game_state": "post",
+      "game_clock": null,
+      "kickoff": "2026-11-29T18:00Z"
+     },
+     {
+      "player_id": 2473037,
+      "name": "Jason Myers",
+      "pos": "K",
+      "pro_team_id": 26,
+      "slot": "K",
+      "injury_status": "ACTIVE",
+      "injury_type": null,
+      "injury_return": null,
+      "points": 6,
+      "projected": 7.32,
+      "played": true,
+      "scoring": [
+       {
+        "stat": 77,
+        "value": 1,
+        "points": 4
+       },
+       {
+        "stat": 86,
+        "value": 2,
+        "points": 2
+       },
+       {
+        "stat": 84,
+        "value": 1,
+        "points": 0
+       },
+       {
+        "stat": 87,
+        "value": 2,
+        "points": 0
+       }
+      ],
+      "game_state": "post",
+      "game_clock": null,
+      "kickoff": "2026-11-29T21:25Z"
+     },
+     {
+      "player_id": 3126486,
+      "name": "Deebo Samuel Sr.",
+      "pos": "WR",
+      "pro_team_id": 25,
+      "slot": "BENCH",
+      "injury_status": "QUESTIONABLE",
+      "injury_type": "Shoulder",
+      "injury_return": "2026-12-06",
+      "points": 16.9,
+      "projected": 9.91,
+      "played": true,
+      "scoring": [
+       {
+        "stat": 42,
+        "value": 87,
+        "points": 8.7
+       },
+       {
+        "stat": 53,
+        "value": 6,
+        "points": 6
+       },
+       {
+        "stat": 24,
+        "value": 22,
+        "points": 2.2
+       },
+       {
+        "stat": 23,
+        "value": 5,
+        "points": 0
+       },
+       {
+        "stat": 58,
+        "value": 8,
+        "points": 0
+       }
+      ],
+      "game_state": "post",
+      "game_clock": null,
+      "kickoff": "2026-11-29T21:25Z"
+     },
+     {
+      "player_id": 3042519,
+      "name": "Aaron Jones Sr.",
+      "pos": "RB",
+      "pro_team_id": 16,
+      "slot": "BENCH",
+      "injury_status": "ACTIVE",
+      "injury_type": null,
+      "injury_return": null,
+      "points": 14,
+      "projected": 10.29,
+      "played": true,
+      "scoring": [
+       {
+        "stat": 25,
+        "value": 1,
+        "points": 6
+       },
+       {
+        "stat": 24,
+        "value": 40,
+        "points": 4
+       },
+       {
+        "stat": 53,
+        "value": 3,
+        "points": 3
+       },
+       {
+        "stat": 42,
+        "value": 10,
+        "points": 1
+       },
+       {
+        "stat": 23,
+        "value": 9,
+        "points": 0
+       },
+       {
+        "stat": 58,
+        "value": 3,
+        "points": 0
+       }
+      ],
+      "game_state": "post",
+      "game_clock": null,
+      "kickoff": "2026-11-29T18:00Z"
+     },
+     {
+      "player_id": 4361741,
+      "name": "Brock Purdy",
+      "pos": "QB",
+      "pro_team_id": 25,
+      "slot": "BENCH",
+      "injury_status": "QUESTIONABLE",
+      "injury_type": "Ankle",
+      "injury_return": "2026-12-06",
+      "points": 0,
+      "projected": 0,
+      "played": true,
+      "scoring": [],
+      "game_state": "post",
+      "game_clock": null,
+      "kickoff": "2026-11-29T21:25Z"
+     },
+     {
+      "player_id": -16026,
+      "name": "Seahawks D/ST",
+      "pos": "DST",
+      "pro_team_id": 26,
+      "slot": "DST",
+      "injury_status": null,
+      "injury_type": null,
+      "injury_return": null,
+      "points": 3,
+      "projected": 6.45,
+      "played": true,
+      "scoring": [
+       {
+        "stat": 95,
+        "value": 1,
+        "points": 2
+       },
+       {
+        "stat": 99,
+        "value": 1,
+        "points": 1
+       },
+       {
+        "stat": 120,
+        "value": 20,
+        "points": 0
+       },
+       {
+        "stat": 127,
+        "value": 318,
+        "points": 0
+       }
+      ],
+      "game_state": "post",
+      "game_clock": null,
+      "kickoff": "2026-11-29T21:25Z"
+     },
+     {
+      "player_id": 4429059,
+      "name": "Woody Marks",
+      "pos": "RB",
+      "pro_team_id": 34,
+      "slot": "BENCH",
+      "injury_status": "ACTIVE",
+      "injury_type": null,
+      "injury_return": null,
+      "points": 8.8,
+      "projected": 8.41,
+      "played": true,
+      "scoring": [
+       {
+        "stat": 53,
+        "value": 4,
+        "points": 4
+       },
+       {
+        "stat": 42,
+        "value": 35,
+        "points": 3.5
+       },
+       {
+        "stat": 24,
+        "value": 13,
+        "points": 1.3
+       },
+       {
+        "stat": 23,
+        "value": 7,
+        "points": 0
+       },
+       {
+        "stat": 58,
+        "value": 7,
+        "points": 0
+       }
+      ],
+      "game_state": "post",
+      "game_clock": null,
+      "kickoff": "2026-11-29T18:00Z"
+     },
+     {
+      "player_id": 4426348,
+      "name": "Jayden Daniels",
+      "pos": "QB",
+      "pro_team_id": 28,
+      "slot": "QB",
+      "injury_status": "ACTIVE",
+      "injury_type": null,
+      "injury_return": null,
+      "points": 7.1,
+      "projected": 21.94,
+      "played": true,
+      "scoring": [
+       {
+        "stat": 3,
+        "value": 160,
+        "points": 6.4
+       },
+       {
+        "stat": 24,
+        "value": 27,
+        "points": 2.7
+       },
+       {
+        "stat": 20,
+        "value": 1,
+        "points": -2
+       },
+       {
+        "stat": 0,
+        "value": 30,
+        "points": 0
+       },
+       {
+        "stat": 1,
+        "value": 21,
+        "points": 0
+       },
+       {
+        "stat": 23,
+        "value": 5,
+        "points": 0
+       },
+       {
+        "stat": 64,
+        "value": 1,
+        "points": 0
+       }
+      ],
+      "game_state": "post",
+      "game_clock": null,
+      "kickoff": "2026-11-29T21:25Z"
+     },
+     {
+      "player_id": 3917232,
+      "name": "Tyler Bass",
+      "pos": "K",
+      "pro_team_id": 2,
+      "slot": "BENCH",
+      "injury_status": "ACTIVE",
+      "injury_type": null,
+      "injury_return": null,
+      "points": 11,
+      "projected": 10.1,
+      "played": true,
+      "scoring": [
+       {
+        "stat": 198,
+        "value": 2,
+        "points": 10
+       },
+       {
+        "stat": 86,
+        "value": 1,
+        "points": 1
+       },
+       {
+        "stat": 84,
+        "value": 2,
+        "points": 0
+       },
+       {
+        "stat": 87,
+        "value": 1,
+        "points": 0
+       }
+      ],
+      "game_state": "post",
+      "game_clock": null,
+      "kickoff": "2026-11-27T01:20Z"
+     },
+     {
+      "player_id": -16020,
+      "name": "Jets D/ST",
+      "pos": "DST",
+      "pro_team_id": 20,
+      "slot": "BENCH",
+      "injury_status": null,
+      "injury_type": null,
+      "injury_return": null,
+      "points": 14,
+      "projected": 6.35,
+      "played": true,
+      "scoring": [
+       {
+        "stat": 99,
+        "value": 5,
+        "points": 5
+       },
+       {
+        "stat": 95,
+        "value": 2,
+        "points": 4
+       },
+       {
+        "stat": 91,
+        "value": 1,
+        "points": 3
+       },
+       {
+        "stat": 130,
+        "value": 1,
+        "points": 2
+       },
+       {
+        "stat": 120,
+        "value": 12,
+        "points": 0
+       },
+       {
+        "stat": 127,
+        "value": 262,
+        "points": 0
+       }
+      ],
+      "game_state": "post",
+      "game_clock": null,
+      "kickoff": "2026-11-29T18:00Z"
+     }
+    ]
+   },
+   "away": {
+    "team_id": 8,
+    "points": 106.7,
+    "projected": 109.67,
+    "win_probability": null,
+    "lineup": [
+     {
+      "player_id": 4426515,
+      "name": "Puka Nacua",
+      "pos": "WR",
+      "pro_team_id": 14,
+      "slot": "IR",
+      "injury_status": "INJURY_RESERVE",
+      "injury_type": "Knee - MCL",
+      "injury_return": "2027-02-15",
+      "points": 0,
+      "projected": 0,
+      "played": true,
+      "scoring": [],
+      "game_state": "post",
+      "game_clock": null,
+      "kickoff": "2026-11-26T01:00Z"
+     },
+     {
+      "player_id": 4262921,
+      "name": "Justin Jefferson",
+      "pos": "WR",
+      "pro_team_id": 16,
+      "slot": "WR",
+      "injury_status": "ACTIVE",
+      "injury_type": null,
+      "injury_return": null,
+      "points": 15.4,
+      "projected": 20.1,
+      "played": true,
+      "scoring": [
+       {
+        "stat": 53,
+        "value": 8,
+        "points": 8
+       },
+       {
+        "stat": 42,
+        "value": 74,
+        "points": 7.4
+       },
+       {
+        "stat": 58,
+        "value": 13,
+        "points": 0
+       }
+      ],
+      "game_state": "post",
+      "game_clock": null,
+      "kickoff": "2026-11-29T18:00Z"
+     },
+     {
+      "player_id": 3043078,
+      "name": "Derrick Henry",
+      "pos": "RB",
+      "pro_team_id": 33,
+      "slot": "RB",
+      "injury_status": "ACTIVE",
+      "injury_type": null,
+      "injury_return": null,
+      "points": 9.6,
+      "projected": 14.61,
+      "played": true,
+      "scoring": [
+       {
+        "stat": 24,
+        "value": 83,
+        "points": 8.3
+       },
+       {
+        "stat": 53,
+        "value": 1,
+        "points": 1
+       },
+       {
+        "stat": 42,
+        "value": 3,
+        "points": 0.3
+       },
+       {
+        "stat": 23,
+        "value": 20,
+        "points": 0
+       },
+       {
+        "stat": 58,
+        "value": 3,
+        "points": 0
+       }
+      ],
+      "game_state": "post",
+      "game_clock": null,
+      "kickoff": "2026-11-29T18:00Z"
+     },
+     {
+      "player_id": 4870808,
+      "name": "Jeremiyah Love",
+      "pos": "RB",
+      "pro_team_id": 22,
+      "slot": "BENCH",
+      "injury_status": "INJURY_RESERVE",
+      "injury_type": "Ankle",
+      "injury_return": "2026-12-06",
+      "points": 0,
+      "projected": 0,
+      "played": true,
+      "scoring": [],
+      "game_state": "post",
+      "game_clock": null,
+      "kickoff": "2026-11-29T21:25Z"
+     },
+     {
+      "player_id": 4239996,
+      "name": "Travis Etienne Jr.",
+      "pos": "RB",
+      "pro_team_id": 18,
+      "slot": "BENCH",
+      "injury_status": "ACTIVE",
+      "injury_type": null,
+      "injury_return": null,
+      "points": 11.9,
+      "projected": 11.02,
+      "played": true,
+      "scoring": [
+       {
+        "stat": 53,
+        "value": 5,
+        "points": 5
+       },
+       {
+        "stat": 24,
+        "value": 47,
+        "points": 4.7
+       },
+       {
+        "stat": 42,
+        "value": 22,
+        "points": 2.2
+       },
+       {
+        "stat": 23,
+        "value": 15,
+        "points": 0
+       },
+       {
+        "stat": 58,
+        "value": 5,
+        "points": 0
+       }
+      ],
+      "game_state": "post",
+      "game_clock": null,
+      "kickoff": "2026-11-29T18:00Z"
+     },
+     {
+      "player_id": 4239993,
+      "name": "Tee Higgins",
+      "pos": "WR",
+      "pro_team_id": 4,
+      "slot": "WR",
+      "injury_status": "QUESTIONABLE",
+      "injury_type": "Hamstring",
+      "injury_return": "2026-12-06",
+      "points": 0,
+      "projected": 0,
+      "played": true,
+      "scoring": [],
+      "game_state": "post",
+      "game_clock": null,
+      "kickoff": "2026-11-29T18:00Z"
+     },
+     {
+      "player_id": 4426388,
+      "name": "Jameson Williams",
+      "pos": "WR",
+      "pro_team_id": 8,
+      "slot": "FLEX",
+      "injury_status": "ACTIVE",
+      "injury_type": null,
+      "injury_return": null,
+      "points": 14,
+      "projected": 12.34,
+      "played": true,
+      "scoring": [
+       {
+        "stat": 42,
+        "value": 68,
+        "points": 6.8
+       },
+       {
+        "stat": 53,
+        "value": 6,
+        "points": 6
+       },
+       {
+        "stat": 24,
+        "value": 12,
+        "points": 1.2
+       },
+       {
+        "stat": 23,
+        "value": 1,
+        "points": 0
+       },
+       {
+        "stat": 58,
+        "value": 9,
+        "points": 0
+       }
+      ],
+      "game_state": "post",
+      "game_clock": null,
+      "kickoff": "2026-11-26T18:00Z"
+     },
+     {
+      "player_id": 4871023,
+      "name": "Carnell Tate",
+      "pos": "WR",
+      "pro_team_id": 10,
+      "slot": "BENCH",
+      "injury_status": "ACTIVE",
+      "injury_type": null,
+      "injury_return": null,
+      "points": 22.1,
+      "projected": 11.73,
+      "played": true,
+      "scoring": [
+       {
+        "stat": 42,
+        "value": 141,
+        "points": 14.1
+       },
+       {
+        "stat": 53,
+        "value": 8,
+        "points": 8
+       },
+       {
+        "stat": 58,
+        "value": 9,
+        "points": 0
+       }
+      ],
+      "game_state": "post",
+      "game_clock": null,
+      "kickoff": "2026-11-29T18:00Z"
+     },
+     {
+      "player_id": 3953687,
+      "name": "Brandon Aubrey",
+      "pos": "K",
+      "pro_team_id": 6,
+      "slot": "K",
+      "injury_status": "ACTIVE",
+      "injury_type": null,
+      "injury_return": null,
+      "points": 9,
+      "projected": 10.64,
+      "played": true,
+      "scoring": [
+       {
+        "stat": 86,
+        "value": 5,
+        "points": 5
+       },
+       {
+        "stat": 198,
+        "value": 1,
+        "points": 5
+       },
+       {
+        "stat": 85,
+        "value": 1,
+        "points": -1
+       },
+       {
+        "stat": 84,
+        "value": 2,
+        "points": 0
+       },
+       {
+        "stat": 87,
+        "value": 5,
+        "points": 0
+       }
+      ],
+      "game_state": "post",
+      "game_clock": null,
+      "kickoff": "2026-11-26T21:30Z"
+     },
+     {
+      "player_id": 15847,
+      "name": "Travis Kelce",
+      "pos": "TE",
+      "pro_team_id": 12,
+      "slot": "TE",
+      "injury_status": "ACTIVE",
+      "injury_type": null,
+      "injury_return": null,
+      "points": 11.1,
+      "projected": 11.31,
+      "played": true,
+      "scoring": [
+       {
+        "stat": 42,
+        "value": 71,
+        "points": 7.1
+       },
+       {
+        "stat": 53,
+        "value": 4,
+        "points": 4
+       },
+       {
+        "stat": 58,
+        "value": 7,
+        "points": 0
+       }
+      ],
+      "game_state": "post",
+      "game_clock": null,
+      "kickoff": "2026-11-27T01:20Z"
+     },
+     {
+      "player_id": 3916433,
+      "name": "Jakobi Meyers",
+      "pos": "WR",
+      "pro_team_id": 30,
+      "slot": "BENCH",
+      "injury_status": "ACTIVE",
+      "injury_type": null,
+      "injury_return": null,
+      "points": 12,
+      "projected": 14.05,
+      "played": true,
+      "scoring": [
+       {
+        "stat": 42,
+        "value": 60,
+        "points": 6
+       },
+       {
+        "stat": 53,
+        "value": 6,
+        "points": 6
+       },
+       {
+        "stat": 58,
+        "value": 8,
+        "points": 0
+       }
+      ],
+      "game_state": "post",
+      "game_clock": null,
+      "kickoff": "2026-11-29T18:00Z"
+     },
+     {
+      "player_id": 3916148,
+      "name": "Tony Pollard",
+      "pos": "RB",
+      "pro_team_id": 10,
+      "slot": "RB",
+      "injury_status": "ACTIVE",
+      "injury_type": null,
+      "injury_return": null,
+      "points": 14.2,
+      "projected": 14.23,
+      "played": true,
+      "scoring": [
+       {
+        "stat": 24,
+        "value": 75,
+        "points": 7.5
+       },
+       {
+        "stat": 53,
+        "value": 5,
+        "points": 5
+       },
+       {
+        "stat": 42,
+        "value": 17,
+        "points": 1.7
+       },
+       {
+        "stat": 23,
+        "value": 20,
+        "points": 0
+       },
+       {
+        "stat": 58,
+        "value": 5,
+        "points": 0
+       }
+      ],
+      "game_state": "post",
+      "game_clock": null,
+      "kickoff": "2026-11-29T18:00Z"
+     },
+     {
+      "player_id": 4426385,
+      "name": "Zach Charbonnet",
+      "pos": "RB",
+      "pro_team_id": 26,
+      "slot": "BENCH",
+      "injury_status": "ACTIVE",
+      "injury_type": null,
+      "injury_return": null,
+      "points": 10,
+      "projected": 11.56,
+      "played": true,
+      "scoring": [
+       {
+        "stat": 24,
+        "value": 58,
+        "points": 5.8
+       },
+       {
+        "stat": 53,
+        "value": 3,
+        "points": 3
+       },
+       {
+        "stat": 42,
+        "value": 12,
+        "points": 1.2
+       },
+       {
+        "stat": 23,
+        "value": 15,
+        "points": 0
+       },
+       {
+        "stat": 58,
+        "value": 3,
+        "points": 0
+       }
+      ],
+      "game_state": "post",
+      "game_clock": null,
+      "kickoff": "2026-11-29T21:25Z"
+     },
+     {
+      "player_id": 4572680,
+      "name": "Tucker Kraft",
+      "pos": "TE",
+      "pro_team_id": 9,
+      "slot": "BENCH",
+      "injury_status": "ACTIVE",
+      "injury_type": null,
+      "injury_return": null,
+      "points": 3.4,
+      "projected": 8.88,
+      "played": true,
+      "scoring": [
+       {
+        "stat": 53,
+        "value": 3,
+        "points": 3
+       },
+       {
+        "stat": 42,
+        "value": 24,
+        "points": 2.4
+       },
+       {
+        "stat": 72,
+        "value": 1,
+        "points": -2
+       },
+       {
+        "stat": 58,
+        "value": 5,
+        "points": 0
+       }
+      ],
+      "game_state": "post",
+      "game_clock": null,
+      "kickoff": "2026-11-26T01:00Z"
+     },
+     {
+      "player_id": 4426338,
+      "name": "Bo Nix",
+      "pos": "QB",
+      "pro_team_id": 7,
+      "slot": "BENCH",
+      "injury_status": "ACTIVE",
+      "injury_type": null,
+      "injury_return": null,
+      "points": 1.46,
+      "projected": 12.7,
+      "played": true,
+      "scoring": [
+       {
+        "stat": 3,
+        "value": 169,
+        "points": 6.76
+       },
+       {
+        "stat": 20,
+        "value": 2,
+        "points": -4
+       },
+       {
+        "stat": 72,
+        "value": 1,
+        "points": -2
+       },
+       {
+        "stat": 24,
+        "value": 7,
+        "points": 0.7
+       },
+       {
+        "stat": 0,
+        "value": 40,
+        "points": 0
+       },
+       {
+        "stat": 1,
+        "value": 22,
+        "points": 0
+       },
+       {
+        "stat": 23,
+        "value": 1,
+        "points": 0
+       },
+       {
+        "stat": 64,
+        "value": 3,
+        "points": 0
+       }
+      ],
+      "game_state": "post",
+      "game_clock": null,
+      "kickoff": "2026-11-27T20:00Z"
+     },
+     {
+      "player_id": -16025,
+      "name": "49ers D/ST",
+      "pos": "DST",
+      "pro_team_id": 25,
+      "slot": "DST",
+      "injury_status": null,
+      "injury_type": null,
+      "injury_return": null,
+      "points": 16,
+      "projected": 7.39,
+      "played": true,
+      "scoring": [
+       {
+        "stat": 99,
+        "value": 9,
+        "points": 9
+       },
+       {
+        "stat": 95,
+        "value": 2,
+        "points": 4
+       },
+       {
+        "stat": 130,
+        "value": 1,
+        "points": 2
+       },
+       {
+        "stat": 92,
+        "value": 1,
+        "points": 1
+       },
+       {
+        "stat": 120,
+        "value": 17,
+        "points": 0
+       },
+       {
+        "stat": 127,
+        "value": 256,
+        "points": 0
+       }
+      ],
+      "game_state": "post",
+      "game_clock": null,
+      "kickoff": "2026-11-29T21:25Z"
+     },
+     {
+      "player_id": 3122840,
+      "name": "Deshaun Watson",
+      "pos": "QB",
+      "pro_team_id": 5,
+      "slot": "QB",
+      "injury_status": "OUT",
+      "injury_type": "Knee - ACL",
+      "injury_return": "2027-02-15",
+      "points": 17.4,
+      "projected": 19.04,
+      "played": true,
+      "scoring": [
+       {
+        "stat": 3,
+        "value": 270,
+        "points": 10.8
+       },
+       {
+        "stat": 4,
+        "value": 1,
+        "points": 4
+       },
+       {
+        "stat": 24,
+        "value": 26,
+        "points": 2.6
+       },
+       {
+        "stat": 0,
+        "value": 37,
+        "points": 0
+       },
+       {
+        "stat": 1,
+        "value": 24,
+        "points": 0
+       },
+       {
+        "stat": 23,
+        "value": 4,
+        "points": 0
+       },
+       {
+        "stat": 64,
+        "value": 3,
+        "points": 0
+       }
+      ],
+      "game_state": "post",
+      "game_clock": null,
+      "kickoff": "2026-11-30T01:20Z"
+     }
+    ]
+   }
+  }
+ ],
+ "teams": [
+  {
+   "team_id": 1,
+   "wins": 8,
+   "losses": 4,
+   "ties": 0,
+   "points_for": 1553.06,
+   "points_against": 1464.16,
+   "waiver_rank": 7
+  },
+  {
+   "team_id": 2,
+   "wins": 6,
+   "losses": 6,
+   "ties": 0,
+   "points_for": 1658.44,
+   "points_against": 1617.12,
+   "waiver_rank": 5
+  },
+  {
+   "team_id": 3,
+   "wins": 5,
+   "losses": 7,
+   "ties": 0,
+   "points_for": 1351.58,
+   "points_against": 1471.1,
+   "waiver_rank": 4
+  },
+  {
+   "team_id": 4,
+   "wins": 3,
+   "losses": 9,
+   "ties": 0,
+   "points_for": 1416.38,
+   "points_against": 1595.78,
+   "waiver_rank": 1
+  },
+  {
+   "team_id": 5,
+   "wins": 8,
+   "losses": 4,
+   "ties": 0,
+   "points_for": 1540.52,
+   "points_against": 1380.98,
+   "waiver_rank": 6
+  },
+  {
+   "team_id": 6,
+   "wins": 10,
+   "losses": 2,
+   "ties": 0,
+   "points_for": 1603.74,
+   "points_against": 1379.3,
+   "waiver_rank": 8
+  },
+  {
+   "team_id": 7,
+   "wins": 4,
+   "losses": 8,
+   "ties": 0,
+   "points_for": 1434.18,
+   "points_against": 1565.76,
+   "waiver_rank": 2
+  },
+  {
+   "team_id": 8,
+   "wins": 4,
+   "losses": 8,
+   "ties": 0,
+   "points_for": 1482.96,
+   "points_against": 1566.66,
+   "waiver_rank": 3
+  }
+ ],
+ "transactions": [
+  {
+   "type": "ROSTER",
+   "team_id": 5,
+   "date": "2026-11-24T16:15:06.021Z",
+   "bid": 0,
+   "items": [
+    {
+     "type": "LINEUP",
+     "player_id": 16737,
+     "name": "Mike Evans",
+     "from_team_id": 0,
+     "to_team_id": 0,
+     "from_slot": "BENCH",
+     "to_slot": "WR"
+    },
+    {
+     "type": "LINEUP",
+     "player_id": 4241478,
+     "name": "DeVonta Smith",
+     "from_team_id": 0,
+     "to_team_id": 0,
+     "from_slot": "WR",
+     "to_slot": "BENCH"
+    }
+   ]
+  },
+  {
+   "type": "ROSTER",
+   "team_id": 6,
+   "date": "2026-11-24T23:03:25.558Z",
+   "bid": 0,
+   "items": [
+    {
+     "type": "LINEUP",
+     "player_id": 4426502,
+     "name": "Drake London",
+     "from_team_id": 0,
+     "to_team_id": 0,
+     "from_slot": "BENCH",
+     "to_slot": "WR"
+    },
+    {
+     "type": "LINEUP",
+     "player_id": 4880281,
+     "name": "Jordyn Tyson",
+     "from_team_id": 0,
+     "to_team_id": 0,
+     "from_slot": "WR",
+     "to_slot": "BENCH"
+    }
+   ]
+  },
+  {
+   "type": "ROSTER",
+   "team_id": 6,
+   "date": "2026-11-24T23:03:35.181Z",
+   "bid": 0,
+   "items": [
+    {
+     "type": "LINEUP",
+     "player_id": 3116365,
+     "name": "Mark Andrews",
+     "from_team_id": 0,
+     "to_team_id": 0,
+     "from_slot": "TE",
+     "to_slot": "BENCH"
+    },
+    {
+     "type": "LINEUP",
+     "player_id": 5083076,
+     "name": "Harold Fannin Jr.",
+     "from_team_id": 0,
+     "to_team_id": 0,
+     "from_slot": "BENCH",
+     "to_slot": "TE"
+    }
+   ]
+  },
+  {
+   "type": "ROSTER",
+   "team_id": 2,
+   "date": "2026-11-25T04:58:25.650Z",
+   "bid": 0,
+   "items": [
+    {
+     "type": "LINEUP",
+     "player_id": 4430878,
+     "name": "Jaxon Smith-Njigba",
+     "from_team_id": 0,
+     "to_team_id": 0,
+     "from_slot": "BENCH",
+     "to_slot": "FLEX"
+    },
+    {
+     "type": "LINEUP",
+     "player_id": 4890973,
+     "name": "Ashton Jeanty",
+     "from_team_id": 0,
+     "to_team_id": 0,
+     "from_slot": "FLEX",
+     "to_slot": "BENCH"
+    },
+    {
+     "type": "LINEUP",
+     "player_id": 4567048,
+     "name": "Kenneth Walker III",
+     "from_team_id": 0,
+     "to_team_id": 0,
+     "from_slot": "BENCH",
+     "to_slot": "RB"
+    },
+    {
+     "type": "LINEUP",
+     "player_id": 4567750,
+     "name": "Emeka Egbuka",
+     "from_team_id": 0,
+     "to_team_id": 0,
+     "from_slot": "WR",
+     "to_slot": "BENCH"
+    },
+    {
+     "type": "LINEUP",
+     "player_id": 4259545,
+     "name": "D'Andre Swift",
+     "from_team_id": 0,
+     "to_team_id": 0,
+     "from_slot": "RB",
+     "to_slot": "BENCH"
+    },
+    {
+     "type": "LINEUP",
+     "player_id": 4701936,
+     "name": "Matthew Golden",
+     "from_team_id": 0,
+     "to_team_id": 0,
+     "from_slot": "BENCH",
+     "to_slot": "WR"
+    }
+   ]
+  },
+  {
+   "type": "ROSTER",
+   "team_id": 7,
+   "date": "2026-11-25T06:50:57.238Z",
+   "bid": 0,
+   "items": [
+    {
+     "type": "LINEUP",
+     "player_id": 4431299,
+     "name": "Rome Odunze",
+     "from_team_id": 0,
+     "to_team_id": 0,
+     "from_slot": "WR",
+     "to_slot": "BENCH"
+    },
+    {
+     "type": "LINEUP",
+     "player_id": 4248528,
+     "name": "Christian Watson",
+     "from_team_id": 0,
+     "to_team_id": 0,
+     "from_slot": "BENCH",
+     "to_slot": "WR"
+    }
+   ]
+  },
+  {
+   "type": "ROSTER",
+   "team_id": 5,
+   "date": "2026-11-25T07:08:54.600Z",
+   "bid": 0,
+   "items": [
+    {
+     "type": "LINEUP",
+     "player_id": 4432577,
+     "name": "C.J. Stroud",
+     "from_team_id": 0,
+     "to_team_id": 0,
+     "from_slot": "BENCH",
+     "to_slot": "QB"
+    },
+    {
+     "type": "LINEUP",
+     "player_id": 4360310,
+     "name": "Trevor Lawrence",
+     "from_team_id": 0,
+     "to_team_id": 0,
+     "from_slot": "QB",
+     "to_slot": "BENCH"
+    }
+   ]
+  },
+  {
+   "type": "WAIVER",
+   "team_id": 7,
+   "date": "2026-11-25T08:39:44.950Z",
+   "bid": 0,
+   "items": [
+    {
+     "type": "ADD",
+     "player_id": -16028,
+     "name": "Commanders D/ST",
+     "from_team_id": 0,
+     "to_team_id": 7,
+     "from_slot": null,
+     "to_slot": "DST"
+    },
+    {
+     "type": "DROP",
+     "player_id": -16012,
+     "name": "Chiefs D/ST",
+     "from_team_id": 7,
+     "to_team_id": 0,
+     "from_slot": "DST",
+     "to_slot": null
+    }
+   ]
+  },
+  {
+   "type": "WAIVER",
+   "team_id": 5,
+   "date": "2026-11-25T08:39:44.951Z",
+   "bid": 0,
+   "items": [
+    {
+     "type": "ADD",
+     "player_id": 4612826,
+     "name": "Ladd McConkey",
+     "from_team_id": 0,
+     "to_team_id": 5,
+     "from_slot": null,
+     "to_slot": "BENCH"
+    },
+    {
+     "type": "DROP",
+     "player_id": 4429205,
+     "name": "Jordan Addison",
+     "from_team_id": 5,
+     "to_team_id": 0,
+     "from_slot": "BENCH",
+     "to_slot": null
+    }
+   ]
+  },
+  {
+   "type": "ROSTER",
+   "team_id": 3,
+   "date": "2026-11-25T14:27:07.826Z",
+   "bid": 0,
+   "items": [
+    {
+     "type": "LINEUP",
+     "player_id": 2577417,
+     "name": "Dak Prescott",
+     "from_team_id": 0,
+     "to_team_id": 0,
+     "from_slot": "BENCH",
+     "to_slot": "QB"
+    },
+    {
+     "type": "LINEUP",
+     "player_id": 4685720,
+     "name": "Bryce Young",
+     "from_team_id": 0,
+     "to_team_id": 0,
+     "from_slot": "QB",
+     "to_slot": "BENCH"
+    }
+   ]
+  },
+  {
+   "type": "ROSTER",
+   "team_id": 3,
+   "date": "2026-11-25T14:27:30.558Z",
+   "bid": 0,
+   "items": [
+    {
+     "type": "LINEUP",
+     "player_id": 4362238,
+     "name": "Chase Brown",
+     "from_team_id": 0,
+     "to_team_id": 0,
+     "from_slot": "BENCH",
+     "to_slot": "RB"
+    },
+    {
+     "type": "LINEUP",
+     "player_id": 4242335,
+     "name": "Jonathan Taylor",
+     "from_team_id": 0,
+     "to_team_id": 0,
+     "from_slot": "RB",
+     "to_slot": "BENCH"
+    }
+   ]
+  },
+  {
+   "type": "ROSTER",
+   "team_id": 6,
+   "date": "2026-11-25T16:29:51.065Z",
+   "bid": 0,
+   "items": [
+    {
+     "type": "LINEUP",
+     "player_id": 4685382,
+     "name": "Omarion Hampton",
+     "from_team_id": 0,
+     "to_team_id": 0,
+     "from_slot": "FLEX",
+     "to_slot": "BENCH"
+    },
+    {
+     "type": "LINEUP",
+     "player_id": 4429096,
+     "name": "Blake Corum",
+     "from_team_id": 0,
+     "to_team_id": 0,
+     "from_slot": "BENCH",
+     "to_slot": "FLEX"
+    }
+   ]
+  },
+  {
+   "type": "ROSTER",
+   "team_id": 2,
+   "date": "2026-11-26T02:47:20.871Z",
+   "bid": 0,
+   "items": [
+    {
+     "type": "LINEUP",
+     "player_id": 4890973,
+     "name": "Ashton Jeanty",
+     "from_team_id": 0,
+     "to_team_id": 0,
+     "from_slot": "BENCH",
+     "to_slot": "RB"
+    },
+    {
+     "type": "LINEUP",
+     "player_id": 4567048,
+     "name": "Kenneth Walker III",
+     "from_team_id": 0,
+     "to_team_id": 0,
+     "from_slot": "RB",
+     "to_slot": "BENCH"
+    }
+   ]
+  },
+  {
+   "type": "ROSTER",
+   "team_id": 7,
+   "date": "2026-11-26T05:47:18.950Z",
+   "bid": 0,
+   "items": [
+    {
+     "type": "LINEUP",
+     "player_id": 4832955,
+     "name": "Emmett Johnson",
+     "from_team_id": 0,
+     "to_team_id": 0,
+     "from_slot": "BENCH",
+     "to_slot": "FLEX"
+    },
+    {
+     "type": "LINEUP",
+     "player_id": 4711533,
+     "name": "Ollie Gordon II",
+     "from_team_id": 0,
+     "to_team_id": 0,
+     "from_slot": "FLEX",
+     "to_slot": "BENCH"
+    }
+   ]
+  },
+  {
+   "type": "FREEAGENT",
+   "team_id": 8,
+   "date": "2026-11-26T20:58:20.163Z",
+   "bid": 0,
+   "items": [
+    {
+     "type": "ADD",
+     "player_id": -16025,
+     "name": "49ers D/ST",
+     "from_team_id": 0,
+     "to_team_id": 8,
+     "from_slot": null,
+     "to_slot": "DST"
+    },
+    {
+     "type": "DROP",
+     "player_id": -16002,
+     "name": "Bills D/ST",
+     "from_team_id": 8,
+     "to_team_id": 0,
+     "from_slot": "DST",
+     "to_slot": null
+    }
+   ]
+  },
+  {
+   "type": "FREEAGENT",
+   "team_id": 8,
+   "date": "2026-11-26T20:58:50.438Z",
+   "bid": 0,
+   "items": [
+    {
+     "type": "ADD",
+     "player_id": 3122840,
+     "name": "Deshaun Watson",
+     "from_team_id": 0,
+     "to_team_id": 8,
+     "from_slot": null,
+     "to_slot": "BENCH"
+    },
+    {
+     "type": "DROP",
+     "player_id": 4241985,
+     "name": "J.K. Dobbins",
+     "from_team_id": 8,
+     "to_team_id": 0,
+     "from_slot": "BENCH",
+     "to_slot": null
+    }
+   ]
+  },
+  {
+   "type": "ROSTER",
+   "team_id": 8,
+   "date": "2026-11-26T20:58:58.792Z",
+   "bid": 0,
+   "items": [
+    {
+     "type": "LINEUP",
+     "player_id": 3122840,
+     "name": "Deshaun Watson",
+     "from_team_id": 0,
+     "to_team_id": 0,
+     "from_slot": "BENCH",
+     "to_slot": "QB"
+    },
+    {
+     "type": "LINEUP",
+     "player_id": 4426338,
+     "name": "Bo Nix",
+     "from_team_id": 0,
+     "to_team_id": 0,
+     "from_slot": "QB",
+     "to_slot": "BENCH"
+    }
+   ]
+  },
+  {
+   "type": "ROSTER",
+   "team_id": 5,
+   "date": "2026-11-27T00:46:10.282Z",
+   "bid": 0,
+   "items": [
+    {
+     "type": "LINEUP",
+     "player_id": 4360310,
+     "name": "Trevor Lawrence",
+     "from_team_id": 0,
+     "to_team_id": 0,
+     "from_slot": "BENCH",
+     "to_slot": "QB"
+    },
+    {
+     "type": "LINEUP",
+     "player_id": 4432577,
+     "name": "C.J. Stroud",
+     "from_team_id": 0,
+     "to_team_id": 0,
+     "from_slot": "QB",
+     "to_slot": "BENCH"
+    }
+   ]
+  },
+  {
+   "type": "ROSTER",
+   "team_id": 7,
+   "date": "2026-11-29T08:43:44.680Z",
+   "bid": 0,
+   "items": [
+    {
+     "type": "LINEUP",
+     "player_id": 4711533,
+     "name": "Ollie Gordon II",
+     "from_team_id": 0,
+     "to_team_id": 0,
+     "from_slot": "BENCH",
+     "to_slot": "RB"
+    },
+    {
+     "type": "LINEUP",
+     "player_id": 4882093,
+     "name": "Bhayshul Tuten",
+     "from_team_id": 0,
+     "to_team_id": 0,
+     "from_slot": "RB",
+     "to_slot": "BENCH"
+    }
+   ]
+  },
+  {
+   "type": "FREEAGENT",
+   "team_id": 7,
+   "date": "2026-11-29T08:49:27.334Z",
+   "bid": 0,
+   "items": [
+    {
+     "type": "ADD",
+     "player_id": 4362619,
+     "name": "Chris Rodriguez Jr.",
+     "from_team_id": 0,
+     "to_team_id": 7,
+     "from_slot": null,
+     "to_slot": "BENCH"
+    },
+    {
+     "type": "DROP",
+     "player_id": 4685247,
+     "name": "Braelon Allen",
+     "from_team_id": 7,
+     "to_team_id": 0,
+     "from_slot": "BENCH",
+     "to_slot": null
+    }
+   ]
+  },
+  {
+   "type": "ROSTER",
+   "team_id": 7,
+   "date": "2026-11-29T08:49:31.616Z",
+   "bid": 0,
+   "items": [
+    {
+     "type": "LINEUP",
+     "player_id": 4362619,
+     "name": "Chris Rodriguez Jr.",
+     "from_team_id": 0,
+     "to_team_id": 0,
+     "from_slot": "BENCH",
+     "to_slot": "RB"
+    },
+    {
+     "type": "LINEUP",
+     "player_id": 4711533,
+     "name": "Ollie Gordon II",
+     "from_team_id": 0,
+     "to_team_id": 0,
+     "from_slot": "RB",
+     "to_slot": "BENCH"
+    }
+   ]
+  },
+  {
+   "type": "ROSTER",
+   "team_id": 5,
+   "date": "2026-11-29T17:44:26.177Z",
+   "bid": 0,
+   "items": [
+    {
+     "type": "LINEUP",
+     "player_id": 4360635,
+     "name": "Chig Okonkwo",
+     "from_team_id": 0,
+     "to_team_id": 0,
+     "from_slot": "BENCH",
+     "to_slot": "TE"
+    },
+    {
+     "type": "LINEUP",
+     "player_id": 4432665,
+     "name": "Brock Bowers",
+     "from_team_id": 0,
+     "to_team_id": 0,
+     "from_slot": "TE",
+     "to_slot": "BENCH"
+    }
+   ]
+  },
+  {
+   "type": "FUTURE_ROSTER",
+   "team_id": 5,
+   "date": "2026-11-29T21:01:39.065Z",
+   "bid": 0,
+   "items": [
+    {
+     "type": "LINEUP",
+     "player_id": 4360310,
+     "name": "Trevor Lawrence",
+     "from_team_id": 0,
+     "to_team_id": 0,
+     "from_slot": "QB",
+     "to_slot": "BENCH"
+    },
+    {
+     "type": "LINEUP",
+     "player_id": 4432577,
+     "name": "C.J. Stroud",
+     "from_team_id": 0,
+     "to_team_id": 0,
+     "from_slot": "BENCH",
+     "to_slot": "QB"
+    }
+   ]
+  },
+  {
+   "type": "FUTURE_ROSTER",
+   "team_id": 5,
+   "date": "2026-11-29T21:01:46.722Z",
+   "bid": 0,
+   "items": [
+    {
+     "type": "LINEUP",
+     "player_id": 4432665,
+     "name": "Brock Bowers",
+     "from_team_id": 0,
+     "to_team_id": 0,
+     "from_slot": "TE",
+     "to_slot": "BENCH"
+    },
+    {
+     "type": "LINEUP",
+     "player_id": 4360635,
+     "name": "Chig Okonkwo",
+     "from_team_id": 0,
+     "to_team_id": 0,
+     "from_slot": "BENCH",
+     "to_slot": "TE"
+    }
+   ]
+  },
+  {
+   "type": "FUTURE_ROSTER",
+   "team_id": 5,
+   "date": "2026-11-29T21:02:02.410Z",
+   "bid": 0,
+   "items": [
+    {
+     "type": "LINEUP",
+     "player_id": 16737,
+     "name": "Mike Evans",
+     "from_team_id": 0,
+     "to_team_id": 0,
+     "from_slot": "FLEX",
+     "to_slot": "WR"
+    },
+    {
+     "type": "LINEUP",
+     "player_id": 4685278,
+     "name": "Luther Burden III",
+     "from_team_id": 0,
+     "to_team_id": 0,
+     "from_slot": "WR",
+     "to_slot": "FLEX"
+    }
+   ]
+  },
+  {
+   "type": "FUTURE_ROSTER",
+   "team_id": 5,
+   "date": "2026-11-29T21:02:11.538Z",
+   "bid": 0,
+   "items": [
+    {
+     "type": "LINEUP",
+     "player_id": 4685278,
+     "name": "Luther Burden III",
+     "from_team_id": 0,
+     "to_team_id": 0,
+     "from_slot": "FLEX",
+     "to_slot": "BENCH"
+    },
+    {
+     "type": "LINEUP",
+     "player_id": 4702555,
+     "name": "Jonah Coleman",
+     "from_team_id": 0,
+     "to_team_id": 0,
+     "from_slot": "BENCH",
+     "to_slot": "FLEX"
+    }
+   ]
+  },
+  {
+   "type": "FUTURE_ROSTER",
+   "team_id": 5,
+   "date": "2026-11-29T21:02:52.960Z",
+   "bid": 0,
+   "items": [
+    {
+     "type": "LINEUP",
+     "player_id": 4360310,
+     "name": "Trevor Lawrence",
+     "from_team_id": 0,
+     "to_team_id": 0,
+     "from_slot": "QB",
+     "to_slot": "BENCH"
+    },
+    {
+     "type": "LINEUP",
+     "player_id": 4432577,
+     "name": "C.J. Stroud",
+     "from_team_id": 0,
+     "to_team_id": 0,
+     "from_slot": "BENCH",
+     "to_slot": "QB"
+    }
+   ]
+  },
+  {
+   "type": "FUTURE_ROSTER",
+   "team_id": 5,
+   "date": "2026-11-29T21:03:14.239Z",
+   "bid": 0,
+   "items": [
+    {
+     "type": "LINEUP",
+     "player_id": 4702555,
+     "name": "Jonah Coleman",
+     "from_team_id": 0,
+     "to_team_id": 0,
+     "from_slot": "BENCH",
+     "to_slot": "FLEX"
+    },
+    {
+     "type": "LINEUP",
+     "player_id": 16737,
+     "name": "Mike Evans",
+     "from_team_id": 0,
+     "to_team_id": 0,
+     "from_slot": "FLEX",
+     "to_slot": "BENCH"
+    }
+   ]
+  },
+  {
+   "type": "FUTURE_ROSTER",
+   "team_id": 5,
+   "date": "2026-11-29T21:04:02.195Z",
+   "bid": 0,
+   "items": [
+    {
+     "type": "LINEUP",
+     "player_id": 4241478,
+     "name": "DeVonta Smith",
+     "from_team_id": 0,
+     "to_team_id": 0,
+     "from_slot": "BENCH",
+     "to_slot": "WR"
+    },
+    {
+     "type": "LINEUP",
+     "player_id": 4685278,
+     "name": "Luther Burden III",
+     "from_team_id": 0,
+     "to_team_id": 0,
+     "from_slot": "WR",
+     "to_slot": "BENCH"
+    }
+   ]
+  },
+  {
+   "type": "FUTURE_ROSTER",
+   "team_id": 5,
+   "date": "2026-11-29T21:04:23.844Z",
+   "bid": 0,
+   "items": [
+    {
+     "type": "LINEUP",
+     "player_id": 4432577,
+     "name": "C.J. Stroud",
+     "from_team_id": 0,
+     "to_team_id": 0,
+     "from_slot": "QB",
+     "to_slot": "BENCH"
+    },
+    {
+     "type": "LINEUP",
+     "player_id": 4360310,
+     "name": "Trevor Lawrence",
+     "from_team_id": 0,
+     "to_team_id": 0,
+     "from_slot": "BENCH",
+     "to_slot": "QB"
+    }
+   ]
+  },
+  {
+   "type": "FUTURE_ROSTER",
+   "team_id": 5,
+   "date": "2026-11-29T21:04:40.237Z",
+   "bid": 0,
+   "items": [
+    {
+     "type": "LINEUP",
+     "player_id": 16737,
+     "name": "Mike Evans",
+     "from_team_id": 0,
+     "to_team_id": 0,
+     "from_slot": "BENCH",
+     "to_slot": "WR"
+    },
+    {
+     "type": "LINEUP",
+     "player_id": 4241478,
+     "name": "DeVonta Smith",
+     "from_team_id": 0,
+     "to_team_id": 0,
+     "from_slot": "WR",
+     "to_slot": "BENCH"
+    }
+   ]
+  },
+  {
+   "type": "FUTURE_ROSTER",
+   "team_id": 5,
+   "date": "2026-11-29T21:05:26.236Z",
+   "bid": 0,
+   "items": [
+    {
+     "type": "LINEUP",
+     "player_id": 4258173,
+     "name": "Nico Collins",
+     "from_team_id": 0,
+     "to_team_id": 0,
+     "from_slot": "WR",
+     "to_slot": "BENCH"
+    },
+    {
+     "type": "LINEUP",
+     "player_id": 4241478,
+     "name": "DeVonta Smith",
+     "from_team_id": 0,
+     "to_team_id": 0,
+     "from_slot": "BENCH",
+     "to_slot": "WR"
+    }
+   ]
+  },
+  {
+   "type": "FUTURE_ROSTER",
+   "team_id": 5,
+   "date": "2026-11-29T21:06:11.376Z",
+   "bid": 0,
+   "items": [
+    {
+     "type": "LINEUP",
+     "player_id": 4702555,
+     "name": "Jonah Coleman",
+     "from_team_id": 0,
+     "to_team_id": 0,
+     "from_slot": "FLEX",
+     "to_slot": "RB"
+    },
+    {
+     "type": "LINEUP",
+     "player_id": 4596448,
+     "name": "Bucky Irving",
+     "from_team_id": 0,
+     "to_team_id": 0,
+     "from_slot": "RB",
+     "to_slot": "FLEX"
+    }
+   ]
+  },
+  {
+   "type": "ROSTER",
+   "team_id": 5,
+   "date": "2026-12-01T08:26:01.732Z",
+   "bid": 0,
+   "items": [
+    {
+     "type": "LINEUP",
+     "player_id": 4241478,
+     "name": "DeVonta Smith",
+     "from_team_id": 0,
+     "to_team_id": 0,
+     "from_slot": "BENCH",
+     "to_slot": "WR"
+    },
+    {
+     "type": "LINEUP",
+     "player_id": 4360310,
+     "name": "Trevor Lawrence",
+     "from_team_id": 0,
+     "to_team_id": 0,
+     "from_slot": "QB",
+     "to_slot": "BENCH"
+    },
+    {
+     "type": "LINEUP",
+     "player_id": 4432577,
+     "name": "C.J. Stroud",
+     "from_team_id": 0,
+     "to_team_id": 0,
+     "from_slot": "BENCH",
+     "to_slot": "QB"
+    },
+    {
+     "type": "LINEUP",
+     "player_id": 4258173,
+     "name": "Nico Collins",
+     "from_team_id": 0,
+     "to_team_id": 0,
+     "from_slot": "WR",
+     "to_slot": "BENCH"
+    }
+   ]
+  },
+  {
+   "type": "ROSTER",
+   "team_id": 3,
+   "date": "2026-12-01T08:26:01.732Z",
+   "bid": 0,
+   "items": [
+    {
+     "type": "LINEUP",
+     "player_id": 4047650,
+     "name": "DK Metcalf",
+     "from_team_id": 0,
+     "to_team_id": 0,
+     "from_slot": "BENCH",
+     "to_slot": "FLEX"
+    },
+    {
+     "type": "LINEUP",
+     "player_id": 4685720,
+     "name": "Bryce Young",
+     "from_team_id": 0,
+     "to_team_id": 0,
+     "from_slot": "BENCH",
+     "to_slot": "QB"
+    },
+    {
+     "type": "LINEUP",
+     "player_id": 4429615,
+     "name": "Zay Flowers",
+     "from_team_id": 0,
+     "to_team_id": 0,
+     "from_slot": "FLEX",
+     "to_slot": "BENCH"
+    },
+    {
+     "type": "LINEUP",
+     "player_id": -16017,
+     "name": "Patriots D/ST",
+     "from_team_id": 0,
+     "to_team_id": 0,
+     "from_slot": "BENCH",
+     "to_slot": "DST"
+    },
+    {
+     "type": "LINEUP",
+     "player_id": 4249087,
+     "name": "Matt Gay",
+     "from_team_id": 0,
+     "to_team_id": 0,
+     "from_slot": "K",
+     "to_slot": "BENCH"
+    },
+    {
+     "type": "LINEUP",
+     "player_id": 2577417,
+     "name": "Dak Prescott",
+     "from_team_id": 0,
+     "to_team_id": 0,
+     "from_slot": "QB",
+     "to_slot": "BENCH"
+    },
+    {
+     "type": "LINEUP",
+     "player_id": -16033,
+     "name": "Ravens D/ST",
+     "from_team_id": 0,
+     "to_team_id": 0,
+     "from_slot": "DST",
+     "to_slot": "BENCH"
+    }
+   ]
+  },
+  {
+   "type": "ROSTER",
+   "team_id": 8,
+   "date": "2026-12-01T08:26:01.732Z",
+   "bid": 0,
+   "items": [
+    {
+     "type": "LINEUP",
+     "player_id": 3043078,
+     "name": "Derrick Henry",
+     "from_team_id": 0,
+     "to_team_id": 0,
+     "from_slot": "RB",
+     "to_slot": "BENCH"
+    },
+    {
+     "type": "LINEUP",
+     "player_id": 4426388,
+     "name": "Jameson Williams",
+     "from_team_id": 0,
+     "to_team_id": 0,
+     "from_slot": "FLEX",
+     "to_slot": "BENCH"
+    },
+    {
+     "type": "LINEUP",
+     "player_id": 4871023,
+     "name": "Carnell Tate",
+     "from_team_id": 0,
+     "to_team_id": 0,
+     "from_slot": "BENCH",
+     "to_slot": "FLEX"
+    },
+    {
+     "type": "LINEUP",
+     "player_id": 15847,
+     "name": "Travis Kelce",
+     "from_team_id": 0,
+     "to_team_id": 0,
+     "from_slot": "TE",
+     "to_slot": "BENCH"
+    },
+    {
+     "type": "LINEUP",
+     "player_id": 4426385,
+     "name": "Zach Charbonnet",
+     "from_team_id": 0,
+     "to_team_id": 0,
+     "from_slot": "BENCH",
+     "to_slot": "RB"
+    },
+    {
+     "type": "LINEUP",
+     "player_id": 4572680,
+     "name": "Tucker Kraft",
+     "from_team_id": 0,
+     "to_team_id": 0,
+     "from_slot": "BENCH",
+     "to_slot": "TE"
+    },
+    {
+     "type": "LINEUP",
+     "player_id": 4426338,
+     "name": "Bo Nix",
+     "from_team_id": 0,
+     "to_team_id": 0,
+     "from_slot": "BENCH",
+     "to_slot": "QB"
+    },
+    {
+     "type": "LINEUP",
+     "player_id": 3122840,
+     "name": "Deshaun Watson",
+     "from_team_id": 0,
+     "to_team_id": 0,
+     "from_slot": "QB",
+     "to_slot": "BENCH"
+    }
+   ]
+  },
+  {
+   "type": "ROSTER",
+   "team_id": 7,
+   "date": "2026-12-01T08:26:01.732Z",
+   "bid": 0,
+   "items": [
+    {
+     "type": "LINEUP",
+     "player_id": 4428331,
+     "name": "Rashee Rice",
+     "from_team_id": 0,
+     "to_team_id": 0,
+     "from_slot": "BENCH",
+     "to_slot": "WR"
+    },
+    {
+     "type": "LINEUP",
+     "player_id": 4427366,
+     "name": "Breece Hall",
+     "from_team_id": 0,
+     "to_team_id": 0,
+     "from_slot": "RB",
+     "to_slot": "BENCH"
+    },
+    {
+     "type": "LINEUP",
+     "player_id": 4882093,
+     "name": "Bhayshul Tuten",
+     "from_team_id": 0,
+     "to_team_id": 0,
+     "from_slot": "BENCH",
+     "to_slot": "RB"
+    },
+    {
+     "type": "LINEUP",
+     "player_id": 4711533,
+     "name": "Ollie Gordon II",
+     "from_team_id": 0,
+     "to_team_id": 0,
+     "from_slot": "BENCH",
+     "to_slot": "RB"
+    },
+    {
+     "type": "LINEUP",
+     "player_id": 4248528,
+     "name": "Christian Watson",
+     "from_team_id": 0,
+     "to_team_id": 0,
+     "from_slot": "WR",
+     "to_slot": "FLEX"
+    },
+    {
+     "type": "LINEUP",
+     "player_id": 4832955,
+     "name": "Emmett Johnson",
+     "from_team_id": 0,
+     "to_team_id": 0,
+     "from_slot": "FLEX",
+     "to_slot": "BENCH"
+    },
+    {
+     "type": "LINEUP",
+     "player_id": 4362619,
+     "name": "Chris Rodriguez Jr.",
+     "from_team_id": 0,
+     "to_team_id": 0,
+     "from_slot": "RB",
+     "to_slot": "BENCH"
+    }
+   ]
+  },
+  {
+   "type": "ROSTER",
+   "team_id": 1,
+   "date": "2026-12-01T08:26:01.732Z",
+   "bid": 0,
+   "items": [
+    {
+     "type": "LINEUP",
+     "player_id": 4426354,
+     "name": "George Pickens",
+     "from_team_id": 0,
+     "to_team_id": 0,
+     "from_slot": "FLEX",
+     "to_slot": "WR"
+    },
+    {
+     "type": "LINEUP",
+     "player_id": 3915416,
+     "name": "DJ Moore",
+     "from_team_id": 0,
+     "to_team_id": 0,
+     "from_slot": "WR",
+     "to_slot": "BENCH"
+    },
+    {
+     "type": "LINEUP",
+     "player_id": 5083754,
+     "name": "Ryan Flournoy",
+     "from_team_id": 0,
+     "to_team_id": 0,
+     "from_slot": "BENCH",
+     "to_slot": "FLEX"
+    }
+   ]
+  }
+ ]
+}
