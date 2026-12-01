@@ -277,10 +277,27 @@ def worst_bench_call(roster):
 
 # ---------- transactions ----------
 
+def target_week(t, logged_week):
+    """ESPN's scoring period for a lineup move: the week whose lineup it changes, or 0
+    (returned as is, not a week) for the Tuesday rollover into the next week.
+
+    ESPN files a move under the week it was made in (`logged_week`), and a FUTURE_ROSTER move
+    always changes a later one. Captures from before the period was recorded only have the
+    type to go on: FUTURE_ROSTER gives None, and ROSTER gives the logged week. That includes
+    rollovers, which start from the final lineup, so lineup_swaps' "stuck" check drops them.
+    """
+    period = t.get("scoring_period")
+    if period is not None:
+        return period
+    return logged_week if t["type"] == "ROSTER" else None
+
+
 def lineup_swaps(week, team_id, roster):
     """Pair same-transaction lineup moves (X in, Y out) and score the decision.
 
-    Only swaps that stuck count: X must be starting and Y benched in the final lineup.
+    Only moves made during this week, to this week's lineup, count: an edit made in an earlier
+    week is left out on purpose, since it may have been replaced before the week began or just
+    undo a bye. And only swaps that stuck: X must be starting and Y benched in the final lineup.
     """
     points_by_id = {p["player_id"]: p["points"] for p in roster}
     pos_by_id = {p["player_id"]: p["pos"] for p in roster}
@@ -288,6 +305,8 @@ def lineup_swaps(week, team_id, roster):
     swaps = []
     for t in week["transactions"]:
         if t["type"] not in ("ROSTER", "FUTURE_ROSTER") or t["team_id"] != team_id:
+            continue
+        if target_week(t, week["week"]) != week["week"]:
             continue
         ins = [i for i in t["items"] if i["type"] == "LINEUP" and i["to_slot"] in STARTING and i["from_slot"] == "BENCH"]
         outs = [i for i in t["items"] if i["type"] == "LINEUP" and i["from_slot"] in STARTING and i["to_slot"] == "BENCH"]

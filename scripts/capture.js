@@ -234,6 +234,9 @@ const transactions = txs
     team_id: t.teamId,
     date: new Date(t.processDate || t.proposedDate).toISOString(),
     bid: t.bidAmount || 0,
+    // The week whose lineup this changes, not the week it was made in: FUTURE_ROSTER moves
+    // edit a later week, and the Tuesday rollover is a ROSTER move with period 0.
+    scoring_period: t.scoringPeriodId ?? null,
     items: (t.items || []).map((i) => ({
       type: i.type, // ADD, DROP, LINEUP, TRADE
       player_id: i.playerId,

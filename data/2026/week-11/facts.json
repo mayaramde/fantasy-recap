@@ -677,18 +677,6 @@
     "slot": "WR",
     "gain": -5.6,
     "manager": "Cambri"
-   },
-   {
-    "date": "2026-11-20T21:58:47.031Z",
-    "started": "Carnell Tate",
-    "started_points": 13.8,
-    "started_pos": "WR",
-    "benched": "Jameson Williams",
-    "benched_points": 19.3,
-    "benched_pos": "WR",
-    "slot": "FLEX",
-    "gain": -5.5,
-    "manager": "Cambri"
    }
   ],
   "dropped_and_regretted": [
@@ -3850,17 +3838,6 @@
      "benched_pos": "WR",
      "slot": "WR",
      "gain": -5.6
-    },
-    {
-     "date": "2026-11-20T21:58:47.031Z",
-     "started": "Carnell Tate",
-     "started_points": 13.8,
-     "started_pos": "WR",
-     "benched": "Jameson Williams",
-     "benched_points": 19.3,
-     "benched_pos": "WR",
-     "slot": "FLEX",
-     "gain": -5.5
     }
    ],
    "starters": [

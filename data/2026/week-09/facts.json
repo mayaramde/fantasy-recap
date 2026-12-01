@@ -461,30 +461,6 @@
   ],
   "best_lineup_calls": [
    {
-    "date": "2026-11-03T22:51:24.418Z",
-    "started": "Luther Burden III",
-    "started_points": 20.7,
-    "started_pos": "WR",
-    "benched": "Mike Evans",
-    "benched_points": 0,
-    "benched_pos": "WR",
-    "slot": "WR",
-    "gain": 20.7,
-    "manager": "Maya"
-   },
-   {
-    "date": "2026-11-03T22:52:08.975Z",
-    "started": "Bijan Robinson",
-    "started_points": 26.7,
-    "started_pos": "RB",
-    "benched": "Rachaad White",
-    "benched_points": 6.9,
-    "benched_pos": "RB",
-    "slot": "RB",
-    "gain": 19.8,
-    "manager": "Maya"
-   },
-   {
     "date": "2026-11-08T16:01:10.854Z",
     "started": "Omar Cooper Jr.",
     "started_points": 13.8,
@@ -547,7 +523,7 @@
     "manager": "Amie"
    },
    {
-    "date": "2026-11-09T21:19:59.205Z",
+    "date": "2026-11-03T22:28:29.290Z",
     "started": "Rashee Rice",
     "started_points": 9.9,
     "started_pos": "WR",
@@ -1408,7 +1384,7 @@
    },
    "lineup_swaps": [
     {
-     "date": "2026-11-09T21:19:59.205Z",
+     "date": "2026-11-03T22:28:29.290Z",
      "started": "Rashee Rice",
      "started_points": 9.9,
      "started_pos": "WR",
@@ -4374,30 +4350,7 @@
     "slot": "QB",
     "gap": 21.78
    },
-   "lineup_swaps": [
-    {
-     "date": "2026-11-03T22:51:24.418Z",
-     "started": "Luther Burden III",
-     "started_points": 20.7,
-     "started_pos": "WR",
-     "benched": "Mike Evans",
-     "benched_points": 0,
-     "benched_pos": "WR",
-     "slot": "WR",
-     "gain": 20.7
-    },
-    {
-     "date": "2026-11-03T22:52:08.975Z",
-     "started": "Bijan Robinson",
-     "started_points": 26.7,
-     "started_pos": "RB",
-     "benched": "Rachaad White",
-     "benched_points": 6.9,
-     "benched_pos": "RB",
-     "slot": "RB",
-     "gain": 19.8
-    }
-   ],
+   "lineup_swaps": [],
    "starters": [
     {
      "player_id": 4430807,
