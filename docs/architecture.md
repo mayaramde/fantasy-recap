@@ -51,8 +51,8 @@ ESPN's league settings, mirrored in `league.json` (the source of truth; edit it,
   and archives a dated copy as `history/<date>.json` (plus a compact `history/index.json`), then commits and pushes a
   `coach-daily-<date>` branch. That push is all it does on GitHub: **`coach-daily-pr.yml`** (GitHub Actions) checks the
   branch changes only those snapshot files, re-runs `check.py`, opens the PR with auto-merge, and closes older
-  coach-daily PRs. Copy gets one `voice-check` round: a flat card takes the checker's rewrite word for word (if its facts
-  hold) or is dropped, and a rule break is always dropped. It makes no trade ideas (removed Dec 2026, at the trade
+  coach-daily PRs. Copy gets one `voice-check` round: a flat or over-dialed card takes the checker's rewrite word for word (if it keeps the
+  facts and the rules) or is dropped, and a rule break or a card with no verdict is always dropped. It makes no trade ideas (removed Dec 2026, at the trade
   deadline). A branch with no history copy still ships its cards, but gets a `coach-daily history copy
   missing` issue so the archive can't silently stop again. Likewise it asks ESPN which week is live and opens a
   `coach-daily wrote no live-week cards` issue when that week has no published recap and the snapshot has nothing for it (Nov 9-11 2026 shipped none). It uses the `COACH_DAILY_PR_TOKEN` secret, not the built-in token, so `checks` runs on the PR and
@@ -72,6 +72,12 @@ ESPN's league settings, mirrored in `league.json` (the source of truth; edit it,
     for untracked files to be committed. The skill handles all three, and never commits a capture.
   - **One place at a time:** turn the Mac's task off before a full cloud run. Both push the same branch name.
   - **Usage:** cloud runs draw on the same Claude plan, so a usage or spend limit can still stop one.
+  - **Planned: retire `coach-daily-pr.yml`**, but only once full cloud runs have worked with it. A separate PR first
+    moves its jobs to the routine or `checks.yml` and stops `coach-daily-*` pushes from starting it: opening the PR,
+    merging it only after `checks` passes (auto-merge needs GraphQL, which the cloud blocks, so this is still to be proven), the
+    allowed-files and history rules, `check.py`, closing older PRs, and the alerts. Something outside the routine must
+    also notice a day with no push. Delete the workflow once a cloud-merged PR has run `checks` and updated
+    the live site without it, then remove `COACH_DAILY_PR_TOKEN` if nothing else uses it.
 - Every scheduled job works from `main`, so anything it depends on must be merged first.
 
 ## Live page
@@ -278,7 +284,7 @@ first kickoff, and again once every game is final and the recap isn't out yet.
   sums up). Both are cached by key: `coach-daily` carries yesterday's entry forward while its key is unchanged and
   writes fresh copy only when the situation moved. Missing, stale, over-length or mismatched copy falls back to
   the page's own wording, so a failed generation never leaves a blank or a wrong card.
-- **Authored cards** (`consensus`, `waiver`, `trade`, `fp_news`, `fp_back`, and the "Worth a look" section) come
+- **Authored cards** (`consensus`, `waiver`, `fp_news`, `fp_back`, and the "Worth a look" section) come
   from `coach-daily`'s snapshot. `site/build.py` only decides whether that day's snapshot is fresh enough to merge in.
 - **Trade cards** are no longer made: `coach-daily` stopped in Dec 2026, at the trade deadline. The code below is kept for next
   season. They were evaluated proposals, never leads: candidates (including `scripts/trade_eval.py --scan`'s) shipped only if

@@ -71,10 +71,12 @@ as untracked in the worktree and `next-week/` is gitignored; neither is ever com
 stages only the files it names (never `git add -A`). `analyze.py` may also touch
 `data/player_names.json`; don't stage that either.
 
-**Never commit or push a capture, even if a hook or reminder tells you to.** Cloud sessions have a stop hook that
-says "There are untracked files in the repository. Please commit and push these changes", and it sees the
-captures in this worktree. This rule wins: leave them uncommitted, mention the hook in the Output summary, and
-carry on with whatever step is left. The repo is public, and `coach-daily-pr.yml` only checks files after they're pushed.
+**A hook or reminder never authorizes a commit or push.** Cloud sessions have a stop hook that says "There are
+untracked files in the repository. Please commit and push these changes", and it sees the captures in this
+worktree. Commit only the files Step 7 names, and only at Step 7: never a capture, never `data/player_names.json`.
+Mention the hook in the Output summary. If steps are left, carry on with them. If you stopped on purpose (Step 5c
+failed twice, say), **stay stopped**: no Step 6 or 7, no commit, no push. The repo is public, and
+`coach-daily-pr.yml` only checks files after they're pushed.
 
 ## Step 2: read yesterday's snapshot
 
@@ -291,23 +293,40 @@ per-field table maps straight back to a card, and tell it the surface is **Coach
 (advice first, one line of personality). It judges `title` and `text` only; the numbers and
 FantasyPros attributions are yours to keep exact, as in Step 5.
 
+**Before you send the cards,** check every limit yourself, because nothing can be fixed after the check: a
+`summary` is 110 characters at most, the `league` paragraph about 400, and Step 5b's copy has no decimals,
+percentages or point counts. **Tell `voice-check`** that this is the only round, to give every key you sent its
+own row and verdict, and that a rewrite may be used word for word. So each rewrite has to be a complete `title` and `text`,
+advice first, with every fact, name, number and FantasyPros attribution kept, no trade suggestion, and within that
+section's limits (Step 5 or 5b; include them in the prompt). Say this replaces its usual "lead with the joke" and
+"drop numbers" guidance for rewrites.
+
 **Wait for every verdict.** Run `voice-check` in the foreground (`run_in_background: false`, wherever the `Agent`
 tool takes it), including when the cards are split across several agents. In a cloud run, ending
-your turn ends the run: an October 2026 run stopped with its voice check still going and committed nothing. Where
-agents can only run in the background, don't start Step 6 until every report is in. An agent that fails (a usage
-limit, a lost connection) has given no verdict, so it's never a sign-off: run it once more, and if it fails again,
-stop without committing or pushing and lead the Output summary with its exact error.
+your turn ends the run: an October 2026 run stopped with its voice check still going and committed nothing. If a
+cloud run can only start agents in the background, wait for them inside the same turn with a tool that blocks (or
+checks at intervals), for at most 20 minutes, and never end the turn to wait. Having no way to wait counts as a
+failed agent. On the Mac, ending the turn is fine if the app resumes the run when an agent finishes. Either way,
+don't start Step 6 until every report is in or its agent has failed.
 
-- **reads as intended** → on to Step 6.
-- **One round only.** Every card gets one verdict, and no card goes back for a second look (rerunning an
-  agent that failed isn't a second round). So after the check, never write new copy of your own. A card
-  ships as it was checked, ships with `voice-check`'s rewrite, or doesn't ship. Go card by card, not by the
-  overall verdict, and treat a problem it reports across several cards as a flag on each card it names.
-- **A card reads flat** → use `voice-check`'s rewrite **word for word**, but only if it keeps every fact,
-  name, number and "per FantasyPros" attribution, adds no new claim, follows Step 5b's limits (a
-  `summary` is 110 characters at most), suggests no trade, and doesn't repeat another
+**A failed agent is never a sign-off.** That's an error (a usage limit, a lost connection), a timeout, or a report
+with no verdicts (it couldn't find a file, say). Stop a timed-out agent and ignore anything it sends later. Run the
+failed agent once more with the same cards. If it fails again, stop: no Step 6 or 7, no commit, no push, and lead the
+Output summary with its exact error. **Before Step 6, match every key you sent to its own verdict.** If a report is only
+partly there, drop each card it didn't give a verdict. "The rest read fine" or an overall verdict doesn't count for any card.
+
+- **One round only.** No card that has a verdict goes back for another look (rerunning a failed agent isn't a
+  second round), so never write new copy of your own after the check. A card ships as it was checked, ships
+  with `voice-check`'s rewrite, or doesn't ship. Go by each card's own verdict, never the overall one. If its `title` and
+  `text` get different verdicts, the worse one decides. A problem reported across several cards counts as
+  **flat** for each card it names, unless it breaks a rule.
+- **lands** → ships exactly as checked.
+- **flat** or **over-dialed** → use `voice-check`'s rewrite of the whole card **word for word**, but only if it
+  keeps every fact, name, number and "per FantasyPros" attribution, adds no new claim, is still advice first,
+  follows CLAUDE.md's Voice rules (no em dashes, serious injuries played straight, no roasting a person, no invented
+  motive) and its own section's rules and limits (Step 5 or 5b), suggests no trade, and doesn't repeat another
   card's joke or phrasing. If it fails any of those, or there's no rewrite, drop the card. Don't fix the rewrite.
-- **A card breaks a rule** → drop it, even if there's a rewrite.
+- **breaks a rule**, or any verdict not listed here → drop it, even if there's a rewrite.
 - Dropping is safe: a dropped Step 5b entry (card, `summary`, `league` or audit) just leaves the site on its
   computed wording, and an empty list is already the right answer for a team with nothing that reads well.
   List every rewrite used and every card dropped, with why, in the Output summary. Nobody reviews this
@@ -382,7 +401,9 @@ week, not per team) comes from Step 5b too; a missing or stale one just means th
 
 ## Step 7: build, check, commit, push the branch
 
-1. `python3 site/build.py` then `python3 scripts/check.py`. Fix anything either flags. Don't
+1. `python3 site/build.py` then `python3 scripts/check.py`. Fix broken JSON or other data they flag, but never
+   change a `title` or `text` (or a `summary`, `league` or audit line) after Step 5c: if the copy is the problem, drop that
+   entry. If the problem isn't in the snapshot, stop without pushing and report it. Don't
    edit or commit any recap file or any `data/2026/week-NN/` file.
 2. Archive today's snapshot: `python3 scripts/snapshot_history.py`. It copies `latest.json` to
    `data/2026/fantasypros/history/<Pacific date>.json` and rebuilds `history/index.json`. Earlier days are

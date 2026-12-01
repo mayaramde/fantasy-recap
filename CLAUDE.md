@@ -25,7 +25,7 @@ run and what the Live and Coach pages compute. `docs/vercel.md` covers deploys a
 
 | Date | Change | Target | Reason |
 |---|---|---|---|
-| 2026-12-01 | `coach-daily` can run in a cloud routine (Pacific dates, REST open-PR lookup, waits for voice checks, never commits captures); trades removed completely (Step 5a is in git history); one voice round (flat: the checker's rewrite word for word or drop; rule break: drop) | `coach-daily`, `fantasy-orchestrator`, `docs/architecture.md` | No run pushed Nov 24-30: Mac sleep, usage limits and failed voice checks. Round 2 alone cost about 339k tokens on Nov 30, and the trade deadline is Dec 2 |
+| 2026-12-01 | `coach-daily` can run in a cloud routine (Pacific dates, REST open-PR lookup, waits for voice checks, never commits captures); trades removed completely (Step 5a is in git history); one voice round (flat or over-dialed: the checker's rewrite word for word or drop; rule break or no verdict: drop); hooks never authorize a commit | `coach-daily`, `fantasy-orchestrator`, `docs/architecture.md` | No run pushed Nov 24-30: Mac sleep, usage limits and failed voice checks. Round 2 alone cost about 339k tokens on Nov 30, and the trade deadline is Dec 2 |
 | 2026-11-24 | Voice-first recap pipeline: write → `check.py` → voice-check → one truth-only fact-check; Week 11 becomes the calibration; scoreboard-led fields score ≤2 | `voice-check`, `recap-fact-checker`, `recap-write`, `fantasy-orchestrator`, Voice section | Recaps kept reading flat: the calibration and formula were fact-first, and each voice rewrite went back through a literal fact-check that sanded the jokes down |
 
 ## Data sources

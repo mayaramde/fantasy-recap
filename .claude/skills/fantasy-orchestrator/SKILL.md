@@ -1,6 +1,6 @@
 ---
 name: fantasy-orchestrator
-description: Entry point for ALL Fantasy Recap work — invoke this before responding to any request about drafting, redoing, tweaking, or publishing a weekly recap; running or updating the Coach page's start/sit, waiver, or trade cards; or why the Live page, a capture, or a deploy looks stale/broken. Triggers on "draft the recap", "write week N", "redo the recap", "update the Cambri matchup blurb", "publish/ship the recap", "run the coach cards", "refresh waiver ideas", "is the live page stale", "re-run coach-daily", and everyday phrasing like it — including follow-ups ("tweak that", "redo this one", "supplement with X", "improve that blurb"). Does NOT trigger on generic football/fantasy questions with no repo action attached ("what does PPR mean"), or on a change to scripts/, site/, or CI unrelated to recap content — those go through the normal engineering flow with code-reviewer, not this skill.
+description: Entry point for ALL Fantasy Recap work — invoke this before responding to any request about drafting, redoing, tweaking, or publishing a weekly recap; running or updating the Coach page's start/sit or waiver cards (it no longer makes trade ideas); or why the Live page, a capture, or a deploy looks stale/broken. Triggers on "draft the recap", "write week N", "redo the recap", "update the Cambri matchup blurb", "publish/ship the recap", "run the coach cards", "refresh waiver ideas", "is the live page stale", "re-run coach-daily", and everyday phrasing like it — including follow-ups ("tweak that", "redo this one", "supplement with X", "improve that blurb"). Does NOT trigger on generic football/fantasy questions with no repo action attached ("what does PPR mean"), or on a change to scripts/, site/, or CI unrelated to recap content — those go through the normal engineering flow with code-reviewer, not this skill.
 model: inherit
 ---
 
@@ -93,7 +93,7 @@ pass (Step 1b) is what it's checking against.
   fields it scored low (its rewrites, the missed callbacks, the reused phrases), re-run
   `check.py`, then the voice gate again. Don't fact-check between voice rounds; the final
   fact-check catches anything a rewrite got wrong. **The voice cap is two `voice-check` runs in
-  total** (the first review plus one re-review after revisions, the same as `coach-daily`),
+  total** (the first review plus one re-review after revisions; `coach-daily` has its own one-round rule),
   separate from the fact-check's two fix rounds.
 - **Voice cap spent, still flat** → do not stall the unattended Tuesday run. First, a **breaks a
   rule** verdict (em dash, joke on a real injury, roast at a person, invented injury or motive)
@@ -120,7 +120,7 @@ Input: none beyond the target date. Output: `data/<season>/fantasypros/latest.js
 copy `fantasypros/history/<Pacific date>.json` (plus `history/index.json`), committed and
 pushed on its own `coach-daily-<date>` branch; `.github/workflows/coach-daily-pr.yml` opens the PR
 with auto-merge. `coach-daily` runs its own `voice-check` gate on the cards before writing the
-file (its Step 5b), since that PR merges without a human reading it. Doesn't touch any recap or any `data/<season>/week-NN/` file — see
+file (its Step 5c, one round), since that PR merges without a human reading it. Doesn't touch any recap or any `data/<season>/week-NN/` file — see
 `coach-daily`'s own SKILL.md.
 
 ## Error handling
