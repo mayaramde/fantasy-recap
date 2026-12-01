@@ -1,0 +1,90 @@
+{
+  "season": 2026,
+  "week": 12,
+  "status": "draft",
+  "headline": "Mike Evans got off Maya's bench. DeVonta Smith took his seat and scored 43 points in it.",
+  "dek": "Kyra, Marlee and Maya have clinched the playoffs. Amie has the last spot, and somehow Maddie went from last place to fifth in two weeks. Amie should lock her doors.",
+  "matchups": {
+    "1-7": "At Samantha's firm, the new hires did all the heavy lifting. Her top three starters had all joined in the last two weeks, while senior partners Josh Allen, Ja'Marr Chase and Breece Hall barely billed. Marlee's big names came to work. Javonte Williams scored three touchdowns, and Amon-Ra St. Brown led her receivers. Samantha's new hires are asking if Marlee has any openings.",
+    "2-6": "Amie had a lineup on her roster that would have broken the season record. She also had the one she started. D'Andre Swift, Caleb Williams and Emeka Egbuka all topped 20 on her bench, where they had a lovely view of Jahmyr Gibbs. Kyra started Gibbs and moved Blake Corum into her flex (the wild-card spot), and he scored 28.5. Her two best players were both in her lineup, which is the recommended place to keep them.",
+    "3-5": "Maya had a Panther on Monday night and benched him like a fire extinguisher. Jalen Coker scored 28.2 back there and wasn't even her best bench receiver. Maddie started the right Panther: Chuba Hubbard put up 44, then beat Bucky Irving, Maya's best starter, for good measure. Maddie owes Chuba a thank you note. Maya owes Coker an apology.",
+    "4-8": "Cambri lost quarterback Deshaun Watson to a season-ending knee injury on Sunday night, and we're wishing him a full recovery."
+  },
+  "game_balls": [
+    {
+      "manager": "Maddie",
+      "title": "Comeback of the century",
+      "text": "The comeback of the century needs Samantha's help. Maddie was 2-7 and is now fifth. Realistically, stealing Amie's playoff spot means winning out while Amie loses out. So Maddie has to beat Samantha in Week 13, then become her biggest fan in Week 14, when Samantha plays Amie. She may want to keep the first one friendly.",
+      "stat": "3 wins in a row",
+      "emoji": "🎬"
+    },
+    {
+      "manager": "Kyra",
+      "title": "Thanksgiving, catered by Jahmyr Gibbs",
+      "text": "Jahmyr Gibbs played on Thanksgiving and put up the biggest game by anyone on a roster in this league all season. Everyone else brought a side dish.",
+      "stat": "48.2 pts, season high",
+      "emoji": "🦃",
+      "player": "Jahmyr Gibbs"
+    },
+    {
+      "manager": "Samantha",
+      "title": "The 12:49 a.m. filing",
+      "text": "At 12:49 a.m. Pacific on Sunday, Samantha picked up Chris Rodriguez Jr. Four seconds later, he was in her lineup. By that night he was her top-scoring starter. Leave it to the law student to do her best work after midnight.",
+      "stat": "21.8 pts at RB",
+      "emoji": "🌙",
+      "player": "Chris Rodriguez Jr."
+    }
+  ],
+  "flags": [
+    {
+      "manager": "Maya",
+      "title": "DeVonta Smith, Thanksgiving leftovers",
+      "text": "Last week, Mike Evans scored 22.9 on Maya's bench. This week she started him over DeVonta Smith. Evans scored 5.9. Smith scored 43. Both men do beautiful work for Maya, as long as she isn't using them.",
+      "stat": "−37.1 at WR",
+      "emoji": "🥡",
+      "player": "DeVonta Smith"
+    },
+    {
+      "manager": "Maddie",
+      "title": "Jonathan Taylor's day off",
+      "text": "Maddie started Jonathan Taylor eleven weeks in a row. She benched him once, and he had his best game of the season. She has now won three straight weeks with a 30-point player on her bench. At this point, her bench may be load-bearing.",
+      "stat": "−28.9 at RB",
+      "emoji": "🏗️",
+      "player": "Jonathan Taylor"
+    }
+  ],
+  "tough_breaks": [
+    {
+      "manager": "Amie",
+      "title": "Most points, half the wins",
+      "text": "Amie has scored more points than anyone in the league this season, and she's 6-6. Last week the universe finally refunded her. This week it noticed the mistake.",
+      "stat": "1658.44 pts, 6-6",
+      "emoji": "🧾"
+    },
+    {
+      "manager": "Cambri",
+      "title": "Deshaun Watson, knee injury",
+      "text": "Deshaun Watson fractured the top of his shinbone and had ligament damage in his knee, which ends his season, and we hope his recovery goes smoothly.",
+      "stat": "Knee, out for season",
+      "player": "Deshaun Watson"
+    }
+  ],
+  "glossary": [
+    {
+      "term": "Clinch",
+      "definition": "To lock up a playoff spot no matter what happens the rest of the way, which Kyra, Marlee and Maya have now done with two weeks to spare."
+    },
+    {
+      "term": "Win out",
+      "definition": "To win every game you have left, which is Maddie's half of the plan, while the other half is Amie's problem."
+    },
+    {
+      "term": "Lineup lock",
+      "definition": "Each player freezes in his spot when his own game kicks off, so once the Eagles kicked off on Thanksgiving, DeVonta Smith was staying on Maya's bench."
+    },
+    {
+      "term": "Monday Night Football",
+      "definition": "Usually the last NFL game of the fantasy week, and the one Maya's double-digit lead over Maddie did not survive."
+    }
+  ]
+}
