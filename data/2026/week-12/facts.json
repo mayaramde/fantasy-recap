@@ -499,18 +499,6 @@
     "manager": "Kyra"
    },
    {
-    "date": "2026-11-29T21:02:11.538Z",
-    "started": "Jonah Coleman",
-    "started_points": 15.2,
-    "started_pos": "RB",
-    "benched": "Luther Burden III",
-    "benched_points": 7.5,
-    "benched_pos": "WR",
-    "slot": "FLEX",
-    "gain": 7.7,
-    "manager": "Maya"
-   },
-   {
     "date": "2026-11-24T23:03:35.181Z",
     "started": "Harold Fannin Jr.",
     "started_points": 10.9,
@@ -523,7 +511,7 @@
     "manager": "Kyra"
    },
    {
-    "date": "2026-11-29T21:01:46.722Z",
+    "date": "2026-11-29T17:44:26.177Z",
     "started": "Chig Okonkwo",
     "started_points": 6.8,
     "started_pos": "TE",
@@ -573,7 +561,7 @@
   ],
   "worst_lineup_calls": [
    {
-    "date": "2026-11-29T21:04:40.237Z",
+    "date": "2026-11-24T16:15:06.021Z",
     "started": "Mike Evans",
     "started_points": 5.9,
     "started_pos": "WR",
@@ -621,7 +609,7 @@
     "manager": "Samantha"
    },
    {
-    "date": "2026-11-29T21:04:23.844Z",
+    "date": "2026-11-27T00:46:10.282Z",
     "started": "Trevor Lawrence",
     "started_points": 16.42,
     "started_pos": "QB",
@@ -3113,29 +3101,18 @@
    },
    "lineup_swaps": [
     {
-     "date": "2026-11-29T21:01:46.722Z",
-     "started": "Chig Okonkwo",
-     "started_points": 6.8,
-     "started_pos": "TE",
-     "benched": "Brock Bowers",
-     "benched_points": 0,
-     "benched_pos": "TE",
-     "slot": "TE",
-     "gain": 6.8
-    },
-    {
-     "date": "2026-11-29T21:02:11.538Z",
-     "started": "Jonah Coleman",
-     "started_points": 15.2,
-     "started_pos": "RB",
-     "benched": "Luther Burden III",
-     "benched_points": 7.5,
+     "date": "2026-11-24T16:15:06.021Z",
+     "started": "Mike Evans",
+     "started_points": 5.9,
+     "started_pos": "WR",
+     "benched": "DeVonta Smith",
+     "benched_points": 43,
      "benched_pos": "WR",
-     "slot": "FLEX",
-     "gain": 7.7
+     "slot": "WR",
+     "gain": -37.1
     },
     {
-     "date": "2026-11-29T21:04:23.844Z",
+     "date": "2026-11-27T00:46:10.282Z",
      "started": "Trevor Lawrence",
      "started_points": 16.42,
      "started_pos": "QB",
@@ -3146,15 +3123,15 @@
      "gain": -8.12
     },
     {
-     "date": "2026-11-29T21:04:40.237Z",
-     "started": "Mike Evans",
-     "started_points": 5.9,
-     "started_pos": "WR",
-     "benched": "DeVonta Smith",
-     "benched_points": 43,
-     "benched_pos": "WR",
-     "slot": "WR",
-     "gain": -37.1
+     "date": "2026-11-29T17:44:26.177Z",
+     "started": "Chig Okonkwo",
+     "started_points": 6.8,
+     "started_pos": "TE",
+     "benched": "Brock Bowers",
+     "benched_points": 0,
+     "benched_pos": "TE",
+     "slot": "TE",
+     "gain": 6.8
     }
    ],
    "starters": [

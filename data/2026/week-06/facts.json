@@ -451,18 +451,6 @@
   ],
   "best_lineup_calls": [
    {
-    "date": "2026-10-20T03:37:27.389Z",
-    "started": "Bhayshul Tuten",
-    "started_points": 24.7,
-    "started_pos": "RB",
-    "benched": "Ollie Gordon II",
-    "benched_points": 0,
-    "benched_pos": "RB",
-    "slot": "RB",
-    "gain": 24.7,
-    "manager": "Samantha"
-   },
-   {
     "date": "2026-10-13T16:05:01.777Z",
     "started": "Matthew Golden",
     "started_points": 22.4,
@@ -795,17 +783,6 @@
      "benched_pos": "WR",
      "slot": "WR",
      "gain": 6.9
-    },
-    {
-     "date": "2026-10-20T03:37:27.389Z",
-     "started": "Bhayshul Tuten",
-     "started_points": 24.7,
-     "started_pos": "RB",
-     "benched": "Ollie Gordon II",
-     "benched_points": 0,
-     "benched_pos": "RB",
-     "slot": "RB",
-     "gain": 24.7
     }
    ],
    "starters": [

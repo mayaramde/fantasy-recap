@@ -247,6 +247,7 @@ def fetch_week(week):
         "team_id": t.get("teamId"),
         "date": _iso(t.get("processDate") or t.get("proposedDate")),
         "bid": t.get("bidAmount") or 0,
+        "scoring_period": t.get("scoringPeriodId"),
         "items": [{
             "type": i.get("type"),
             "player_id": i.get("playerId"),
@@ -310,6 +311,9 @@ SHAPE = {
     "teams": [{"team_id": "int", "wins": "int", "losses": "int", "ties": "int",
                "points_for": "num", "points_against": "num", "waiver_rank?": "int?"}],
     "transactions": [{"type": "str", "team_id": "int", "date": "str", "bid": "num",
+                      # The week whose lineup the move changes (see lineup_swaps in
+                      # scripts/analyze.py); absent for weeks captured before it
+                      "scoring_period?": "int?",
                       "items": [_ITEM]}],
 }
 
