@@ -1,6 +1,6 @@
 ---
 name: fantasy-orchestrator
-description: Entry point for ALL Fantasy Recap work — invoke this before responding to any request about drafting, redoing, tweaking, or publishing a weekly recap; running or updating the Coach page's start/sit, waiver, or trade cards; or why the Live page, a capture, or a deploy looks stale/broken. Triggers on "draft the recap", "write week N", "redo the recap", "update the Cambri matchup blurb", "publish/ship the recap", "run the coach cards", "refresh waiver ideas", "is the live page stale", "re-run coach-daily", and everyday phrasing like it — including follow-ups ("tweak that", "redo this one", "supplement with X", "improve that blurb"). Does NOT trigger on generic football/fantasy questions with no repo action attached ("what does PPR mean"), or on a change to scripts/, site/, or CI unrelated to recap content — those go through the normal engineering flow with code-reviewer, not this skill.
+description: Entry point for ALL Fantasy Recap work — invoke this before responding to any request about drafting, redoing, tweaking, or publishing a weekly recap; running or updating the Coach page's start/sit or waiver cards (it no longer makes trade ideas); or why the Live page, a capture, or a deploy looks stale/broken. Triggers on "draft the recap", "write week N", "redo the recap", "update the Cambri matchup blurb", "publish/ship the recap", "run the coach cards", "refresh waiver ideas", "is the live page stale", "re-run coach-daily", and everyday phrasing like it — including follow-ups ("tweak that", "redo this one", "supplement with X", "improve that blurb"). Does NOT trigger on generic football/fantasy questions with no repo action attached ("what does PPR mean"), or on a change to scripts/, site/, or CI unrelated to recap content — those go through the normal engineering flow with code-reviewer, not this skill.
 model: inherit
 ---
 
@@ -55,7 +55,7 @@ Before anything else, sort the request:
    - **Present, `status: "draft"`** → a revision. If the request implies the underlying data might have changed (re-capture explicitly asked for, or the data looks stale), go to Phase 1 first; otherwise skip straight to Phase 2 (recap-write) with the existing draft as input.
    - **Present, `status: "published"`** → nothing left to draft or revise. A request to "redo" a published week is unusual — confirm with the user what they actually want (a correction PR is different from a normal draft cycle) rather than assuming.
 3. A request to **publish, approve, or ship** → Phase 3 (recap-ship) directly, using whatever draft already exists. If no draft exists yet, say so — there's nothing to ship.
-4. A request about **coach cards, waiver ideas, trade ideas, or "run coach-daily"** → Phase 4 (`coach-daily`), independent of the recap pipeline above.
+4. A request about **coach cards, waiver ideas, or "run coach-daily"** → Phase 4 (`coach-daily`), independent of the recap pipeline above. For **trade ideas**, say that `coach-daily` no longer makes them (the 2026 trade deadline is Dec 2).
 
 ### Phase 1: capture — runs `recap-capture`
 
@@ -93,7 +93,7 @@ pass (Step 1b) is what it's checking against.
   fields it scored low (its rewrites, the missed callbacks, the reused phrases), re-run
   `check.py`, then the voice gate again. Don't fact-check between voice rounds; the final
   fact-check catches anything a rewrite got wrong. **The voice cap is two `voice-check` runs in
-  total** (the first review plus one re-review after revisions, the same as `coach-daily`),
+  total** (the first review plus one re-review after revisions; `coach-daily` has its own one-round rule),
   separate from the fact-check's two fix rounds.
 - **Voice cap spent, still flat** → do not stall the unattended Tuesday run. First, a **breaks a
   rule** verdict (em dash, joke on a real injury, roast at a person, invented injury or motive)
@@ -120,7 +120,7 @@ Input: none beyond the target date. Output: `data/<season>/fantasypros/latest.js
 copy `fantasypros/history/<Pacific date>.json` (plus `history/index.json`), committed and
 pushed on its own `coach-daily-<date>` branch; `.github/workflows/coach-daily-pr.yml` opens the PR
 with auto-merge. `coach-daily` runs its own `voice-check` gate on the cards before writing the
-file (its Step 5b), since that PR merges without a human reading it. Doesn't touch any recap or any `data/<season>/week-NN/` file — see
+file (its Step 5c, one round), since that PR merges without a human reading it. Doesn't touch any recap or any `data/<season>/week-NN/` file — see
 `coach-daily`'s own SKILL.md.
 
 ## Error handling

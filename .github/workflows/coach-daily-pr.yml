@@ -1,6 +1,6 @@
 name: coach-daily-pr
 
-# Opens the PR for coach-daily's snapshot. The coach-daily skill (run by the local
+# Opens the PR for coach-daily's snapshot. The coach-daily skill (run by the
 # `fantasy-coach-daily` routine) only commits and pushes a `coach-daily-<YYYY-MM-DD>`
 # branch; everything after the push happens here: check the branch touches nothing but
 # the snapshot, re-run check.py, open the PR, turn on auto-merge, close the older

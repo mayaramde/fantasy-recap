@@ -25,6 +25,7 @@ run and what the Live and Coach pages compute. `docs/vercel.md` covers deploys a
 
 | Date | Change | Target | Reason |
 |---|---|---|---|
+| 2026-12-01 | `coach-daily` can run in a cloud routine (Pacific dates, REST open-PR lookup, waits for voice checks, never commits captures); trades removed completely (Step 5a is in git history); one voice round (flat or over-dialed: the checker's rewrite word for word or drop; rule break or no verdict: drop); hooks never authorize a commit | `coach-daily`, `fantasy-orchestrator`, `docs/architecture.md` | No run pushed Nov 24-30: Mac sleep, usage limits and failed voice checks. Round 2 alone cost about 339k tokens on Nov 30, and the trade deadline is Dec 2 |
 | 2026-11-24 | Voice-first recap pipeline: write → `check.py` → voice-check → one truth-only fact-check; Week 11 becomes the calibration; scoreboard-led fields score ≤2 | `voice-check`, `recap-fact-checker`, `recap-write`, `fantasy-orchestrator`, Voice section | Recaps kept reading flat: the calibration and formula were fact-first, and each voice rewrite went back through a literal fact-check that sanded the jokes down |
 
 ## Data sources
@@ -73,8 +74,8 @@ run and what the Live and Coach pages compute. `docs/vercel.md` covers deploys a
   Maya is on the free tier. Waiver Finder is premium and its upsell has already been shown. Trade Finder and Trade
   Analyzer are premium too; relay their disclosure once, the first time either gates a call
   (`trade_finder_disclosure_shown` in `latest.json` records whether it has been). `latest.json`'s `fantasypros` field (`reached`, `checked_at`, `error?`) records whether that day's run actually reached the MCP; `scripts/check.py` requires it on snapshots from 2026-10-13 on. `coach-daily` builds its
-  start/sit and waiver ideas from free-tier tools instead of the gated finders, and evaluates trades itself with
-  `scripts/trade_eval.py` on FantasyPros' free rest-of-season projections.
+  start/sit and waiver ideas from free-tier tools instead of the gated finders. It makes no trade ideas (removed
+  Dec 2026, at the trade deadline); `scripts/trade_eval.py` is kept for next season.
 - **FantasyPros daily snapshot** (`data/<season>/fantasypros/latest.json`): the finished, voice-checked Coach cards
   `coach-daily` writes once a day for every team, keyed by week, including this week's written advice for each
   computed card (keyed by situation, see `docs/architecture.md`), each team's one-line card quip (`summary`, 110
@@ -131,13 +132,13 @@ run and what the Live and Coach pages compute. `docs/vercel.md` covers deploys a
   `capture_node.mjs` (headless capture, no login), `espn_fetch.py` (capture.js's Python twin for `/api/live`), `analyze.py` (→ `facts.json`),
   `check.py` + `check_recaps.py` (data and recap checks, run by the CI `checks` workflow),
   `coach_brief.py` (the computed Coach cards and season-audit cards and their keys, which `coach-daily` writes advice for),
-  `trade_eval.py` (finds and scores trades for both teams against `coach-daily`'s ground rules; only a passing trade becomes a card), `deploy.sh` + `vercel_build.sh` (deploy),
+  `trade_eval.py` (finds and scores trades for both teams against its ground rules; unused since `coach-daily` dropped trades in Dec 2026), `deploy.sh` + `vercel_build.sh` (deploy),
   `dev.py` (`npm run dev`, alias `dev:vercel` for v0: local server for `web-preview/`, or `web/` with `--prod`, plus `/api/live`; rebuilds and reloads on change; never a deploy path),
   `site_guard.py` (stops CI from deploying over a recap `main` doesn't have yet),
   `fetch_news.py` (ESPN headlines for the Week hub, best effort),
   `snapshot_history.py` (archives `fantasypros/latest.json` into `history/`),
   `make_icons.py` (draws the home-screen app icon into `site/icons/`, committed; `site/build.py` copies it and writes `manifest.webmanifest`)
-- `.github/workflows/`: `checks.yml`, `live-update.yml` (capture + deploy) and `coach-daily-pr.yml` (opens coach-daily's auto-merging PR from its pushed branch); the scheduled Claude routines run locally, see `docs/architecture.md`
+- `.github/workflows/`: `checks.yml`, `live-update.yml` (capture + deploy) and `coach-daily-pr.yml` (opens coach-daily's auto-merging PR from its pushed branch); the scheduled Claude routines run on Maya's Mac (`coach-daily` can also run in a cloud routine), see `docs/architecture.md`
 - `tests/`: unittest suites for `check_recaps.py`, the Bash guard hook, the Coach page's written copy, the team
   profile and its playoff odds chip, the playoff odds, the trade evaluation, the Week hub's wire, stakes and headlines, and the news filter (also run by `checks`);
   `hub_preview.py` renders the Week hub's two states for a look in a browser
