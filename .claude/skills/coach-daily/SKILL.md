@@ -394,20 +394,26 @@ per-field table maps straight back to a card, and tell it the surface is **Coach
 FantasyPros attributions are yours to keep exact, as in Step 5.
 
 **Wait for every verdict.** Run `voice-check` in the foreground (`run_in_background: false`, wherever the `Agent`
-tool takes it), both rounds, including when the cards are split across several agents. In a cloud run, ending
+tool takes it), including when the cards are split across several agents. In a cloud run, ending
 your turn ends the run: an October 2026 run stopped with its voice check still going and committed nothing. Where
 agents can only run in the background, don't start Step 6 until every report is in. An agent that fails (a usage
 limit, a lost connection) has given no verdict, so it's never a sign-off: run it once more, and if it fails again,
 stop without committing or pushing and lead the Output summary with its exact error.
 
 - **reads as intended** → on to Step 6.
-- **reads flat** or **breaks a rule** → revise exactly the cards it flagged, using its rewrites
-  as the starting point but keeping every number and every "per FantasyPros" attribution intact,
-  then run it again on the revised cards only. **Two rounds at most.**
-- Still flagged after the second round → drop those cards rather than ship them (an empty list
-  is already the right answer for a team with nothing that reads well; a dropped Step 5b entry
-  just leaves that card on its computed wording), and list what was
-  dropped and why in the Output summary. Nobody reviews this PR, so this gate is the only one.
+- **One round only.** Every card gets one verdict, and no card goes back for a second look (rerunning an
+  agent that failed isn't a second round). So after the check, never write new copy of your own. A card
+  ships as it was checked, ships with `voice-check`'s rewrite, or doesn't ship. Go card by card, not by the
+  overall verdict, and treat a problem it reports across several cards as a flag on each card it names.
+- **A card reads flat** → use `voice-check`'s rewrite **word for word**, but only if it keeps every fact,
+  name, number and "per FantasyPros" attribution, adds no new claim, follows Step 5b's limits (a
+  `summary` is 110 characters at most), suggests no trade outside a trade card, and doesn't repeat another
+  card's joke or phrasing. If it fails any of those, or there's no rewrite, drop the card. Don't fix the rewrite.
+- **A card breaks a rule** → drop it, even if there's a rewrite.
+- Dropping is safe: a dropped Step 5b entry (card, `summary`, `league` or audit) just leaves the site on its
+  computed wording, and an empty list is already the right answer for a team with nothing that reads well.
+  List every rewrite used and every card dropped, with why, in the Output summary. Nobody reviews this
+  PR, so this gate is the only one.
 
 ## Step 6: write the snapshot file
 
@@ -520,5 +526,5 @@ tied to one week, so put it in `roster_ideas` under every week you write.
 
 A short summary, opening with "FantasyPros reached" or the reason it wasn't: the branch you pushed (the `coach-daily-pr` workflow opens its PR; if it fails it opens a `coach-daily-pr failing` issue), which teams got a new waiver idea or
 an evaluated trade today (and how many trades the scan passed league-wide, or "trades closed" after the deadline), any FantasyPros injury/news changes worth knowing about, any card Step 5c dropped
-for failing the voice gate twice, any rostered player Step 6's stats script could not pair (or that Step 4a was skipped), whether Step 7's history copy was written, and — only the first time
+or swapped for `voice-check`'s rewrite (and why), any rostered player Step 6's stats script could not pair (or that Step 4a was skipped), whether Step 7's history copy was written, and — only the first time
 it comes up — Trade Finder's premium disclosure.
