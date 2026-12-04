@@ -412,9 +412,9 @@ never clipped; with one chip row the homework card starts within the first 330px
     `profile.pos_ranks` as the grid on This week, one tilted sticker per spot (QB, RB, WR, TE, FLEX, D/ST, K) with her rank; the league's top 2 lime, bottom 3 pink.
   - **Coach's audit**: the audit cards (kind tag, title, stat sticker, text, players) as a scroll-snap row with dots on a
     phone, stacked from 860px.
-  - **Season story**: one bar per week (cobalt win, bubblegum loss, tangerine tie) with a dashed average line. The bars are buttons (`aria-pressed`, arrow keys, Home and End move between weeks); the
+  - **Season story**: one bar per week (cobalt win, bubblegum loss, tangerine tie) with a dashed average line. An ink tick on each bar marks her pre-game projection (facts.json's team `projected`, the sum of her starters' projections; 0 or missing means none), the whole-point over/under sits under each week label, and a chip above the chart gives her average points vs projection and how many weeks she beat it (`vs_proj`, `beat_proj`, `proj_weeks` from `season_payload`). The bars are buttons (`aria-pressed`, arrow keys, Home and End move between weeks); the
     picked week (the latest by default, kept per team in `SN_WEEK` across live redraws) shows below in an
-    `aria-live` panel: opponent, result, score (linking to that game), her rank that week, points benched, that week's
+    `aria-live` panel: opponent, result, score (linking to that game), her rank that week, her projection and how far over or under it she finished, points benched, that week's
     awards (game ball rows lime-soft, flags tangerine-soft) and a link to its recap. A tap swaps only the bars and the panel's contents, so the live region announces it;
     a live redraw also keeps the audit row's scroll position. Under it, the season's game ball and flag totals, in plain text.
   - **Bench math**: the share of her best possible lineup she started (`points_for / (points_for + bench_left)`) with a

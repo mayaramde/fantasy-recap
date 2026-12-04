@@ -1910,10 +1910,22 @@ __LIVE_CSS__
   .sn-bar:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
   @media (prefers-reduced-motion: reduce) { .sn-bar .fill { transition: none; } }
   .sn-x { height: 12px; margin-top: 4px; text-align: center; font: 500 10px/12px var(--mono); color: var(--muted); }
-  /* the bars are 140px tall over a 16px week label, so the average sits at 16px + avg% of 140px */
-  .sn-avg { position: absolute; left: 0; right: 0; bottom: calc(16px + var(--a) * 1.4px); z-index: 1; border-top: 2px dashed var(--muted); pointer-events: none; }
+  /* her pre-game projection: an ink tick across the bar, and the over/under under the week label */
+  .sn-bar .pj { position: absolute; left: 0; right: 0; z-index: 2; height: 0; border-top: 3px solid var(--ink); border-radius: 2px; pointer-events: none; }
+  .sn-d { height: 12px; margin-top: 2px; overflow: hidden; text-align: center; white-space: nowrap; font: 500 9.5px/12px var(--mono); letter-spacing: -0.03em; color: var(--muted); }
+  .sn-d.up { color: var(--ink); font-weight: 700; }
+  .sn-pjk { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 10px; margin: 0 0 10px; font: 500 11px/1.3 var(--mono); color: var(--muted); }
+  .sn-pjk i { display: inline-block; width: 14px; height: 0; margin-right: 5px; vertical-align: 3px; border-top: 3px solid var(--ink); }
+  .sn-pjk b { padding: 3px 9px; color: var(--on-pop); background: var(--lime); border: 2px solid var(--edge); border-radius: 999px; font: 600 11.5px/1.2 var(--script); }
+  .sn-pjk b.dn { background: var(--pink-soft); color: var(--ink); }
+  /* the bars are 140px tall over a 16px week label and a 14px over/under row, so the average sits at
+     30px + avg% of 140px (16px when no week has a projection, .np) */
+  .sn-avg { position: absolute; left: 0; right: 0; bottom: calc(30px + var(--a) * 1.4px); z-index: 1; border-top: 2px dashed var(--muted); pointer-events: none; }
+  .sn-chart.np .sn-avg { bottom: calc(16px + var(--a) * 1.4px); }
   /* left, over Week 1: the latest week, picked by default, sits on the right */
   .sn-avg em { position: absolute; left: 0; top: -18px; padding: 0 4px; font: 500 10px/1.4 var(--mono); font-style: normal; color: var(--ink); background: var(--card); }
+  /* with projection ticks up top, the label hangs under the line, clear of them */
+  .sn-chart:not(.np) .sn-avg em { top: 3px; }
   .sn-panel { margin-top: 12px; padding-top: 12px; border-top: 2px dashed var(--rule); }
   .sn-ph { display: flex; align-items: baseline; justify-content: space-between; gap: 8px; }
   .sn-ph h3 { margin: 0; font: 800 22px/1.05 var(--display); }
@@ -4494,15 +4506,28 @@ __BTS_SPRITE__<template id="bts-tpl">__BTS_PAGE__</template>
   function snStory(id, t) {
     const weeks = [...t.weekly].sort((a, b) => a.week - b.week);
     const pick = weeks.some((g) => g.week === SN_WEEK.get(id)) ? SN_WEEK.get(id) : weeks[weeks.length - 1].week;
-    const max = Math.max(...weeks.map((g) => g.points), t.avg || 0, 1) * 1.08;
+    const hasPj = (g) => typeof g.projected === 'number' && g.projected > 0;
+    const anyPj = weeks.some(hasPj);
+    const max = Math.max(...weeks.map((g) => Math.max(g.points, hasPj(g) ? g.projected : 0)), t.avg || 0, 1) * 1.08;
     const said = (r) => (r === 'W' ? 'won' : r === 'L' ? 'lost' : 'tied');
+    // Points over (+) or under (−) her projection: whole points under the bars, exact in the panel.
+    const diff = (g) => Math.round((g.points - g.projected) * 100) / 100;
+    const rnd = (n) => Math.sign(n) * Math.round(Math.abs(n));
+    const whole = (n) => { const r = rnd(n); return r > 0 ? `+${r}` : r < 0 ? `−${-r}` : '0'; };
+    const ovr = (n) => (n > 0 ? `${f2(n)} over` : n < 0 ? `${f2(-n)} under` : 'right on');
     const bars = weeks.map((g) => {
-      const on = g.week === pick;
+      const on = g.week === pick, pj = hasPj(g);
+      const pjSaid = pj ? `, projected ${f2(g.projected)}, ${ovr(diff(g))}` : '';
       return `<li>
-        <button type="button" class="sn-bar ${g.result}" data-snw="${g.week}" data-sn-team="${id}" aria-pressed="${on}" aria-label="Week ${g.week}, ${said(g.result)}, ${f2(g.points)}"${on ? '' : ' tabindex="-1"'}>
-          <span class="fill" style="height:${((g.points / max) * 100).toFixed(1)}%"></span></button>
-        <span class="sn-x" aria-hidden="true">W${g.week}</span></li>`;
+        <button type="button" class="sn-bar ${g.result}" data-snw="${g.week}" data-sn-team="${id}" aria-pressed="${on}" aria-label="Week ${g.week}, ${said(g.result)}, ${f2(g.points)}${pjSaid}"${on ? '' : ' tabindex="-1"'}>
+          <span class="fill" style="height:${((g.points / max) * 100).toFixed(1)}%"></span>${pj ? `<span class="pj" style="bottom:${((g.projected / max) * 100).toFixed(1)}%"></span>` : ''}</button>
+        <span class="sn-x" aria-hidden="true">W${g.week}</span>${anyPj ? `<span class="sn-d${pj && rnd(diff(g)) > 0 ? ' up' : ''}" aria-hidden="true">${pj ? whole(diff(g)) : ''}</span>` : ''}</li>`;
     }).join('');
+    const whose = id === myTeam.get() ? 'your' : 'her';
+    const pjKey = t.vs_proj == null ? '' : `
+          <p class="sn-pjk"><span><i></i>${whose} projection</span>
+            <b class="${f1(t.vs_proj) < 0 ? 'dn' : ''}">${f1(t.vs_proj) < 0 ? '−' : f1(t.vs_proj) > 0 ? '+' : ''}${f1(Math.abs(t.vs_proj))} a week vs projection</b>
+            <span>beat it ${t.beat_proj} of ${t.proj_weeks}</span></p>`;
     const g = weeks.find((x) => x.week === pick);
     const aw = t.awards.filter((a) => a.week === pick);
     const result = g.result === 'W' ? 'Won' : g.result === 'L' ? 'Lost' : 'Tied';
@@ -4511,14 +4536,15 @@ __BTS_SPRITE__<template id="bts-tpl">__BTS_PAGE__</template>
       <section class="sn-sec sn-story" aria-labelledby="sn-st-h" data-sn-story="${id}">
         <div class="gd-sh"><h2 id="sn-st-h">Season story</h2><span>tap a week</span></div>
         <div class="sn-card">
-          <div class="sn-chart">
+          ${pjKey}
+          <div class="sn-chart${anyPj ? '' : ' np'}">
             <span class="sn-avg" style="--a:${((t.avg / max) * 100).toFixed(1)}" aria-hidden="true"><em>avg ${f1(t.avg)}</em></span>
             <ol class="sn-bars" role="group" aria-label="Weeks, arrow keys move between them">${bars}</ol>
           </div>
           <div class="sn-panel" aria-live="polite">
             <div class="sn-ph"><h3>Week ${g.week} vs ${esc(g.opponent)}</h3><span class="sn-res ${g.result}">${result}</span></div>
             <a class="sn-score" href="#week-${g.week}.game-${esc(g.game_key)}">${f2(g.points)} – ${f2(g.opponent_points)}</a>
-            <div class="sn-pills"><span>${g.score_rank} of ${SEASON.standings.length} that week</span><span>${f2(g.points_left)} benched</span></div>
+            <div class="sn-pills"><span>${g.score_rank} of ${SEASON.standings.length} that week</span>${hasPj(g) ? `<span>projected ${f2(g.projected)}</span><span>${ovr(diff(g))}</span>` : ''}<span>${f2(g.points_left)} benched</span></div>
             ${aw.length ? `<ul class="sn-aw">${aw.map((a) => `<li class="${KIND[a.kind] ? KIND[a.kind].cls : ''}"><span><small>${esc(KIND[a.kind] ? KIND[a.kind].label : 'Award')}</small>${esc(a.title)}</span></li>`).join('')}</ul>`
               : '<p class="sn-none">No game balls or flags this week.</p>'}
             <a class="sn-go" href="#week-${g.week}.awards">Week ${g.week} recap →</a>
