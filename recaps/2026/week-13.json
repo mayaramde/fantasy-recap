@@ -1,0 +1,78 @@
+{
+  "season": 2026,
+  "week": 13,
+  "status": "draft",
+  "headline": "Maddie won three straight weeks with a star on her bench. This week the star was Bryce Young, and the trick came up 1.36 points short.",
+  "dek": "Amie's in the playoffs, Cambri won with 49.04 points on her bench, and Kyra's gut finally drew a tie.",
+  "matchups": {
+    "1-2": "Jason Derulo opens his songs by singing his own name. JSN Derulo's namesake got three targets and 5.2 points, so Amie had to sing the whole thing herself. She hit the league high anyway. Ridin' solo.",
+    "3-7": "Maddie's playoff plan had two steps: beat Samantha, then become her biggest fan next week. Step one needed Dak Prescott to hit a little over half his projection on Monday night. He brought two interceptions and a fumble, and Samantha won it with the kicker she picked up this week. Step two has been cancelled.",
+    "4-5": "Tara's quarterback hurt his ankle in the first quarter, and she was well behind by lunch. Maya had this one. Her Sunday night pair then got outscored by a defense that wouldn't play until Monday. Maya's team, it turns out, only works mornings.",
+    "6-8": "Kyra was up nearly seven touchdowns after the early games, with only her defense left to play. A reasonable time to stop watching. Then Cambri's Justin Jefferson ate most of the lead, and on Monday Seattle ran it 41 times, plenty of them through Zach Charbonnet. Kyra lost a game she had nobody playing in."
+  },
+  "game_balls": [
+    {
+      "manager": "Cambri",
+      "title": "Won one her bench tried to lose",
+      "text": "Cambri has spent the season losing games she should have won. This week she left 49.04 points on her bench, the most in the league, and won anyway. Same superpower, pointed the other way.",
+      "stat": "40.9 pts, Jefferson",
+      "emoji": "🔄",
+      "player": "Justin Jefferson"
+    },
+    {
+      "manager": "Amie",
+      "title": "Most points, finally a playoff spot",
+      "text": "Amie has spent most of the season leading the league in points and hovering around .500. The universe refunded her in Week 11, noticed the mistake in Week 12, and this week gave up and handed her a playoff seed.",
+      "stat": "1779.6 pts, most",
+      "emoji": "🎟️"
+    }
+  ],
+  "flags": [
+    {
+      "manager": "Maya",
+      "title": "The Mike Evans experiment, replicated",
+      "text": "Week 11, Maya benched Mike Evans and he outscored her starter. Week 12, she started him and her bench outscored him. This week she benched him for Nico Collins, and Evans outscored him 9.4 to 4.5. The results have been replicated, which in science is good news.",
+      "stat": "−4.9 at WR",
+      "emoji": "🧪",
+      "player": "Mike Evans"
+    },
+    {
+      "manager": "Marlee",
+      "title": "George Pickens, back in the lineup",
+      "text": "In Week 5, Marlee lost to George Pickens from her own bench. She has started him most weeks since, and this week Josh Downs got the bench seat and scored 16.6 in it while Pickens scored 5.3. Different man, same chair.",
+      "stat": "−11.3 at WR",
+      "emoji": "🔁",
+      "player": "Josh Downs"
+    }
+  ],
+  "tough_breaks": [
+    {
+      "manager": "Tara",
+      "title": "Jayden Daniels, ankle",
+      "text": "Jayden Daniels hurt his ankle in the first quarter and didn't finish the game. The good news, per FantasyPros: his MRI came back clean and he's expected to practice this week.",
+      "stat": "Ankle, MRI clean",
+      "player": "Jayden Daniels"
+    },
+    {
+      "manager": "Kyra",
+      "title": "Kyren Williams, playing through it",
+      "text": "Kyren Williams has been playing through a toe injury, and his coach said it has limited his workload. He got five touches on Thursday night and scored 2.5.",
+      "stat": "−13.55 vs projection",
+      "player": "Kyren Williams"
+    }
+  ],
+  "glossary": [
+    {
+      "term": "Touches",
+      "definition": "Every carry plus every catch a player gets, the simplest way to see who a team is actually feeding, and Kyren Williams got just five of them on Thursday night."
+    },
+    {
+      "term": "Playoffs",
+      "definition": "The four teams with the best records after Week 14 play for the title starting in Week 15, and Amie took the last of those four spots this week."
+    },
+    {
+      "term": "Seed",
+      "definition": "A playoff team's ranking going in, with ties in the record broken by total points, which is why Marlee is ahead of Maya even though they're both 8-5."
+    }
+  ]
+}
