@@ -1,0 +1,73 @@
+{
+  "season": 2026,
+  "week": 14,
+  "status": "draft",
+  "headline": "One week after missing the playoffs, Maddie set the season scoring record. The trophy is out of reach. The screenshot is not.",
+  "dek": "Amie's namesake dropped the remix, Josh Allen finally billed, and Kyra and Maya get to do this again.",
+  "matchups": {
+    "1-8": "Last week Josh Downs outscored a starter from Marlee's bench seat, so she put him in the lineup. He scored 3.7. Tre Tucker took the seat and put up 19.7. Marlee may want to start the chair.",
+    "2-7": "Last week JSN Derulo's namesake got three targets and left Amie ridin' solo. This week was the remix: Jaxon Smith-Njigba scored 42.1, the most in the league.",
+    "3-4": "Tara started Trey McBride during Arizona's bye week, when the Cardinals didn't play at all. He was projected for zero and hit it on the nose, the only starter in this game who did exactly what his projection said. Maddie's three Panthers treated theirs as a suggestion.",
+    "5-6": "Consider this the trailer: Kyra and Maya meet again next week in the first round of the playoff bracket. This week both started a player who scored zero. Kyra's, Jahmyr Gibbs, was a game-time decision and sat out with an ankle injury. Maya's, DeVonta Smith, played."
+  },
+  "game_balls": [
+    {
+      "manager": "Maddie",
+      "title": "The NFL made the call",
+      "text": "Last week Maddie started Dak Prescott over Bryce Young and lost by 1.36. This week Dallas had a bye, so the NFL made the call for her. Young scored 28.18 in her season-record 186.78. The intern finally got a day off.",
+      "stat": "28.18 pts at QB",
+      "emoji": "🗓️",
+      "player": "Bryce Young"
+    },
+    {
+      "manager": "Cambri",
+      "title": "Long Story Short",
+      "text": "In Weeks 2 and 9, Travis Kelce outscored Cambri's starter from her bench. In Week 11 she started him and lost anyway. This week she started him again, he scored 23, and she won. Long story short.",
+      "stat": "23 pts at TE",
+      "emoji": "📖",
+      "player": "Travis Kelce"
+    }
+  ],
+  "flags": [
+    {
+      "manager": "Maya",
+      "title": "Maya's bench, still undefeated",
+      "text": "Two weeks ago DeVonta Smith scored 43 on Maya's bench. This week she started him, and Ladd McConkey scored 18 on the same bench. The bench remains undefeated.",
+      "stat": "−18 at WR",
+      "emoji": "🪑",
+      "player": "DeVonta Smith"
+    },
+    {
+      "manager": "Marlee",
+      "title": "The Bears took one",
+      "text": "Marlee started the Bears defense and benched the Vikings defense, which scored 13. Defenses are supposed to take points away from the other team. The Bears took one from Marlee.",
+      "stat": "−14 at D/ST",
+      "emoji": "🐻",
+      "player": "Bears D/ST"
+    }
+  ],
+  "tough_breaks": [
+    {
+      "manager": "Samantha",
+      "title": "The senior partner billed",
+      "text": "In Week 12, Josh Allen barely billed for Samantha's firm. This week he logged 35.14, the most of any quarterback in the league, and the firm lost the case anyway.",
+      "stat": "Top QB of the week",
+      "emoji": "⚖️",
+      "player": "Josh Allen"
+    }
+  ],
+  "glossary": [
+    {
+      "term": "Bye week",
+      "definition": "The one week each NFL team takes off, when its players score zero, which is how Maddie finally ended up starting Bryce Young."
+    },
+    {
+      "term": "Bracket",
+      "definition": "The playoff draw, which pairs the four teams best against worst, so first-place Kyra plays fourth-place Maya, and Amie plays Marlee."
+    },
+    {
+      "term": "Game-time decision",
+      "definition": "A player whose team won't say whether he's playing until close to kickoff, like Jahmyr Gibbs, who was ruled out on Sunday morning."
+    }
+  ]
+}
