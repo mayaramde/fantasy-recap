@@ -42,7 +42,7 @@ OFF_FIELD = re.compile(
     r"|arraign\w*"
     # Personal life and a player's NFL future: absences, social media, retirement talk. Mostly phrases, so
     # "personal best", "future picks", a "post" route, "away games", a vet's rest day ("excused from
-    # practice") and "walk away with the win" stay football.
+    # practice"), "walk away with the win", "closing in on" and "a new chapter" stay football.
     r"|personal (?:reasons?|matters?|issues?)|family (?:matters?|reasons?|emergency)|bereavement"
     r"|(?:un)?excused (?:for|due|from (?:the )?team)|unexcused|leave[- ]of[- ]absence|mental[- ]health"
     r"|away from (?:the )?(?:team|club|facility|building)|cryptic (?:\w+ )?(?:posts?|messages?|tweets?)"
@@ -50,6 +50,8 @@ OFF_FIELD = re.compile(
     r"|(?:posted|posting|posts?) (?:on|to) x|delet(?:e|es|ed|ing) (?:\w+ )?(?:posts?|account)"
     r"|(?:un)?retir(?:e|es|ed|ing|ement|ements)|(?:nfl|playing|football) future|(?:his|\w+'s) future"
     r"|future with|hang(?:s|ed|ing)? up (?:his|the) cleats|call(?:s|ed|ing)? it a career|quit(?:s|ting)?"
+    r"|clos(?:e|es|ed|ing) (?:a|the|this|one) chapter|chapter closed"
+    r"|not expected (?:to be |back )?at (?:the )?(?:team(?:'s)? )?facilit(?:y|ies)"
     r"|(?:step(?:s|ped|ping)?|walk(?:s|ed|ing)?) away from (?:the game|football|the nfl|the team))\b"
     # Injury-report wording for a personal absence; outside the \b group since it starts with "(".
     r"|\(personal\)|\bno[nt][- ]injury[- ]related\b", re.IGNORECASE)
