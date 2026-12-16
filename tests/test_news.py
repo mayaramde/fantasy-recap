@@ -66,9 +66,35 @@ class KeepTest(unittest.TestCase):
             self.assertEqual(self.keep(story(headline, [101])), [], headline)
         self.assertEqual(self.keep(story("Player speaks", [101], description="He faces a lawsuit.")), [])
 
+    def test_personal_life_and_nfl_future_stories_are_dropped(self):
+        """Absences for personal reasons, social media posts and retirement talk are off-field too."""
+        self.assertEqual(self.keep(story(
+            "Buccaneers say Irving excused for 'personal reasons' amid RB's cryptic IG posts", [101])), [])
+        # One phrase per headline, so each alternative is pinned by its own case.
+        for headline in ("WR out for personal reasons", "RB excused for Sunday's game", "WR away from team",
+                         "RB not expected at facility, away from the building", "Situation fluid after cryptic posts",
+                         "RB's IG story draws attention", "RB goes on IG Live", "Coach addresses RB's social-media activity",
+                         "QB talks about his mental-health break", "Tight end granted leave of absence",
+                         "Kicker on bereavement list", "Lineman leaves for a family emergency", "WR posted on X overnight",
+                         "RB deletes all posts", "Veteran WR mulls retirement", "Star receiver hints he could retire",
+                         "Former Pro Bowler unretires", "RB's NFL future uncertain", "Irving's future uncertain",
+                         "RB addresses his future", "Talks on his future with the Bucs", "Vet hangs up his cleats",
+                         "Safety calls it a career", "Linebacker steps away from football", "Rookie mulls quitting",
+                         "Irving (personal) won't practice Wednesday", "DNP: not injury related",
+                         "Star RB's TikTok goes viral", "Twitter reacts to WR's message"):
+            self.assertEqual(self.keep(story(headline, [101])), [], headline)
+        self.assertEqual(self.keep(story("Bucs update RB status", [101],
+                                         description="He was excused for personal reasons.")), [])
+
     def test_football_words_that_look_like_trouble_survive(self):
         for headline in ("Chargers lean on their run game", "Courtland Sutton is a long shot to play",
-                         "Receiver pleased with his targets", "Rookie drew praise for his route running"):
+                         "Receiver pleased with his targets", "Rookie drew praise for his route running",
+                         "WR sets a personal best in receiving yards", "Bears add a future fifth-round pick",
+                         "Rookie runs a crisp post route", "Defense struggles in away games", "Future Hall of Famer stays hot",
+                         "Big play: QB finds his TE on a deep post", "RB posts career-high yardage",
+                         "Veteran excused from practice for rest", "Packers walk away with OT win",
+                         "Bills pull away from Jets late", "Coach gives cryptic update on QB's status",
+                         "Offense is quite good this year"):
             self.assertEqual(len(self.keep(story(headline, [101]))), 1, headline)
 
     def test_when_in_doubt_it_is_dropped(self):

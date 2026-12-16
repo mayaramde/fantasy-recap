@@ -39,7 +39,20 @@ OFF_FIELD = re.compile(
     r"|custody|probation|sentenc\w+|plea|plead(?:s|ed|ing)?|guilty|victim|crash|hospitali[sz]ed|murder\w*|homicide"
     r"|manslaughter|rape\w*|sexual\w*|misconduct|guns?|firearms?|weapons?|stabb\w+|fatal\w*|die|dying"
     r"|pass(?:es|ed) away|mourn\w*|overdos\w+|drugs?|burglar\w*|theft|robb\w+|warrant|detained"
-    r"|arraign\w*)\b", re.IGNORECASE)
+    r"|arraign\w*"
+    # Personal life and a player's NFL future: absences, social media, retirement talk. Mostly phrases, so
+    # "personal best", "future picks", a "post" route, "away games", a vet's rest day ("excused from
+    # practice") and "walk away with the win" stay football.
+    r"|personal (?:reasons?|matters?|issues?)|family (?:matters?|reasons?|emergency)|bereavement"
+    r"|(?:un)?excused (?:for|due|from (?:the )?team)|unexcused|leave[- ]of[- ]absence|mental[- ]health"
+    r"|away from (?:the )?(?:team|club|facility|building)|cryptic (?:\w+ )?(?:posts?|messages?|tweets?)"
+    r"|instagram|ig (?:posts?|stor(?:y|ies)|live)|social[- ]media|tiktok|twitter|snapchat"
+    r"|(?:posted|posting|posts?) (?:on|to) x|delet(?:e|es|ed|ing) (?:\w+ )?(?:posts?|account)"
+    r"|(?:un)?retir(?:e|es|ed|ing|ement|ements)|(?:nfl|playing|football) future|(?:his|\w+'s) future"
+    r"|future with|hang(?:s|ed|ing)? up (?:his|the) cleats|call(?:s|ed|ing)? it a career|quit(?:s|ting)?"
+    r"|(?:step(?:s|ped|ping)?|walk(?:s|ed|ing)?) away from (?:the game|football|the nfl|the team))\b"
+    # Injury-report wording for a personal absence; outside the \b group since it starts with "(".
+    r"|\(personal\)|\bno[nt][- ]injury[- ]related\b", re.IGNORECASE)
 
 
 INJURY = re.compile(
