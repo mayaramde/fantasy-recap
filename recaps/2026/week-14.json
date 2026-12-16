@@ -30,14 +30,6 @@
   ],
   "flags": [
     {
-      "manager": "Maya",
-      "title": "Maya's bench, still undefeated",
-      "text": "Two weeks ago DeVonta Smith scored 43 on Maya's bench. This week she started him, and Ladd McConkey scored 18 on the same bench. The bench remains undefeated.",
-      "stat": "−18 at WR",
-      "emoji": "🪑",
-      "player": "DeVonta Smith"
-    },
-    {
       "manager": "Marlee",
       "title": "The Bears took one",
       "text": "Marlee started the Bears defense and benched the Vikings defense, which scored 13. Defenses are supposed to take points away from the other team. The Bears took one from Marlee.",
@@ -54,6 +46,21 @@
       "stat": "Top QB of the week",
       "emoji": "⚖️",
       "player": "Josh Allen"
+    },
+    {
+      "manager": "Maya",
+      "title": "Bucky Irving, ankle",
+      "text": "Bucky Irving hurt his ankle in Sunday's win over the Ravens, and per FantasyPros he won't play in Week 15 and could miss the rest of the season, so here's to a smooth recovery.",
+      "stat": "Ankle, out Week 15",
+      "player": "Bucky Irving"
+    },
+    {
+      "manager": "Maya",
+      "title": "DeVonta Smith, perfect attendance",
+      "text": "DeVonta Smith came off the injury report on Friday and caught none of his four targets in the Eagles' 27-0 loss. Perfect attendance, though.",
+      "stat": "0 catches, 4 targets",
+      "emoji": "🩹",
+      "player": "DeVonta Smith"
     }
   ],
   "glossary": [
