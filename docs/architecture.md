@@ -23,7 +23,8 @@ ESPN's league settings, mirrored in `league.json` (the source of truth; edit it,
   real first-round games from whichever capture covers Week 15 (the live week, or the week-ahead capture before it),
   and `playoffs._field()` turns them into `season.playoffs.field`: the title and consolation games with final seeds
   and each favorite's odds. With a field, `ladder` is null, the Playoff picture shows the field above its bracket
-  and says the seeds are final, and the last regular-season recap gets a "The playoff field" box linking to it.
+  and says the seeds are final, and the last regular-season recap gets a one-row "Playoffs" strip above its Scoreboard (the four seeds and a
+  button to the full Playoff picture).
   Later rounds depend on who wins, so the field box names when they get set rather than guessing them; the chalk
   bracket under it still draws the projected final, as projections.
 - **Transactions** (`transactions`): lineups lock per player at his game's kickoff (the Coach page's "locked"),
