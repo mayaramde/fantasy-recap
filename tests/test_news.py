@@ -94,6 +94,36 @@ class KeepTest(unittest.TestCase):
         self.assertEqual(self.keep(story("Bucs update RB status", [101],
                                          description="He was excused for personal reasons.")), [])
 
+    def test_a_player_in_an_off_field_story_loses_his_other_stories_too(self):
+        irving = story("Bucky Irving 'closing a chapter' in post; sources say RB not expected at facility", [101])
+        advice = story("How should fantasy managers handle uncertainty with Bucky Irving?", [101, 102])
+        other = story("Who's the better RB option in Week 15?", [102, 103])
+        self.assertEqual([a["headline"] for a in self.keep(irving, advice, other)], [other["headline"]])
+        # Without the off-field story in the feed, the advice piece is just football.
+        self.assertEqual(len(self.keep(advice)), 1)
+        # An off-field story tagging more than MAX_ATHLETES players marks nobody.
+        roundup = story("Suspensions roundup", [101, 1, 2, 3, 4])
+        self.assertEqual(len(self.keep(roundup, advice)), 1)
+        # A malformed off-field row can't break the pass.
+        broken = {"headline": "Player arrested", "categories": [{"type": "athlete", "athleteId": "x"}]}
+        self.assertEqual(len(self.keep(broken, advice)), 1)
+
+    def test_off_field_players(self):
+        def tags(*ids):
+            return [{"type": "athlete", "athleteId": i} for i in ids]
+        f = fetch_news.off_field_players
+        self.assertEqual(f([{"headline": "Player arrested", "categories": tags(101)}]), {101})
+        self.assertEqual(f([{"headline": "Bucs update", "description": "Excused for personal reasons.",
+                             "categories": tags(101)}]), {101})  # description alone counts
+        self.assertEqual(f([{"headline": "Fine football", "categories": tags(101)}]), set())
+        self.assertEqual(f([{"headline": "Player arrested", "categories": tags(101, 1, 2, 3)}]), {101, 1, 2, 3})  # at the cap
+        self.assertEqual(f([{"headline": "Player arrested", "categories": tags(101, 1, 2, 3, 4)}]), set())  # over it
+        self.assertEqual(f([{"headline": "Player arrested", "categories": tags("101")}]), {101})  # string id
+        # One bad tag skips that tag, never the story: the good one still marks its player.
+        self.assertEqual(f([{"headline": "Player arrested", "categories": tags(101, "abc") + [None, "junk"]}]), {101})
+        self.assertEqual(f(["junk", None, {"headline": "Player arrested", "categories": 5},
+                            {"headline": "Player arrested", "categories": "x"}]), set())
+
     def test_football_words_that_look_like_trouble_survive(self):
         for headline in ("Chargers lean on their run game", "Courtland Sutton is a long shot to play",
                          "Receiver pleased with his targets", "Rookie drew praise for his route running",
