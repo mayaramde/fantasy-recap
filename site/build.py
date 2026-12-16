@@ -1863,6 +1863,9 @@ def season_payload(facts_list, weeks):
                                 "opponent": teams[t["opponent_id"]]["manager"], "opponent_points": t["opponent_points"],
                                 "result": t["result"], "score_rank": t["score_rank"],
                                 "points_left": t["points_left_on_bench"],
+                                # ESPN's pre-game projection for the lineup she started (the sum of her
+                                # starters' projections, scripts/analyze.py); None if a capture lacks it.
+                                "projected": t.get("projected"),
                                 "game_key": "-".join(map(str, sorted((t["team_id"], t["opponent_id"]))))})
         # Teams with the same record share a rank (1, 1, 3...), as ESPN's table shows them; the
         # rows themselves stay in tiebreaker order.
@@ -1900,6 +1903,13 @@ def season_payload(facts_list, weeks):
         games = len(s["weekly"])
         s["avg"] = round(s["points_for"] / games, 2) if games else 0
         s["best"] = max(s["weekly"], key=lambda g: g["points"]) if games else None
+        # Points over (+) or under (-) her projection, averaged over the weeks that carry one, and
+        # how many of those weeks she beat it. None until a week has a projection.
+        # analyze.py writes 0 when no starter carried a projection, so 0 counts as missing too.
+        projd = [g for g in s["weekly"] if (g.get("projected") or 0) > 0]
+        s["vs_proj"] = round(sum(g["points"] - g["projected"] for g in projd) / len(projd), 2) if projd else None
+        s["beat_proj"] = sum(round(g["points"] - g["projected"]) > 0 for g in projd)
+        s["proj_weeks"] = len(projd)
 
     table = sorted(teams.values(), key=lambda s: (s["wins"] + 0.5 * s["ties"], s["points_for"]), reverse=True)
     return {"standings": table, "weeks_played": [f["week"] for f in facts_list]}
