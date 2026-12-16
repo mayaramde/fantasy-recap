@@ -18,7 +18,15 @@ ESPN's league settings, mirrored in `league.json` (the source of truth; edit it,
   The Playoff picture also draws the consolation ladder behind a toggle (`season.playoffs.ladder`, only when
   `consolation_ladder` is true and exactly four teams miss the playoffs): Week 15 plays seeds 5v8 and 6v7, then the
   winners meet for 5th and the losers for 7th, the last round totaled over `championship_weeks` like the final. That
-  is ESPN's ladder as we read it, not something its API reports, so check it against ESPN when Week 15 is set.
+  was a guess, and checked against ESPN when Week 15 was set (2026-12-16) it was wrong: ESPN plays 5v6 and 7v8.
+  So once the regular season is over, the guess steps aside. `site/build.py`'s `postseason_pairs()` reads ESPN's
+  real first-round games from whichever capture covers Week 15 (the live week, or the week-ahead capture before it),
+  and `playoffs._field()` turns them into `season.playoffs.field`: the title and consolation games with final seeds
+  and each favorite's odds. With a field, `ladder` is null, the Playoff picture shows the field above its bracket
+  and says the seeds are final, and the last regular-season recap gets a one-row "Playoffs" strip above its Scoreboard (the four seeds and a
+  button to the full Playoff picture).
+  Later rounds depend on who wins, so the field box names when they get set rather than guessing them; the chalk
+  bracket under it still draws the projected final, as projections.
 - **Transactions** (`transactions`): lineups lock per player at his game's kickoff (the Coach page's "locked"),
   waivers with no season limit, a 1-day waiver period, waiver order reset each week to inverse standings, and
   eliminated teams are not locked out of moves during the playoffs. The Coach page's waiver order is ESPN's own `waiverRank`

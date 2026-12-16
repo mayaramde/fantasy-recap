@@ -1078,6 +1078,38 @@
   .br-champ-name a:hover { text-decoration: underline; }
   .br-champ .sub { font-size: 13px; font-weight: 600; }
   @media (max-width: 760px) { .bracket { grid-template-columns: 1fr; } }
+  /* the set field (title games + consolation games) once the regular season is over */
+  .fb { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px; margin: 14px 0 18px; }
+  .fb-col { display: flex; flex-direction: column; gap: 12px; min-width: 0; }
+  .fb-col h3 { font: 600 12.5px/1 var(--script); letter-spacing: 0.02em; color: var(--muted); text-transform: uppercase; }
+  .fb-next { margin: 0; font-size: 13px; color: var(--muted); }
+  .fb.one { grid-template-columns: minmax(0, 1fr); }
+  /* the recap's one-row playoff strip: a cobalt sticker card, one pop-color chip per seed, a tangerine button */
+  .pf-strip { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 18px; margin: 22px 0 6px; padding: 14px 16px 14px 18px;
+    background: var(--accent) radial-gradient(rgba(255, 255, 255, 0.14) 1.5px, transparent 1.6px) 0 0 / 14px 14px;
+    border: 2px solid var(--edge); border-radius: 18px; box-shadow: 5px 5px 0 var(--drop); }
+  .pf-lbl { display: inline-block; transform: rotate(-4deg); background: var(--lime); color: var(--on-pop); border: 2px solid var(--edge);
+    border-radius: 999px; box-shadow: 2px 2px 0 var(--drop); padding: 6px 12px; font: 600 14px/1 var(--script); text-transform: uppercase;
+    letter-spacing: 0.03em; white-space: nowrap; }
+  .pf-seeds { display: flex; flex-wrap: wrap; gap: 10px 12px; margin: 0; padding: 0; list-style: none; }
+  .pf-seeds li { display: inline-flex; align-items: center; gap: 8px; padding: 5px 14px 5px 5px; border: 2px solid var(--edge);
+    border-radius: 999px; box-shadow: 3px 3px 0 var(--drop); color: var(--on-pop); }
+  .pf-seeds li:nth-child(4n+1) { background: var(--orange); transform: rotate(-1.5deg); }
+  .pf-seeds li:nth-child(4n+2) { background: var(--pink); transform: rotate(1deg); }
+  .pf-seeds li:nth-child(4n+3) { background: var(--lime); transform: rotate(-1deg); }
+  .pf-seeds li:nth-child(4n+4) { background: var(--card); color: var(--ink); transform: rotate(1.5deg); }
+  .pf-seeds .br-seed { min-width: 28px; height: 28px; font-size: 15px; }
+  .pf-seeds a { color: inherit; text-decoration: none; font: 800 22px/1 var(--display); text-transform: uppercase; letter-spacing: 0.01em; }
+  .pf-seeds a:hover { text-decoration: underline; }
+  .pf-cta { margin-left: auto; background: var(--orange); color: var(--on-pop); border: 2px solid var(--edge); border-radius: 999px;
+    box-shadow: 4px 4px 0 var(--drop); padding: 10px 18px; font: 800 19px/1 var(--display); text-transform: uppercase; letter-spacing: 0.02em;
+    text-decoration: none; white-space: nowrap; }
+  .pf-cta i { font-style: normal; margin-left: 4px; }
+  .pf-cta:hover { transform: translate(-1px, -2px); box-shadow: 6px 6px 0 var(--drop); }
+  .pf-cta:active { transform: translate(2px, 2px); box-shadow: 1px 1px 0 var(--drop); }
+  @media (max-width: 520px) { .pf-cta { margin-left: 0; width: 100%; text-align: center; } }
+  @media (prefers-reduced-motion: reduce) { .pf-cta:hover, .pf-cta:active { transform: none; } }
+  @media (max-width: 760px) { .fb { grid-template-columns: 1fr; } }
   /* phones: the team name already links to her profile, so the team-name line goes to buy room for the numbers */
   @media (max-width: 520px) { table.std.po-odds .tname { display: none; } .po-make { min-width: 110px; } }
 
@@ -2294,6 +2326,22 @@ __BTS_SPRITE__<template id="bts-tpl">__BTS_PAGE__</template>
 
   const weeksLabel = (r) => (r.weeks > 1 ? `Weeks ${r.week} ${r.weeks === 2 ? 'and' : 'to'} ${r.week + r.weeks - 1}` : `Week ${r.week}`);
 
+  /* The set field (SEASON.playoffs.field, site/playoffs.py): once the regular season is over, ESPN's real
+     first-round games, title side and consolation side. Later rounds depend on who wins, so they're named,
+     never guessed. Shared by the Standings page's Playoff picture and the last regular-season recap. */
+  function fieldBox(F) {
+    const nx = F.next;
+    const sides = (F.title.length ? 1 : 0) + (F.ladder.length ? 1 : 0);
+    const col = (head, games, foot) => (games.length ? `
+        <div class="fb-col"><h3>${head}</h3>${games.map(bracketGame).join('')}<p class="fb-next">${foot}</p></div>` : '');
+    return `<div class="fb${sides < 2 ? ' one' : ''}" role="group" aria-label="Week ${F.week} playoff games">${
+      col(`🏆 Title · Week ${F.week}`, F.title, nx.final
+        ? `The winners meet for the title, ${weeksLabel(nx)}${nx.weeks > 1 ? ', points added up' : ''}.`
+        : `The next round is set once Week ${F.week} is final.`)}${
+      col(`🪜 Consolation ladder · Week ${F.week}`, F.ladder, `The next round, ${weeksLabel(nx)}, is set once Week ${F.week} is final.`)}
+      </div>`;
+  }
+
   /* ---------- playoff bracket + what-if ----------
      The chalk bracket and the what-if mode share one renderer. What-if keeps its picks in WI and redraws
      only the bracket and the control panel, so the scroller (and its scroll position) outlives every pick.
@@ -2607,13 +2655,15 @@ __BTS_SPRITE__<template id="bts-tpl">__BTS_PAGE__</template>
     const last = con ? LI.model.L.rounds[1] : null;
     const intro = con
       ? `The chalk ladder, meaning every favorite wins. The ${LI.model.places.length} teams that miss the playoffs play on: Week ${LI.model.L.rounds[0].week} sorts them, winners climb to the fight for ${ordinal(LI.model.places[0])}, losers drop to the fight for ${ordinal(LI.model.places[2])}, and that last round is ${last.weeks > 1 ? `both teams' points added up over ${weeksLabel(last)}` : weeksLabel(last)}. The percent is how often the favorite wins that one game.`
-      : 'The chalk bracket, meaning every favorite wins. Teams slot in by projected seed, their spot in the final standings. The percent is how often the favorite wins that one game.';
+      : SEASON.playoffs.field
+        ? 'Seeds are final, so this is the real bracket. The checkmarks are the chalk path, meaning every favorite wins, and the percent is how often the favorite wins that one game.'
+        : 'The chalk bracket, meaning every favorite wins. Teams slot in by projected seed, their spot in the final standings. The percent is how often the favorite wins that one game.';
     const promo = con
       ? ['INTERACTIVE', 'Who dodges last place?', 'Pick the winner of every ladder game and see how likely your finish is.', 'Play the ladder']
       : ['NEW · INTERACTIVE', 'What if your team pulls off the upset?', 'Pick the winner of every game and see how likely your scenario is.', 'Play what-if'];
     const foot = con
       ? '🎯 = chance this exact path plays out (round-one odds × round-one odds × the two ladder games, treated as independent). Seeds 5 to 8 are projected from the standings, so the ladder can still reshuffle until the regular season ends.'
-      : `🎯 = chance this exact path plays out (semifinal odds × semifinal odds × final odds, treated as independent). It runs lower than the title odds above because those count every way a team can win it, including from a different seed.${WI.model.estimated ? ' <b>~</b> = estimated: that final matchup isn\'t simulated directly, so it is inferred from the odds shown.' : ''}`;
+      : `🎯 = chance this exact path plays out (semifinal odds × semifinal odds × final odds, treated as independent). It runs lower than the title odds above because those count every way a team can win it${SEASON.playoffs.field ? '' : ', including from a different seed'}.${WI.model.estimated ? ' <b>~</b> = estimated: that final matchup isn\'t simulated directly, so it is inferred from the odds shown.' : ''}`;
     return `<div class="pb-root" id="pb-root" data-view="${con ? 'con' : 'win'}">
           ${toggle}
           <p class="sec-sub pb-intro">${intro}</p>
@@ -2622,7 +2672,7 @@ __BTS_SPRITE__<template id="bts-tpl">__BTS_PAGE__</template>
             <button type="button" class="pb-cta" data-wi="enter">⚡ ${promo[3]} <i aria-hidden="true">→</i></button>
           </div>
           <div class="pb-panel" id="pb-panel"><div class="pb-steps" id="pb-steps" role="group" aria-label="What-if steps"></div><div class="pb-msg" id="pb-msg" role="status" aria-live="polite"></div><div class="pb-tools" id="pb-tools"></div></div>
-          <div class="pb-scroll" id="pb-scroll" tabindex="0" role="group" aria-label="${con ? 'Projected consolation ladder' : 'Projected playoff bracket'}"><div class="pb-bracket" id="pb-bracket">${pbBracketHTML()}</div></div>
+          <div class="pb-scroll" id="pb-scroll" tabindex="0" role="group" aria-label="${con ? 'Projected consolation ladder' : SEASON.playoffs.field ? 'Playoff bracket' : 'Projected playoff bracket'}"><div class="pb-bracket" id="pb-bracket">${pbBracketHTML()}</div></div>
           <div class="pb-legend"><span class="l1">Projected winner</span><span class="l2">Win probability</span></div>
           <p class="pb-foot">${foot}</p>
         </div>`;
@@ -2654,8 +2704,9 @@ __BTS_SPRITE__<template id="bts-tpl">__BTS_PAGE__</template>
       <section>
         ${secHead('ball', 'Playoff picture')}
         <p class="sec-sub full">Top ${cfg.teams} make the playoffs${cfg.byes ? `, top ${cfg.byes} get a bye (a week off)` : ', no byes (a bye is a week off)'}, starting Week ${cfg.first_round_week}.${B ? ` The championship is ${B.rounds[B.rounds.length - 1].weeks > 1 ? `both teams' points added up over ${weeksLabel(B.rounds[B.rounds.length - 1])}` : weeksLabel(B.rounds[B.rounds.length - 1])}.` : ''} ${cfg.reseed ? 'The bracket reseeds after each round.' : 'The bracket stays put.'}${cfg.consolation_ladder ? ' Everyone else plays a consolation ladder to settle final placing.' : ''}</p>
+        ${P.field ? `<p class="sec-sub full">The regular season is over and the seeds are final. These are ESPN's Week ${P.field.week} games.</p>${fieldBox(P.field)}` : ''}
         ${WI.model ? pbRootHTML() : `
-        <p class="sec-sub pb-intro">The chalk bracket, meaning every favorite wins. Teams slot in by projected seed, their spot in the final standings. The percent is how often the favorite wins that one game.</p>
+        <p class="sec-sub pb-intro">${P.field ? 'Seeds are final, so this is the real bracket. The checkmarks are the chalk path, meaning every favorite wins, and the percent is how often the favorite wins that one game.' : 'The chalk bracket, meaning every favorite wins. Teams slot in by projected seed, their spot in the final standings. The percent is how often the favorite wins that one game.'}</p>
         <div class="bracket" role="group" aria-label="Projected playoff bracket" style="--br-cols: ${B.rounds.length}">${B.rounds.slice(0, -1).map((r, k, early) => `
           <div class="br-col"><h3>${k === early.length - 1 ? 'Semifinals' : `Round ${k + 1}`} · ${weeksLabel(r)}</h3>${r.games.map(bracketGame).join('')}</div>`).join('')}
           <div class="br-col"><h3>Championship · ${weeksLabel(B.rounds[B.rounds.length - 1])}</h3>${bracketGame(B.final)}
@@ -2669,7 +2720,7 @@ __BTS_SPRITE__<template id="bts-tpl">__BTS_PAGE__</template>
         <p class="sec-sub full">${done ? 'The regular season is over, so the field is set. The title still has to be won.' : `<b>How this works.</b> We played out the rest of the season ${sims} times, drawing each team's weekly score from her scoring so far (nudged toward the league average, since a few weeks is a tiny sample). ${P.real_schedule ? 'Matchups follow the real schedule.' : 'Opponents are random, since the real schedule isn\'t loaded yet.'} Ties go to ${tiebreak}. Treat the odds like a weather forecast: great for planning, terrible for trash talk.`}</p>
         <div class="std-card table-scroll">
           <table class="std po-odds" aria-label="Playoff odds by team">
-            <thead><tr><th title="Projected final spot in the standings, which sets the bracket">Seed</th><th>Team</th><th>Makes it</th>${cfg.byes ? '<th class="r">Bye</th>' : ''}<th class="r">Title</th><th class="r" title="Expected final regular-season record">Proj. record</th><th class="r" title="Change in playoff odds since last week, in percentage points">Vs. last week</th></tr></thead>
+            <thead><tr><th title="${done ? 'Final spot in the standings, which sets the bracket' : 'Projected final spot in the standings, which sets the bracket'}">Seed</th><th>Team</th><th>Makes it</th>${cfg.byes ? '<th class="r">Bye</th>' : ''}<th class="r">Title</th><th class="r" title="${done ? 'Final regular-season record' : 'Expected final regular-season record'}">${done ? 'Record' : 'Proj. record'}</th><th class="r" title="Change in playoff odds since last week, in percentage points">Vs. last week</th></tr></thead>
             <tbody>${P.teams.map((t) => `
               <tr${t.proj_seed === cut && cut < n ? ' class="po-cut"' : ''}>
                 <td class="rank">${t.proj_seed}</td>
@@ -3009,6 +3060,20 @@ __BTS_SPRITE__<template id="bts-tpl">__BTS_PAGE__</template>
     </div>`;
 
   /* ---------- pages ---------- */
+  /* The last regular-season recap shows who moved on, at a glance: one row of the playoff seeds above the
+     Scoreboard, and a button to the full Playoff picture on the Standings page. */
+  function playoffStrip(w) {
+    const P = SEASON.playoffs;
+    if (!P || !P.field || w.week !== P.config.regular_season_weeks) return '';
+    const seeds = P.field.title.flatMap((g) => g.teams).sort((a, b) => a.seed - b.seed);
+    return `
+      <div class="pf-strip" role="group" aria-label="Playoff teams">
+        <span class="pf-lbl">🏆 Playoffs</span>
+        <ol class="pf-seeds">${seeds.map((t) => `<li><span class="br-seed" aria-label="Seed ${t.seed}">${t.seed}</span><a href="#team-${t.team_id}">${esc(nameOf(t.team_id))}</a></li>`).join('')}</ol>
+        <a class="pf-cta" href="#standings">Full playoff picture <i aria-hidden="true">→</i></a>
+      </div>`;
+  }
+
   function weekPage(w) {
     const kinds = AWARD_KINDS.filter((k) => w[k].length);
     const nAwards = kinds.reduce((n, k) => n + w[k].length, 0);
@@ -3036,6 +3101,7 @@ __BTS_SPRITE__<template id="bts-tpl">__BTS_PAGE__</template>
         </div>
       </header>
       ${rpTicker(w)}
+      ${playoffStrip(w)}
 
       <section>
         ${secHead('board', 'Scoreboard')}

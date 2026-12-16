@@ -125,7 +125,7 @@ run and what the Live and Coach pages compute. `docs/vercel.md` covers deploys a
   `site/build.py` inlines them into `template.html`. `tests/live_preview.py` renders its states for a look in a browser.
 - `site/team_profile.py`: the team profile's audit cards (and their keys) and roster moves; pure functions shared by
   `site/build.py` and `scripts/coach_brief.py`
-- `site/playoffs.py`: the Standings page's playoff odds and projected bracket (stdlib-only Monte Carlo, read by
+- `site/playoffs.py`: the Standings page's playoff odds, projected bracket and, once the season is over, the set field (stdlib-only Monte Carlo, read by
   `site/build.py` into `season.playoffs`), and the Week hub's `stakes()`: each team's odds with a win and with a loss
 - `api/live.py`: the Vercel function behind `/api/live`, which recomputes the live week from ESPN per request
 - `scripts/`: `capture.js` (runs in Chrome), `receive.py` (localhost receiver that also serves capture.js),
