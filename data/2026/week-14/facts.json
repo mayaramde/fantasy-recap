@@ -1,0 +1,7096 @@
+{
+ "season": 2026,
+ "week": 14,
+ "complete": true,
+ "captured_at": "2026-12-15T16:08:30.181Z",
+ "league": {
+  "high_score": {
+   "manager": "Maddie",
+   "points": 186.78,
+   "score_rank": 1
+  },
+  "low_score": {
+   "manager": "Maya",
+   "points": 95.16,
+   "score_rank": 8
+  },
+  "median_score": 129.64,
+  "mid_pack": {
+   "teams": [
+    {
+     "manager": "Marlee",
+     "points": 135.54,
+     "score_rank": 4
+    },
+    {
+     "manager": "Samantha",
+     "points": 123.74,
+     "score_rank": 5
+    }
+   ],
+   "points": 129.64
+  },
+  "closest_game": {
+   "winner": "Kyra",
+   "loser": "Maya",
+   "margin": 9.22
+  },
+  "biggest_blowout": {
+   "winner": "Maddie",
+   "loser": "Tara",
+   "margin": 75.02
+  },
+  "bad_luck_losses": [
+   {
+    "manager": "Marlee",
+    "points": 135.54,
+    "score_rank": 4
+   }
+  ],
+  "lucky_wins": [
+   {
+    "manager": "Kyra",
+    "points": 104.38,
+    "score_rank": 7
+   }
+  ],
+  "top_performers": [
+   {
+    "name": "Jaxon Smith-Njigba",
+    "manager": "Amie",
+    "pos": "WR",
+    "slot": "WR",
+    "points": 42.1,
+    "projected": 19.81,
+    "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4430878.png",
+    "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/sea.png",
+    "team": "SEA"
+   },
+   {
+    "name": "Chuba Hubbard",
+    "manager": "Maddie",
+    "pos": "RB",
+    "slot": "RB",
+    "points": 39.5,
+    "projected": 22.57,
+    "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4241416.png",
+    "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/car.png",
+    "team": "CAR"
+   },
+   {
+    "name": "Josh Allen",
+    "manager": "Samantha",
+    "pos": "QB",
+    "slot": "QB",
+    "points": 35.14,
+    "projected": 19.26,
+    "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/3918298.png",
+    "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/buf.png",
+    "team": "BUF"
+   },
+   {
+    "name": "Bryce Young",
+    "manager": "Maddie",
+    "pos": "QB",
+    "slot": "QB",
+    "points": 28.18,
+    "projected": 17.68,
+    "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4685720.png",
+    "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/car.png",
+    "team": "CAR"
+   },
+   {
+    "name": "Chris Olave",
+    "manager": "Tara",
+    "pos": "WR",
+    "slot": "WR",
+    "points": 27.6,
+    "projected": 13.99,
+    "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4361370.png",
+    "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/no.png",
+    "team": "NO"
+   }
+  ],
+  "biggest_busts": [
+   {
+    "name": "DeVonta Smith",
+    "manager": "Maya",
+    "slot": "WR",
+    "points": 0,
+    "projected": 17.9,
+    "beat_projection": -17.9
+   },
+   {
+    "name": "Kenneth Walker III",
+    "manager": "Amie",
+    "slot": "RB",
+    "points": 10.5,
+    "projected": 21.98,
+    "beat_projection": -11.48
+   },
+   {
+    "name": "Bucky Irving",
+    "manager": "Maya",
+    "slot": "RB",
+    "points": 9.8,
+    "projected": 20.28,
+    "beat_projection": -10.48
+   },
+   {
+    "name": "Bears D/ST",
+    "manager": "Marlee",
+    "slot": "DST",
+    "points": -1,
+    "projected": 8.24,
+    "beat_projection": -9.24
+   },
+   {
+    "name": "Rhamondre Stevenson",
+    "manager": "Tara",
+    "slot": "RB",
+    "points": 7.5,
+    "projected": 16.5,
+    "beat_projection": -9.0
+   }
+  ],
+  "biggest_surprises": [
+   {
+    "name": "Jaxon Smith-Njigba",
+    "manager": "Amie",
+    "slot": "WR",
+    "points": 42.1,
+    "projected": 19.81,
+    "beat_projection": 22.29
+   },
+   {
+    "name": "Chuba Hubbard",
+    "manager": "Maddie",
+    "slot": "RB",
+    "points": 39.5,
+    "projected": 22.57,
+    "beat_projection": 16.93
+   },
+   {
+    "name": "Josh Allen",
+    "manager": "Samantha",
+    "slot": "QB",
+    "points": 35.14,
+    "projected": 19.26,
+    "beat_projection": 15.88
+   },
+   {
+    "name": "Chris Olave",
+    "manager": "Tara",
+    "slot": "WR",
+    "points": 27.6,
+    "projected": 13.99,
+    "beat_projection": 13.61
+   },
+   {
+    "name": "Drake London",
+    "manager": "Kyra",
+    "slot": "WR",
+    "points": 26.6,
+    "projected": 13.45,
+    "beat_projection": 13.15
+   }
+  ],
+  "most_points_left_on_bench": [
+   {
+    "manager": "Cambri",
+    "points_left": 37.3,
+    "would_have_won": false
+   },
+   {
+    "manager": "Marlee",
+    "points_left": 30.0,
+    "would_have_won": true
+   },
+   {
+    "manager": "Maya",
+    "points_left": 26.8,
+    "would_have_won": true
+   },
+   {
+    "manager": "Tara",
+    "points_left": 19.12,
+    "would_have_won": false
+   },
+   {
+    "manager": "Maddie",
+    "points_left": 9.9,
+    "would_have_won": false
+   },
+   {
+    "manager": "Samantha",
+    "points_left": 9.7,
+    "would_have_won": false
+   },
+   {
+    "manager": "Kyra",
+    "points_left": 9.4,
+    "would_have_won": false
+   },
+   {
+    "manager": "Amie",
+    "points_left": 0.0,
+    "would_have_won": false
+   }
+  ],
+  "best_pickups": [
+   {
+    "name": "Bryce Young",
+    "points": 28.18,
+    "slot": "QB",
+    "week_added": 3,
+    "type": "FREEAGENT",
+    "date": "2026-09-23T07:23:13.417Z",
+    "bid": 0,
+    "manager": "Maddie"
+   },
+   {
+    "name": "Tony Pollard",
+    "points": 24.8,
+    "slot": "RB",
+    "week_added": 4,
+    "type": "WAIVER",
+    "date": "2026-10-02T07:37:48.711Z",
+    "bid": 0,
+    "manager": "Cambri"
+   },
+   {
+    "name": "Khalil Shakir",
+    "points": 21.3,
+    "slot": "WR",
+    "week_added": 13,
+    "type": "FREEAGENT",
+    "date": "2026-12-06T16:45:52.536Z",
+    "bid": 0,
+    "manager": "Tara"
+   },
+   {
+    "name": "Josh Jacobs",
+    "points": 18.1,
+    "slot": "RB",
+    "week_added": 6,
+    "type": "FREEAGENT",
+    "date": "2026-10-16T20:01:43.452Z",
+    "bid": 0,
+    "manager": "Marlee"
+   },
+   {
+    "name": "Bo Nix",
+    "points": 17.16,
+    "slot": "QB",
+    "week_added": 11,
+    "type": "FREEAGENT",
+    "date": "2026-11-19T03:38:38.896Z",
+    "bid": 0,
+    "manager": "Cambri"
+   },
+   {
+    "name": "Seahawks D/ST",
+    "points": 17,
+    "slot": "DST",
+    "week_added": 6,
+    "type": "FREEAGENT",
+    "date": "2026-10-15T21:47:20.584Z",
+    "bid": 0,
+    "manager": "Tara"
+   },
+   {
+    "name": "Zach Charbonnet",
+    "points": 16.9,
+    "slot": "FLEX",
+    "week_added": 4,
+    "type": "FREEAGENT",
+    "date": "2026-10-03T22:52:27.728Z",
+    "bid": 0,
+    "manager": "Cambri"
+   },
+   {
+    "name": "Kyle Monangai",
+    "points": 16.2,
+    "slot": "RB",
+    "week_added": 1,
+    "type": "WAIVER",
+    "date": "2026-09-11T07:29:11.581Z",
+    "bid": 0,
+    "manager": "Amie"
+   },
+   {
+    "name": "Dylan Sampson",
+    "points": 16.1,
+    "slot": "RB",
+    "week_added": 14,
+    "type": "FREEAGENT",
+    "date": "2026-12-12T19:11:57.991Z",
+    "bid": 0,
+    "manager": "Samantha"
+   },
+   {
+    "name": "Ka'imi Fairbairn",
+    "points": 15,
+    "slot": "K",
+    "week_added": 9,
+    "type": "WAIVER",
+    "date": "2026-11-07T08:36:33.500Z",
+    "bid": 0,
+    "manager": "Maya"
+   },
+   {
+    "name": "Jayden Daniels",
+    "points": 14.66,
+    "slot": "QB",
+    "week_added": 8,
+    "type": "FREEAGENT",
+    "date": "2026-10-29T03:47:23.056Z",
+    "bid": 0,
+    "manager": "Tara"
+   },
+   {
+    "name": "Bengals D/ST",
+    "points": 14,
+    "slot": "DST",
+    "week_added": 13,
+    "type": "FREEAGENT",
+    "date": "2026-12-03T02:37:32.623Z",
+    "bid": 0,
+    "manager": "Maddie"
+   },
+   {
+    "name": "Cairo Santos",
+    "points": 14,
+    "slot": "K",
+    "week_added": 13,
+    "type": "FREEAGENT",
+    "date": "2026-12-03T02:38:15.212Z",
+    "bid": 0,
+    "manager": "Maddie"
+   },
+   {
+    "name": "C.J. Stroud",
+    "points": 13.26,
+    "slot": "QB",
+    "week_added": 7,
+    "type": "WAIVER",
+    "date": "2026-10-21T07:37:42.966Z",
+    "bid": 0,
+    "manager": "Maya"
+   },
+   {
+    "name": "Omarion Hampton",
+    "points": 12.9,
+    "slot": "RB",
+    "week_added": 11,
+    "type": "FREEAGENT",
+    "date": "2026-11-19T17:30:35.803Z",
+    "bid": 0,
+    "manager": "Kyra"
+   },
+   {
+    "name": "Chris Boswell",
+    "points": 11,
+    "slot": "K",
+    "week_added": 7,
+    "type": "WAIVER",
+    "date": "2026-10-21T07:37:42.966Z",
+    "bid": 0,
+    "manager": "Amie"
+   },
+   {
+    "name": "49ers D/ST",
+    "points": 11,
+    "slot": "DST",
+    "week_added": 12,
+    "type": "FREEAGENT",
+    "date": "2026-11-26T20:58:20.163Z",
+    "bid": 0,
+    "manager": "Cambri"
+   },
+   {
+    "name": "Jonah Coleman",
+    "points": 10.9,
+    "slot": "FLEX",
+    "week_added": 9,
+    "type": "FREEAGENT",
+    "date": "2026-11-04T11:25:01.097Z",
+    "bid": 0,
+    "manager": "Maya"
+   },
+   {
+    "name": "T.J. Hockenson",
+    "points": 9.8,
+    "slot": "TE",
+    "week_added": 11,
+    "type": "FREEAGENT",
+    "date": "2026-11-18T22:19:39.228Z",
+    "bid": 0,
+    "manager": "Amie"
+   },
+   {
+    "name": "Buccaneers D/ST",
+    "points": 9,
+    "slot": "DST",
+    "week_added": 13,
+    "type": "WAIVER",
+    "date": "2026-12-02T08:31:19.451Z",
+    "bid": 0,
+    "manager": "Samantha"
+   },
+   {
+    "name": "Jake Bates",
+    "points": 9,
+    "slot": "K",
+    "week_added": 14,
+    "type": "FREEAGENT",
+    "date": "2026-12-12T02:50:47.661Z",
+    "bid": 0,
+    "manager": "Cambri"
+   },
+   {
+    "name": "Browns D/ST",
+    "points": 8,
+    "slot": "DST",
+    "week_added": 14,
+    "type": "WAIVER",
+    "date": "2026-12-09T08:57:05.645Z",
+    "bid": 0,
+    "manager": "Maya"
+   },
+   {
+    "name": "Spencer Shrader",
+    "points": 7,
+    "slot": "K",
+    "week_added": 6,
+    "type": "WAIVER",
+    "date": "2026-10-14T07:15:15.269Z",
+    "bid": 0,
+    "manager": "Samantha"
+   },
+   {
+    "name": "Will Reichard",
+    "points": 6,
+    "slot": "K",
+    "week_added": 4,
+    "type": "FREEAGENT",
+    "date": "2026-10-01T01:31:12.954Z",
+    "bid": 0,
+    "manager": "Marlee"
+   },
+   {
+    "name": "Tyler Bass",
+    "points": 4,
+    "slot": "K",
+    "week_added": 11,
+    "type": "FREEAGENT",
+    "date": "2026-11-20T21:51:43.265Z",
+    "bid": 0,
+    "manager": "Tara"
+   },
+   {
+    "name": "Josh Downs",
+    "points": 3.7,
+    "slot": "FLEX",
+    "week_added": 10,
+    "type": "WAIVER",
+    "date": "2026-11-11T08:06:11.917Z",
+    "bid": 0,
+    "manager": "Marlee"
+   },
+   {
+    "name": "Broncos D/ST",
+    "points": 3,
+    "slot": "DST",
+    "week_added": 11,
+    "type": "FREEAGENT",
+    "date": "2026-11-18T22:25:02.646Z",
+    "bid": 0,
+    "manager": "Kyra"
+   },
+   {
+    "name": "Bears D/ST",
+    "points": -1,
+    "slot": "DST",
+    "week_added": 9,
+    "type": "FREEAGENT",
+    "date": "2026-11-04T22:36:34.954Z",
+    "bid": 0,
+    "manager": "Marlee"
+   }
+  ],
+  "best_lineup_calls": [
+   {
+    "date": "2026-12-10T17:38:44.213Z",
+    "started": "Isaiah Likely",
+    "started_points": 19.6,
+    "started_pos": "TE",
+    "benched": "Colston Loveland",
+    "benched_points": 0,
+    "benched_pos": "TE",
+    "slot": "TE",
+    "gain": 19.6,
+    "manager": "Maddie"
+   },
+   {
+    "date": "2026-12-13T17:32:17.758Z",
+    "started": "Kyle Monangai",
+    "started_points": 16.2,
+    "started_pos": "RB",
+    "benched": "D'Andre Swift",
+    "benched_points": 0,
+    "benched_pos": "RB",
+    "slot": "RB",
+    "gain": 16.2,
+    "manager": "Amie"
+   },
+   {
+    "date": "2026-12-10T17:38:58.020Z",
+    "started": "Zay Flowers",
+    "started_points": 18.8,
+    "started_pos": "WR",
+    "benched": "Denzel Boston",
+    "benched_points": 3.2,
+    "benched_pos": "WR",
+    "slot": "WR",
+    "gain": 15.6,
+    "manager": "Maddie"
+   },
+   {
+    "date": "2026-12-13T16:16:33.398Z",
+    "started": "Travis Kelce",
+    "started_points": 23,
+    "started_pos": "TE",
+    "benched": "Tucker Kraft",
+    "benched_points": 8.7,
+    "benched_pos": "TE",
+    "slot": "TE",
+    "gain": 14.3,
+    "manager": "Cambri"
+   },
+   {
+    "date": "2026-12-12T23:37:28.448Z",
+    "started": "Nico Collins",
+    "started_points": 15.3,
+    "started_pos": "WR",
+    "benched": "Mike Evans",
+    "benched_points": 2.8,
+    "benched_pos": "WR",
+    "slot": "WR",
+    "gain": 12.5,
+    "manager": "Maya"
+   },
+   {
+    "date": "2026-12-09T22:18:16.586Z",
+    "started": "Garrett Wilson",
+    "started_points": 9.6,
+    "started_pos": "WR",
+    "benched": "Malachi Fields",
+    "benched_points": 0,
+    "benched_pos": "WR",
+    "slot": "WR",
+    "gain": 9.6,
+    "manager": "Kyra"
+   },
+   {
+    "date": "2026-12-09T22:18:09.379Z",
+    "started": "Omarion Hampton",
+    "started_points": 12.9,
+    "started_pos": "RB",
+    "benched": "Kyren Williams",
+    "benched_points": 3.5,
+    "benched_pos": "RB",
+    "slot": "RB",
+    "gain": 9.4,
+    "manager": "Kyra"
+   },
+   {
+    "date": "2026-12-11T01:03:33.600Z",
+    "started": "Breece Hall",
+    "started_points": 8.6,
+    "started_pos": "RB",
+    "benched": "Ollie Gordon II",
+    "benched_points": 0,
+    "benched_pos": "RB",
+    "slot": "RB",
+    "gain": 8.6,
+    "manager": "Samantha"
+   },
+   {
+    "date": "2026-12-08T14:56:36.371Z",
+    "started": "Josh Downs",
+    "started_points": 3.7,
+    "started_pos": "WR",
+    "benched": "David Montgomery",
+    "benched_points": 0,
+    "benched_pos": "RB",
+    "slot": "FLEX",
+    "gain": 3.7,
+    "manager": "Marlee"
+   },
+   {
+    "date": "2026-12-08T22:45:51.744Z",
+    "started": "Rome Odunze",
+    "started_points": 10.3,
+    "started_pos": "WR",
+    "benched": "Stefon Diggs",
+    "benched_points": 8.8,
+    "benched_pos": "WR",
+    "slot": "FLEX",
+    "gain": 1.5,
+    "manager": "Samantha"
+   },
+   {
+    "date": "2026-12-12T19:12:04.972Z",
+    "started": "Dylan Sampson",
+    "started_points": 16.1,
+    "started_pos": "RB",
+    "benched": "Jaylen Wright",
+    "benched_points": 14.7,
+    "benched_pos": "RB",
+    "slot": "RB",
+    "gain": 1.4,
+    "manager": "Samantha"
+   }
+  ],
+  "worst_lineup_calls": [
+   {
+    "date": "2026-12-08T14:55:59.400Z",
+    "started": "Bears D/ST",
+    "started_points": -1,
+    "started_pos": "DST",
+    "benched": "Vikings D/ST",
+    "benched_points": 13,
+    "benched_pos": "DST",
+    "slot": "DST",
+    "gain": -14,
+    "manager": "Marlee"
+   }
+  ],
+  "dropped_and_regretted": [
+   {
+    "name": "Tony Pollard",
+    "points": 24.8,
+    "dropped_by": "Maddie",
+    "week_dropped": 4,
+    "now_with": "Cambri"
+   },
+   {
+    "name": "Josh Jacobs",
+    "points": 18.1,
+    "dropped_by": "Maya",
+    "week_dropped": 4,
+    "now_with": "Marlee"
+   },
+   {
+    "name": "Seahawks D/ST",
+    "points": 17,
+    "dropped_by": "Samantha",
+    "week_dropped": 5,
+    "now_with": "Tara"
+   },
+   {
+    "name": "Kyle Monangai",
+    "points": 16.2,
+    "dropped_by": "Maya",
+    "week_dropped": 1,
+    "now_with": "Amie"
+   },
+   {
+    "name": "Ka'imi Fairbairn",
+    "points": 15,
+    "dropped_by": "Maddie",
+    "week_dropped": 9,
+    "now_with": "Maya"
+   },
+   {
+    "name": "Jayden Daniels",
+    "points": 14.66,
+    "dropped_by": "Amie",
+    "week_dropped": 6,
+    "now_with": "Tara"
+   },
+   {
+    "name": "Bengals D/ST",
+    "points": 14,
+    "dropped_by": "Samantha",
+    "week_dropped": 9,
+    "now_with": "Maddie"
+   },
+   {
+    "name": "Cairo Santos",
+    "points": 14,
+    "dropped_by": "Amie",
+    "week_dropped": 11,
+    "now_with": "Maddie"
+   },
+   {
+    "name": "Omarion Hampton",
+    "points": 12.9,
+    "dropped_by": "Maya",
+    "week_dropped": 8,
+    "now_with": "Kyra"
+   },
+   {
+    "name": "T.J. Hockenson",
+    "points": 9.8,
+    "dropped_by": "Marlee",
+    "week_dropped": 9,
+    "now_with": "Amie"
+   },
+   {
+    "name": "Buccaneers D/ST",
+    "points": 9,
+    "dropped_by": "Marlee",
+    "week_dropped": 5,
+    "now_with": "Samantha"
+   },
+   {
+    "name": "Browns D/ST",
+    "points": 8,
+    "dropped_by": "Tara",
+    "week_dropped": 11,
+    "now_with": "Maya"
+   },
+   {
+    "name": "Tyler Bass",
+    "points": 4,
+    "dropped_by": "Maya",
+    "week_dropped": 9,
+    "now_with": "Tara"
+   },
+   {
+    "name": "Josh Downs",
+    "points": 3.7,
+    "dropped_by": "Maya",
+    "week_dropped": 7,
+    "now_with": "Marlee"
+   },
+   {
+    "name": "Broncos D/ST",
+    "points": 3,
+    "dropped_by": "Cambri",
+    "week_dropped": 10,
+    "now_with": "Kyra"
+   },
+   {
+    "name": "Bears D/ST",
+    "points": -1,
+    "dropped_by": "Maddie",
+    "week_dropped": 6,
+    "now_with": "Marlee"
+   }
+  ]
+ },
+ "teams": [
+  {
+   "team_id": 7,
+   "points": 123.74,
+   "projected": 121.64,
+   "opponent_id": 2,
+   "opponent_points": 148.38,
+   "result": "L",
+   "margin": -24.64,
+   "live_projection": 121.64,
+   "win_probability": null,
+   "score_rank": 5,
+   "manager": "Samantha",
+   "team_name": "Cloff Campus",
+   "optimal_points": 133.44,
+   "points_left_on_bench": 9.7,
+   "would_have_won_with_optimal": false,
+   "worst_bench_call": {
+    "benched": "Jaylen Wright",
+    "benched_points": 14.7,
+    "benched_projected": 11.86,
+    "started": "Breece Hall",
+    "started_points": 8.6,
+    "started_projected": 12.63,
+    "slot": "RB",
+    "gap": 6.1
+   },
+   "lineup_swaps": [
+    {
+     "date": "2026-12-08T22:45:51.744Z",
+     "started": "Rome Odunze",
+     "started_points": 10.3,
+     "started_pos": "WR",
+     "benched": "Stefon Diggs",
+     "benched_points": 8.8,
+     "benched_pos": "WR",
+     "slot": "FLEX",
+     "gain": 1.5
+    },
+    {
+     "date": "2026-12-11T01:03:33.600Z",
+     "started": "Breece Hall",
+     "started_points": 8.6,
+     "started_pos": "RB",
+     "benched": "Ollie Gordon II",
+     "benched_points": 0,
+     "benched_pos": "RB",
+     "slot": "RB",
+     "gain": 8.6
+    },
+    {
+     "date": "2026-12-12T19:12:04.972Z",
+     "started": "Dylan Sampson",
+     "started_points": 16.1,
+     "started_pos": "RB",
+     "benched": "Jaylen Wright",
+     "benched_points": 14.7,
+     "benched_pos": "RB",
+     "slot": "RB",
+     "gain": 1.4
+    }
+   ],
+   "starters": [
+    {
+     "player_id": 4362628,
+     "name": "Ja'Marr Chase",
+     "pos": "WR",
+     "pro_team_id": 4,
+     "slot": "WR",
+     "injury_status": "ACTIVE",
+     "injury_type": null,
+     "injury_return": null,
+     "points": 15,
+     "projected": 20.37,
+     "played": true,
+     "game_state": "post",
+     "game_clock": null,
+     "kickoff": "2026-12-13T18:00Z",
+     "scoring_lines": [
+      {
+       "label": "Receiving yards",
+       "value": "80",
+       "points": 8
+      },
+      {
+       "label": "Catches",
+       "value": "7",
+       "points": 7
+      },
+      {
+       "label": "Targets",
+       "value": "8",
+       "points": 0
+      }
+     ],
+     "touchdowns": 0,
+     "beat_projection": -5.37,
+     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/cin.png",
+     "team": "CIN"
+    },
+    {
+     "player_id": 3918298,
+     "name": "Josh Allen",
+     "pos": "QB",
+     "pro_team_id": 2,
+     "slot": "QB",
+     "injury_status": "ACTIVE",
+     "injury_type": null,
+     "injury_return": null,
+     "points": 35.14,
+     "projected": 19.26,
+     "played": true,
+     "game_state": "post",
+     "game_clock": null,
+     "kickoff": "2026-12-14T01:20Z",
+     "scoring_lines": [
+      {
+       "label": "Passing touchdowns",
+       "value": "4",
+       "points": 16
+      },
+      {
+       "label": "Passing yards",
+       "value": "256",
+       "points": 10.24
+      },
+      {
+       "label": "Rushing touchdowns",
+       "value": "1",
+       "points": 6
+      },
+      {
+       "label": "Rushing yards",
+       "value": "49",
+       "points": 4.9
+      },
+      {
+       "label": "Interceptions thrown",
+       "value": "1",
+       "points": -2
+      },
+      {
+       "label": "Pass attempts",
+       "value": "34",
+       "points": 0
+      },
+      {
+       "label": "Completions",
+       "value": "28",
+       "points": 0
+      },
+      {
+       "label": "Carries",
+       "value": "10",
+       "points": 0
+      }
+     ],
+     "touchdowns": 5,
+     "beat_projection": 15.88,
+     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/buf.png",
+     "team": "BUF"
+    },
+    {
+     "player_id": 4427366,
+     "name": "Breece Hall",
+     "pos": "RB",
+     "pro_team_id": 20,
+     "slot": "RB",
+     "injury_status": "ACTIVE",
+     "injury_type": null,
+     "injury_return": null,
+     "points": 8.6,
+     "projected": 12.63,
+     "played": true,
+     "game_state": "post",
+     "game_clock": null,
+     "kickoff": "2026-12-13T18:00Z",
+     "scoring_lines": [
+      {
+       "label": "Rushing yards",
+       "value": "41",
+       "points": 4.1
+      },
+      {
+       "label": "Catches",
+       "value": "3",
+       "points": 3
+      },
+      {
+       "label": "Receiving yards",
+       "value": "15",
+       "points": 1.5
+      },
+      {
+       "label": "Carries",
+       "value": "11",
+       "points": 0
+      },
+      {
+       "label": "Targets",
+       "value": "7",
+       "points": 0
+      }
+     ],
+     "touchdowns": 0,
+     "beat_projection": -4.03,
+     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/nyj.png",
+     "team": "NYJ"
+    },
+    {
+     "player_id": 4431299,
+     "name": "Rome Odunze",
+     "pos": "WR",
+     "pro_team_id": 3,
+     "slot": "FLEX",
+     "injury_status": "ACTIVE",
+     "injury_type": null,
+     "injury_return": null,
+     "points": 10.3,
+     "projected": 13.07,
+     "played": true,
+     "game_state": "post",
+     "game_clock": null,
+     "kickoff": "2026-12-13T18:00Z",
+     "scoring_lines": [
+      {
+       "label": "Receiving yards",
+       "value": "63",
+       "points": 6.3
+      },
+      {
+       "label": "Catches",
+       "value": "4",
+       "points": 4
+      },
+      {
+       "label": "Targets",
+       "value": "6",
+       "points": 0
+      }
+     ],
+     "touchdowns": 0,
+     "beat_projection": -2.77,
+     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/chi.png",
+     "team": "CHI"
+    },
+    {
+     "player_id": 4430027,
+     "name": "Sam LaPorta",
+     "pos": "TE",
+     "pro_team_id": 8,
+     "slot": "TE",
+     "injury_status": "ACTIVE",
+     "injury_type": null,
+     "injury_return": null,
+     "points": 5.8,
+     "projected": 12.39,
+     "played": true,
+     "game_state": "post",
+     "game_clock": null,
+     "kickoff": "2026-12-13T18:00Z",
+     "scoring_lines": [
+      {
+       "label": "Catches",
+       "value": "3",
+       "points": 3
+      },
+      {
+       "label": "Receiving yards",
+       "value": "28",
+       "points": 2.8
+      },
+      {
+       "label": "Targets",
+       "value": "4",
+       "points": 0
+      }
+     ],
+     "touchdowns": 0,
+     "beat_projection": -6.59,
+     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/det.png",
+     "team": "DET"
+    },
+    {
+     "player_id": 4571557,
+     "name": "Spencer Shrader",
+     "pos": "K",
+     "pro_team_id": 11,
+     "slot": "K",
+     "injury_status": "ACTIVE",
+     "injury_type": null,
+     "injury_return": null,
+     "points": 7,
+     "projected": 10.13,
+     "played": true,
+     "game_state": "post",
+     "game_clock": null,
+     "kickoff": "2026-12-13T18:00Z",
+     "scoring_lines": [
+      {
+       "label": "Field goals inside 40",
+       "value": "2",
+       "points": 6
+      },
+      {
+       "label": "Extra points",
+       "value": "3",
+       "points": 3
+      },
+      {
+       "label": "Missed field goals",
+       "value": "2",
+       "points": -2
+      },
+      {
+       "label": "Field goal attempts",
+       "value": "4",
+       "points": 0
+      },
+      {
+       "label": "Extra point attempts",
+       "value": "3",
+       "points": 0
+      }
+     ],
+     "touchdowns": 0,
+     "beat_projection": -3.13,
+     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/ind.png",
+     "team": "IND"
+    },
+    {
+     "player_id": 4248528,
+     "name": "Christian Watson",
+     "pos": "WR",
+     "pro_team_id": 9,
+     "slot": "WR",
+     "injury_status": "ACTIVE",
+     "injury_type": null,
+     "injury_return": null,
+     "points": 16.8,
+     "projected": 14.35,
+     "played": true,
+     "game_state": "post",
+     "game_clock": null,
+     "kickoff": "2026-12-14T01:20Z",
+     "scoring_lines": [
+      {
+       "label": "Receiving touchdowns",
+       "value": "1",
+       "points": 6
+      },
+      {
+       "label": "Catches",
+       "value": "6",
+       "points": 6
+      },
+      {
+       "label": "Receiving yards",
+       "value": "48",
+       "points": 4.8
+      },
+      {
+       "label": "Targets",
+       "value": "11",
+       "points": 0
+      }
+     ],
+     "touchdowns": 1,
+     "beat_projection": 2.45,
+     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/gb.png",
+     "team": "GB"
+    },
+    {
+     "player_id": -16027,
+     "name": "Buccaneers D/ST",
+     "pos": "DST",
+     "pro_team_id": 27,
+     "slot": "DST",
+     "injury_status": null,
+     "injury_type": null,
+     "injury_return": null,
+     "points": 9,
+     "projected": 6.08,
+     "played": true,
+     "game_state": "post",
+     "game_clock": null,
+     "kickoff": "2026-12-13T18:00Z",
+     "scoring_lines": [
+      {
+       "label": "Fumble returned for a touchdown",
+       "value": "1",
+       "points": 6
+      },
+      {
+       "label": "Fumbles recovered",
+       "value": "2",
+       "points": 4
+      },
+      {
+       "label": "Gave up 400–449 yards",
+       "value": "",
+       "points": -3
+      },
+      {
+       "label": "Interceptions",
+       "value": "1",
+       "points": 2
+      },
+      {
+       "label": "Sacks",
+       "value": "1",
+       "points": 1
+      },
+      {
+       "label": "Gave up 28–34 points",
+       "value": "",
+       "points": -1
+      },
+      {
+       "label": "Points allowed",
+       "value": "32",
+       "points": 0
+      },
+      {
+       "label": "Yards allowed",
+       "value": "407",
+       "points": 0
+      }
+     ],
+     "touchdowns": 0,
+     "beat_projection": 2.92,
+     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/tb.png",
+     "team": "TB"
+    },
+    {
+     "player_id": 5081397,
+     "name": "Dylan Sampson",
+     "pos": "RB",
+     "pro_team_id": 5,
+     "slot": "RB",
+     "injury_status": "ACTIVE",
+     "injury_type": null,
+     "injury_return": null,
+     "points": 16.1,
+     "projected": 13.36,
+     "played": true,
+     "game_state": "post",
+     "game_clock": null,
+     "kickoff": "2026-12-13T18:00Z",
+     "scoring_lines": [
+      {
+       "label": "Catches",
+       "value": "6",
+       "points": 6
+      },
+      {
+       "label": "Receiving yards",
+       "value": "56",
+       "points": 5.6
+      },
+      {
+       "label": "Rushing yards",
+       "value": "45",
+       "points": 4.5
+      },
+      {
+       "label": "Carries",
+       "value": "10",
+       "points": 0
+      },
+      {
+       "label": "Targets",
+       "value": "6",
+       "points": 0
+      }
+     ],
+     "touchdowns": 0,
+     "beat_projection": 2.74,
+     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/cle.png",
+     "team": "CLE"
+    }
+   ],
+   "bench": [
+    {
+     "player_id": 4428331,
+     "name": "Rashee Rice",
+     "pos": "WR",
+     "pro_team_id": 12,
+     "slot": "BENCH",
+     "injury_status": "ACTIVE",
+     "injury_type": null,
+     "injury_return": null,
+     "points": 5.5,
+     "projected": 10.38,
+     "played": true,
+     "game_state": "post",
+     "game_clock": null,
+     "kickoff": "2026-12-13T18:00Z",
+     "scoring_lines": [
+      {
+       "label": "Catches",
+       "value": "3",
+       "points": 3
+      },
+      {
+       "label": "Receiving yards",
+       "value": "25",
+       "points": 2.5
+      },
+      {
+       "label": "Targets",
+       "value": "4",
+       "points": 0
+      }
+     ],
+     "touchdowns": 0,
+     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/kc.png",
+     "team": "KC"
+    },
+    {
+     "player_id": 4882093,
+     "name": "Bhayshul Tuten",
+     "pos": "RB",
+     "pro_team_id": 30,
+     "slot": "BENCH",
+     "injury_status": "ACTIVE",
+     "injury_type": null,
+     "injury_return": null,
+     "points": 13.9,
+     "projected": 12.32,
+     "played": true,
+     "game_state": "post",
+     "game_clock": null,
+     "kickoff": "2026-12-15T01:15Z",
+     "scoring_lines": [
+      {
+       "label": "Rushing yards",
+       "value": "79",
+       "points": 7.9
+      },
+      {
+       "label": "Rushing touchdowns",
+       "value": "1",
+       "points": 6
+      },
+      {
+       "label": "Carries",
+       "value": "20",
+       "points": 0
+      },
+      {
+       "label": "Targets",
+       "value": "1",
+       "points": 0
+      }
+     ],
+     "touchdowns": 1,
+     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/jax.png",
+     "team": "JAX"
+    },
+    {
+     "player_id": 2976212,
+     "name": "Stefon Diggs",
+     "pos": "WR",
+     "pro_team_id": 28,
+     "slot": "BENCH",
+     "injury_status": "ACTIVE",
+     "injury_type": null,
+     "injury_return": null,
+     "points": 8.8,
+     "projected": 10.53,
+     "played": true,
+     "game_state": "post",
+     "game_clock": null,
+     "kickoff": "2026-12-13T18:00Z",
+     "scoring_lines": [
+      {
+       "label": "Receiving yards",
+       "value": "48",
+       "points": 4.8
+      },
+      {
+       "label": "Catches",
+       "value": "4",
+       "points": 4
+      },
+      {
+       "label": "Targets",
+       "value": "5",
+       "points": 0
+      }
+     ],
+     "touchdowns": 0,
+     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/wsh.png",
+     "team": "WSH"
+    },
+    {
+     "player_id": 4711533,
+     "name": "Ollie Gordon II",
+     "pos": "RB",
+     "pro_team_id": 15,
+     "slot": "BENCH",
+     "injury_status": "DOUBTFUL",
+     "injury_type": "Ankle",
+     "injury_return": "2026-12-20",
+     "points": 0,
+     "projected": 0,
+     "played": true,
+     "game_state": "post",
+     "game_clock": null,
+     "kickoff": "2026-12-13T18:00Z",
+     "scoring_lines": [],
+     "touchdowns": 0,
+     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/mia.png",
+     "team": "MIA"
+    },
+    {
+     "player_id": 4036378,
+     "name": "Jordan Love",
+     "pos": "QB",
+     "pro_team_id": 9,
+     "slot": "BENCH",
+     "injury_status": "ACTIVE",
+     "injury_type": null,
+     "injury_return": null,
+     "points": 29.28,
+     "projected": 15.75,
+     "played": true,
+     "game_state": "post",
+     "game_clock": null,
+     "kickoff": "2026-12-14T01:20Z",
+     "scoring_lines": [
+      {
+       "label": "Passing touchdowns",
+       "value": "3",
+       "points": 12
+      },
+      {
+       "label": "Passing yards",
+       "value": "282",
+       "points": 11.28
+      },
+      {
+       "label": "Rushing touchdowns",
+       "value": "1",
+       "points": 6
+      },
+      {
+       "label": "Pass attempts",
+       "value": "35",
+       "points": 0
+      },
+      {
+       "label": "Completions",
+       "value": "25",
+       "points": 0
+      },
+      {
+       "label": "Carries",
+       "value": "2",
+       "points": 0
+      }
+     ],
+     "touchdowns": 4,
+     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/gb.png",
+     "team": "GB"
+    },
+    {
+     "player_id": 4362619,
+     "name": "Chris Rodriguez Jr.",
+     "pos": "RB",
+     "pro_team_id": 30,
+     "slot": "BENCH",
+     "injury_status": "ACTIVE",
+     "injury_type": null,
+     "injury_return": null,
+     "points": 0,
+     "projected": 0,
+     "played": true,
+     "game_state": "post",
+     "game_clock": null,
+     "kickoff": "2026-12-15T01:15Z",
+     "scoring_lines": [],
+     "touchdowns": 0,
+     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/jax.png",
+     "team": "JAX"
+    },
+    {
+     "player_id": 4682745,
+     "name": "Jaylen Wright",
+     "pos": "RB",
+     "pro_team_id": 15,
+     "slot": "BENCH",
+     "injury_status": "ACTIVE",
+     "injury_type": null,
+     "injury_return": null,
+     "points": 14.7,
+     "projected": 11.86,
+     "played": true,
+     "game_state": "post",
+     "game_clock": null,
+     "kickoff": "2026-12-13T18:00Z",
+     "scoring_lines": [
+      {
+       "label": "Rushing touchdowns",
+       "value": "1",
+       "points": 6
+      },
+      {
+       "label": "Receiving yards",
+       "value": "36",
+       "points": 3.6
+      },
+      {
+       "label": "Catches",
+       "value": "3",
+       "points": 3
+      },
+      {
+       "label": "Rushing yards",
+       "value": "21",
+       "points": 2.1
+      },
+      {
+       "label": "Carries",
+       "value": "9",
+       "points": 0
+      },
+      {
+       "label": "Targets",
+       "value": "3",
+       "points": 0
+      }
+     ],
+     "touchdowns": 1,
+     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/mia.png",
+     "team": "MIA"
+    }
+   ],
+   "playing_now": 0,
+   "yet_to_play": 0,
+   "remaining_projection": 0.0,
+   "zero_point_starters": [],
+   "pickups_started": [
+    {
+     "name": "Spencer Shrader",
+     "points": 7,
+     "slot": "K",
+     "week_added": 6,
+     "type": "WAIVER",
+     "date": "2026-10-14T07:15:15.269Z",
+     "bid": 0
+    },
+    {
+     "name": "Buccaneers D/ST",
+     "points": 9,
+     "slot": "DST",
+     "week_added": 13,
+     "type": "WAIVER",
+     "date": "2026-12-02T08:31:19.451Z",
+     "bid": 0
+    },
+    {
+     "name": "Dylan Sampson",
+     "points": 16.1,
+     "slot": "RB",
+     "week_added": 14,
+     "type": "FREEAGENT",
+     "date": "2026-12-12T19:11:57.991Z",
+     "bid": 0
+    }
+   ]
+  },
+  {
+   "team_id": 2,
+   "points": 148.38,
+   "projected": 137.61,
+   "opponent_id": 7,
+   "opponent_points": 123.74,
+   "result": "W",
+   "margin": 24.64,
+   "live_projection": 137.63,
+   "win_probability": null,
+   "score_rank": 3,
+   "manager": "Amie",
+   "team_name": "JSN Derulo",
+   "optimal_points": 148.38,
+   "points_left_on_bench": 0.0,
+   "would_have_won_with_optimal": false,
+   "worst_bench_call": null,
+   "lineup_swaps": [
+    {
+     "date": "2026-12-13T17:32:17.758Z",
+     "started": "Kyle Monangai",
+     "started_points": 16.2,
+     "started_pos": "RB",
+     "benched": "D'Andre Swift",
+     "benched_points": 0,
+     "benched_pos": "RB",
+     "slot": "RB",
+     "gain": 16.2
+    }
+   ],
+   "starters": [
+    {
+     "player_id": 4430878,
+     "name": "Jaxon Smith-Njigba",
+     "pos": "WR",
+     "pro_team_id": 26,
+     "slot": "WR",
+     "injury_status": "ACTIVE",
+     "injury_type": null,
+     "injury_return": null,
+     "points": 42.1,
+     "projected": 19.81,
+     "played": true,
+     "game_state": "post",
+     "game_clock": null,
+     "kickoff": "2026-12-13T21:25Z",
+     "scoring_lines": [
+      {
+       "label": "Receiving touchdowns",
+       "value": "3",
+       "points": 18
+      },
+      {
+       "label": "Receiving yards",
+       "value": "171",
+       "points": 17.1
+      },
+      {
+       "label": "Catches",
+       "value": "7",
+       "points": 7
+      },
+      {
+       "label": "Targets",
+       "value": "9",
+       "points": 0
+      }
+     ],
+     "touchdowns": 3,
+     "beat_projection": 22.29,
+     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/sea.png",
+     "team": "SEA"
+    },
+    {
+     "player_id": 4890973,
+     "name": "Ashton Jeanty",
+     "pos": "RB",
+     "pro_team_id": 13,
+     "slot": "FLEX",
+     "injury_status": "ACTIVE",
+     "injury_type": null,
+     "injury_return": null,
+     "points": 12.5,
+     "projected": 16.45,
+     "played": true,
+     "game_state": "post",
+     "game_clock": null,
+     "kickoff": "2026-12-13T21:05Z",
+     "scoring_lines": [
+      {
+       "label": "Rushing yards",
+       "value": "54",
+       "points": 5.4
+      },
+      {
+       "label": "Catches",
+       "value": "4",
+       "points": 4
+      },
+      {
+       "label": "Receiving yards",
+       "value": "29",
+       "points": 2.9
+      },
+      {
+       "label": "Passing yards",
+       "value": "5",
+       "points": 0.2
+      },
+      {
+       "label": "Pass attempts",
+       "value": "1",
+       "points": 0
+      },
+      {
+       "label": "Completions",
+       "value": "1",
+       "points": 0
+      },
+      {
+       "label": "Carries",
+       "value": "16",
+       "points": 0
+      },
+      {
+       "label": "Targets",
+       "value": "9",
+       "points": 0
+      }
+     ],
+     "touchdowns": 0,
+     "beat_projection": -3.95,
+     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/lv.png",
+     "team": "LV"
+    },
+    {
+     "player_id": 4567048,
+     "name": "Kenneth Walker III",
+     "pos": "RB",
+     "pro_team_id": 12,
+     "slot": "RB",
+     "injury_status": "ACTIVE",
+     "injury_type": null,
+     "injury_return": null,
+     "points": 10.5,
+     "projected": 21.98,
+     "played": true,
+     "game_state": "post",
+     "game_clock": null,
+     "kickoff": "2026-12-13T18:00Z",
+     "scoring_lines": [
+      {
+       "label": "Rushing yards",
+       "value": "59",
+       "points": 5.9
+      },
+      {
+       "label": "Catches",
+       "value": "3",
+       "points": 3
+      },
+      {
+       "label": "Receiving yards",
+       "value": "16",
+       "points": 1.6
+      },
+      {
+       "label": "Carries",
+       "value": "19",
+       "points": 0
+      },
+      {
+       "label": "Targets",
+       "value": "4",
+       "points": 0
+      }
+     ],
+     "touchdowns": 0,
+     "beat_projection": -11.48,
+     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/kc.png",
+     "team": "KC"
+    },
+    {
+     "player_id": 4431611,
+     "name": "Caleb Williams",
+     "pos": "QB",
+     "pro_team_id": 3,
+     "slot": "QB",
+     "injury_status": "ACTIVE",
+     "injury_type": null,
+     "injury_return": null,
+     "points": 16.88,
+     "projected": 18.88,
+     "played": true,
+     "game_state": "post",
+     "game_clock": null,
+     "kickoff": "2026-12-13T18:00Z",
+     "scoring_lines": [
+      {
+       "label": "Passing yards",
+       "value": "222",
+       "points": 8.88
+      },
+      {
+       "label": "Passing touchdowns",
+       "value": "2",
+       "points": 8
+      },
+      {
+       "label": "Interceptions thrown",
+       "value": "1",
+       "points": -2
+      },
+      {
+       "label": "Rushing yards",
+       "value": "20",
+       "points": 2
+      },
+      {
+       "label": "Pass attempts",
+       "value": "25",
+       "points": 0
+      },
+      {
+       "label": "Completions",
+       "value": "13",
+       "points": 0
+      },
+      {
+       "label": "Carries",
+       "value": "5",
+       "points": 0
+      },
+      {
+       "label": "Sacked",
+       "value": "1",
+       "points": 0
+      }
+     ],
+     "touchdowns": 2,
+     "beat_projection": -2.0,
+     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/chi.png",
+     "team": "CHI"
+    },
+    {
+     "player_id": 4701936,
+     "name": "Matthew Golden",
+     "pos": "WR",
+     "pro_team_id": 9,
+     "slot": "WR",
+     "injury_status": "ACTIVE",
+     "injury_type": null,
+     "injury_return": null,
+     "points": 25.4,
+     "projected": 16.66,
+     "played": true,
+     "game_state": "post",
+     "game_clock": null,
+     "kickoff": "2026-12-14T01:20Z",
+     "scoring_lines": [
+      {
+       "label": "Receiving touchdowns",
+       "value": "2",
+       "points": 12
+      },
+      {
+       "label": "Receiving yards",
+       "value": "94",
+       "points": 9.4
+      },
+      {
+       "label": "Catches",
+       "value": "4",
+       "points": 4
+      },
+      {
+       "label": "Targets",
+       "value": "6",
+       "points": 0
+      }
+     ],
+     "touchdowns": 2,
+     "beat_projection": 8.74,
+     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/gb.png",
+     "team": "GB"
+    },
+    {
+     "player_id": -16023,
+     "name": "Steelers D/ST",
+     "pos": "DST",
+     "pro_team_id": 23,
+     "slot": "DST",
+     "injury_status": null,
+     "injury_type": null,
+     "injury_return": null,
+     "points": 4,
+     "projected": 6.03,
+     "played": true,
+     "game_state": "post",
+     "game_clock": null,
+     "kickoff": "2026-12-15T01:15Z",
+     "scoring_lines": [
+      {
+       "label": "Interceptions",
+       "value": "1",
+       "points": 2
+      },
+      {
+       "label": "Fumbles recovered",
+       "value": "1",
+       "points": 2
+      },
+      {
+       "label": "Points allowed",
+       "value": "27",
+       "points": 0
+      },
+      {
+       "label": "Yards allowed",
+       "value": "303",
+       "points": 0
+      }
+     ],
+     "touchdowns": 0,
+     "beat_projection": -2.03,
+     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/pit.png",
+     "team": "PIT"
+    },
+    {
+     "player_id": 4608686,
+     "name": "Kyle Monangai",
+     "pos": "RB",
+     "pro_team_id": 3,
+     "slot": "RB",
+     "injury_status": "ACTIVE",
+     "injury_type": null,
+     "injury_return": null,
+     "points": 16.2,
+     "projected": 17.5,
+     "played": true,
+     "game_state": "post",
+     "game_clock": null,
+     "kickoff": "2026-12-13T18:00Z",
+     "scoring_lines": [
+      {
+       "label": "Rushing yards",
+       "value": "82",
+       "points": 8.2
+      },
+      {
+       "label": "Rushing touchdowns",
+       "value": "1",
+       "points": 6
+      },
+      {
+       "label": "Receiving yards",
+       "value": "10",
+       "points": 1
+      },
+      {
+       "label": "Catches",
+       "value": "1",
+       "points": 1
+      },
+      {
+       "label": "Carries",
+       "value": "21",
+       "points": 0
+      },
+      {
+       "label": "Targets",
+       "value": "2",
+       "points": 0
+      }
+     ],
+     "touchdowns": 1,
+     "beat_projection": -1.3,
+     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/chi.png",
+     "team": "CHI"
+    },
+    {
+     "player_id": 17372,
+     "name": "Chris Boswell",
+     "pos": "K",
+     "pro_team_id": 23,
+     "slot": "K",
+     "injury_status": "ACTIVE",
+     "injury_type": null,
+     "injury_return": null,
+     "points": 11,
+     "projected": 8.73,
+     "played": true,
+     "game_state": "post",
+     "game_clock": null,
+     "kickoff": "2026-12-15T01:15Z",
+     "scoring_lines": [
+      {
+       "label": "Field goals inside 40",
+       "value": "2",
+       "points": 6
+      },
+      {
+       "label": "Field goal attempts",
+       "value": "3",
+       "points": 0
+      },
+      {
+       "label": "Other scoring",
+       "value": "",
+       "points": 5.0
+      }
+     ],
+     "touchdowns": 0,
+     "beat_projection": 2.27,
+     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/pit.png",
+     "team": "PIT"
+    },
+    {
+     "player_id": 4036133,
+     "name": "T.J. Hockenson",
+     "pos": "TE",
+     "pro_team_id": 16,
+     "slot": "TE",
+     "injury_status": "ACTIVE",
+     "injury_type": null,
+     "injury_return": null,
+     "points": 9.8,
+     "projected": 11.57,
+     "played": true,
+     "game_state": "post",
+     "game_clock": null,
+     "kickoff": "2026-12-11T01:15Z",
+     "scoring_lines": [
+      {
+       "label": "Catches",
+       "value": "5",
+       "points": 5
+      },
+      {
+       "label": "Receiving yards",
+       "value": "48",
+       "points": 4.8
+      },
+      {
+       "label": "Targets",
+       "value": "8",
+       "points": 0
+      }
+     ],
+     "touchdowns": 0,
+     "beat_projection": -1.77,
+     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/min.png",
+     "team": "MIN"
+    }
+   ],
+   "bench": [
+    {
+     "player_id": 4241389,
+     "name": "CeeDee Lamb",
+     "pos": "WR",
+     "pro_team_id": 6,
+     "slot": "BENCH",
+     "injury_status": "QUESTIONABLE",
+     "injury_type": "Ankle",
+     "injury_return": "2026-12-20",
+     "points": 0,
+     "projected": 0,
+     "played": false,
+     "game_state": null,
+     "game_clock": null,
+     "kickoff": null,
+     "scoring_lines": [],
+     "touchdowns": 0,
+     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/dal.png",
+     "team": "DAL"
+    },
+    {
+     "player_id": 4567750,
+     "name": "Emeka Egbuka",
+     "pos": "WR",
+     "pro_team_id": 27,
+     "slot": "BENCH",
+     "injury_status": "ACTIVE",
+     "injury_type": null,
+     "injury_return": null,
+     "points": 8.9,
+     "projected": 11.58,
+     "played": true,
+     "game_state": "post",
+     "game_clock": null,
+     "kickoff": "2026-12-13T18:00Z",
+     "scoring_lines": [
+      {
+       "label": "Catches",
+       "value": "5",
+       "points": 5
+      },
+      {
+       "label": "Receiving yards",
+       "value": "39",
+       "points": 3.9
+      },
+      {
+       "label": "Targets",
+       "value": "6",
+       "points": 0
+      }
+     ],
+     "touchdowns": 0,
+     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/tb.png",
+     "team": "TB"
+    },
+    {
+     "player_id": 4259545,
+     "name": "D'Andre Swift",
+     "pos": "RB",
+     "pro_team_id": 3,
+     "slot": "BENCH",
+     "injury_status": "QUESTIONABLE",
+     "injury_type": "Knee",
+     "injury_return": "2026-12-19",
+     "points": 0,
+     "projected": 0,
+     "played": true,
+     "game_state": "post",
+     "game_clock": null,
+     "kickoff": "2026-12-13T18:00Z",
+     "scoring_lines": [],
+     "touchdowns": 0,
+     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/chi.png",
+     "team": "CHI"
+    },
+    {
+     "player_id": 4696981,
+     "name": "Cam Skattebo",
+     "pos": "RB",
+     "pro_team_id": 19,
+     "slot": "BENCH",
+     "injury_status": "ACTIVE",
+     "injury_type": null,
+     "injury_return": null,
+     "points": 6.2,
+     "projected": 8.47,
+     "played": true,
+     "game_state": "post",
+     "game_clock": null,
+     "kickoff": "2026-12-13T21:25Z",
+     "scoring_lines": [
+      {
+       "label": "Rushing yards",
+       "value": "45",
+       "points": 4.5
+      },
+      {
+       "label": "Catches",
+       "value": "1",
+       "points": 1
+      },
+      {
+       "label": "Receiving yards",
+       "value": "7",
+       "points": 0.7
+      },
+      {
+       "label": "Carries",
+       "value": "11",
+       "points": 0
+      },
+      {
+       "label": "Targets",
+       "value": "1",
+       "points": 0
+      }
+     ],
+     "touchdowns": 0,
+     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/nyg.png",
+     "team": "NYG"
+    },
+    {
+     "player_id": 4575131,
+     "name": "Jacory Croskey-Merritt",
+     "pos": "RB",
+     "pro_team_id": 28,
+     "slot": "IR",
+     "injury_status": "ACTIVE",
+     "injury_type": null,
+     "injury_return": null,
+     "points": 14.4,
+     "projected": 10.25,
+     "played": true,
+     "game_state": "post",
+     "game_clock": null,
+     "kickoff": "2026-12-13T18:00Z",
+     "scoring_lines": [
+      {
+       "label": "Rushing yards",
+       "value": "130",
+       "points": 13
+      },
+      {
+       "label": "Catches",
+       "value": "1",
+       "points": 1
+      },
+      {
+       "label": "Receiving yards",
+       "value": "4",
+       "points": 0.4
+      },
+      {
+       "label": "Carries",
+       "value": "17",
+       "points": 0
+      },
+      {
+       "label": "Targets",
+       "value": "1",
+       "points": 0
+      }
+     ],
+     "touchdowns": 0,
+     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/wsh.png",
+     "team": "WSH"
+    },
+    {
+     "player_id": 3139477,
+     "name": "Patrick Mahomes",
+     "pos": "QB",
+     "pro_team_id": 12,
+     "slot": "BENCH",
+     "injury_status": "QUESTIONABLE",
+     "injury_type": "Hamstring",
+     "injury_return": "2026-12-21",
+     "points": 13.92,
+     "projected": 17.31,
+     "played": true,
+     "game_state": "post",
+     "game_clock": null,
+     "kickoff": "2026-12-13T18:00Z",
+     "scoring_lines": [
+      {
+       "label": "Passing yards",
+       "value": "243",
+       "points": 9.72
+      },
+      {
+       "label": "Passing touchdowns",
+       "value": "2",
+       "points": 8
+      },
+      {
+       "label": "Interceptions thrown",
+       "value": "2",
+       "points": -4
+      },
+      {
+       "label": "Rushing yards",
+       "value": "22",
+       "points": 2.2
+      },
+      {
+       "label": "Fumbles lost",
+       "value": "1",
+       "points": -2
+      },
+      {
+       "label": "Pass attempts",
+       "value": "34",
+       "points": 0
+      },
+      {
+       "label": "Completions",
+       "value": "19",
+       "points": 0
+      },
+      {
+       "label": "Carries",
+       "value": "4",
+       "points": 0
+      },
+      {
+       "label": "Sacked",
+       "value": "2",
+       "points": 0
+      }
+     ],
+     "touchdowns": 2,
+     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/kc.png",
+     "team": "KC"
+    },
+    {
+     "player_id": 3046439,
+     "name": "Hunter Henry",
+     "pos": "TE",
+     "pro_team_id": 17,
+     "slot": "BENCH",
+     "injury_status": "ACTIVE",
+     "injury_type": null,
+     "injury_return": null,
+     "points": 7.3,
+     "projected": 7.08,
+     "played": true,
+     "game_state": "post",
+     "game_clock": null,
+     "kickoff": "2026-12-11T01:15Z",
+     "scoring_lines": [
+      {
+       "label": "Receiving yards",
+       "value": "43",
+       "points": 4.3
+      },
+      {
+       "label": "Catches",
+       "value": "3",
+       "points": 3
+      },
+      {
+       "label": "Targets",
+       "value": "6",
+       "points": 0
+      }
+     ],
+     "touchdowns": 0,
+     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/ne.png",
+     "team": "NE"
+    },
+    {
+     "player_id": 4685512,
+     "name": "Jadarian Price",
+     "pos": "RB",
+     "pro_team_id": 26,
+     "slot": "BENCH",
+     "injury_status": "INJURY_RESERVE",
+     "injury_type": "Knee - ACL",
+     "injury_return": "2027-02-15",
+     "points": 0,
+     "projected": 0,
+     "played": true,
+     "game_state": "post",
+     "game_clock": null,
+     "kickoff": "2026-12-13T21:25Z",
+     "scoring_lines": [],
+     "touchdowns": 0,
+     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/sea.png",
+     "team": "SEA"
+    }
+   ],
+   "playing_now": 0,
+   "yet_to_play": 0,
+   "remaining_projection": 0.0,
+   "zero_point_starters": [],
+   "pickups_started": [
+    {
+     "name": "Kyle Monangai",
+     "points": 16.2,
+     "slot": "RB",
+     "week_added": 1,
+     "type": "WAIVER",
+     "date": "2026-09-11T07:29:11.581Z",
+     "bid": 0
+    },
+    {
+     "name": "Chris Boswell",
+     "points": 11,
+     "slot": "K",
+     "week_added": 7,
+     "type": "WAIVER",
+     "date": "2026-10-21T07:37:42.966Z",
+     "bid": 0
+    },
+    {
+     "name": "T.J. Hockenson",
+     "points": 9.8,
+     "slot": "TE",
+     "week_added": 11,
+     "type": "FREEAGENT",
+     "date": "2026-11-18T22:19:39.228Z",
+     "bid": 0
+    }
+   ]
+  },
+  {
+   "team_id": 4,
+   "points": 111.76,
+   "projected": 108.61,
+   "opponent_id": 3,
+   "opponent_points": 186.78,
+   "result": "L",
+   "margin": -75.02,
+   "live_projection": 108.62,
+   "win_probability": null,
+   "score_rank": 6,
+   "manager": "Tara",
+   "team_name": "Tara's Turf",
+   "optimal_points": 130.88,
+   "points_left_on_bench": 19.12,
+   "would_have_won_with_optimal": false,
+   "worst_bench_call": {
+    "benched": "Deebo Samuel Sr.",
+    "benched_points": 14.2,
+    "benched_projected": 12.28,
+    "started": "Saquon Barkley",
+    "started_points": 6.1,
+    "started_projected": 13.32,
+    "slot": "FLEX",
+    "gap": 8.1
+   },
+   "lineup_swaps": [],
+   "starters": [
+    {
+     "player_id": 3117251,
+     "name": "Christian McCaffrey",
+     "pos": "RB",
+     "pro_team_id": 25,
+     "slot": "RB",
+     "injury_status": "ACTIVE",
+     "injury_type": null,
+     "injury_return": null,
+     "points": 13.6,
+     "projected": 18.68,
+     "played": true,
+     "game_state": "post",
+     "game_clock": null,
+     "kickoff": "2026-12-13T21:25Z",
+     "scoring_lines": [
+      {
+       "label": "Rushing yards",
+       "value": "69",
+       "points": 6.9
+      },
+      {
+       "label": "Receiving yards",
+       "value": "37",
+       "points": 3.7
+      },
+      {
+       "label": "Catches",
+       "value": "3",
+       "points": 3
+      },
+      {
+       "label": "Carries",
+       "value": "16",
+       "points": 0
+      },
+      {
+       "label": "Targets",
+       "value": "4",
+       "points": 0
+      }
+     ],
+     "touchdowns": 0,
+     "beat_projection": -5.08,
+     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/sf.png",
+     "team": "SF"
+    },
+    {
+     "player_id": 3929630,
+     "name": "Saquon Barkley",
+     "pos": "RB",
+     "pro_team_id": 21,
+     "slot": "FLEX",
+     "injury_status": "ACTIVE",
+     "injury_type": null,
+     "injury_return": null,
+     "points": 6.1,
+     "projected": 13.32,
+     "played": true,
+     "game_state": "post",
+     "game_clock": null,
+     "kickoff": "2026-12-13T18:00Z",
+     "scoring_lines": [
+      {
+       "label": "Rushing yards",
+       "value": "43",
+       "points": 4.3
+      },
+      {
+       "label": "Catches",
+       "value": "1",
+       "points": 1
+      },
+      {
+       "label": "Receiving yards",
+       "value": "8",
+       "points": 0.8
+      },
+      {
+       "label": "Carries",
+       "value": "10",
+       "points": 0
+      },
+      {
+       "label": "Targets",
+       "value": "1",
+       "points": 0
+      }
+     ],
+     "touchdowns": 0,
+     "beat_projection": -7.22,
+     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/phi.png",
+     "team": "PHI"
+    },
+    {
+     "player_id": 4361307,
+     "name": "Trey McBride",
+     "pos": "TE",
+     "pro_team_id": 22,
+     "slot": "TE",
+     "injury_status": "ACTIVE",
+     "injury_type": null,
+     "injury_return": null,
+     "points": 0,
+     "projected": 0,
+     "played": false,
+     "game_state": null,
+     "game_clock": null,
+     "kickoff": null,
+     "scoring_lines": [],
+     "touchdowns": 0,
+     "beat_projection": 0,
+     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/ari.png",
+     "team": "ARI"
+    },
+    {
+     "player_id": 4361370,
+     "name": "Chris Olave",
+     "pos": "WR",
+     "pro_team_id": 18,
+     "slot": "WR",
+     "injury_status": "ACTIVE",
+     "injury_type": null,
+     "injury_return": null,
+     "points": 27.6,
+     "projected": 13.99,
+     "played": true,
+     "game_state": "post",
+     "game_clock": null,
+     "kickoff": "2026-12-13T18:00Z",
+     "scoring_lines": [
+      {
+       "label": "Receiving yards",
+       "value": "146",
+       "points": 14.6
+      },
+      {
+       "label": "Catches",
+       "value": "7",
+       "points": 7
+      },
+      {
+       "label": "Receiving touchdowns",
+       "value": "1",
+       "points": 6
+      },
+      {
+       "label": "Targets",
+       "value": "11",
+       "points": 0
+      }
+     ],
+     "touchdowns": 1,
+     "beat_projection": 13.61,
+     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/no.png",
+     "team": "NO"
+    },
+    {
+     "player_id": 4569173,
+     "name": "Rhamondre Stevenson",
+     "pos": "RB",
+     "pro_team_id": 17,
+     "slot": "RB",
+     "injury_status": "ACTIVE",
+     "injury_type": null,
+     "injury_return": null,
+     "points": 7.5,
+     "projected": 16.5,
+     "played": true,
+     "game_state": "post",
+     "game_clock": null,
+     "kickoff": "2026-12-11T01:15Z",
+     "scoring_lines": [
+      {
+       "label": "Catches",
+       "value": "4",
+       "points": 4
+      },
+      {
+       "label": "Rushing yards",
+       "value": "34",
+       "points": 3.4
+      },
+      {
+       "label": "Receiving yards",
+       "value": "1",
+       "points": 0.1
+      },
+      {
+       "label": "Carries",
+       "value": "13",
+       "points": 0
+      },
+      {
+       "label": "Targets",
+       "value": "5",
+       "points": 0
+      }
+     ],
+     "touchdowns": 0,
+     "beat_projection": -9.0,
+     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/ne.png",
+     "team": "NE"
+    },
+    {
+     "player_id": -16026,
+     "name": "Seahawks D/ST",
+     "pos": "DST",
+     "pro_team_id": 26,
+     "slot": "DST",
+     "injury_status": null,
+     "injury_type": null,
+     "injury_return": null,
+     "points": 17,
+     "projected": 8.02,
+     "played": true,
+     "game_state": "post",
+     "game_clock": null,
+     "kickoff": "2026-12-13T21:25Z",
+     "scoring_lines": [
+      {
+       "label": "Sacks",
+       "value": "6",
+       "points": 6
+      },
+      {
+       "label": "Interceptions",
+       "value": "2",
+       "points": 4
+      },
+      {
+       "label": "Held them to 7–13 points",
+       "value": "",
+       "points": 3
+      },
+      {
+       "label": "Blocked kicks",
+       "value": "1",
+       "points": 2
+      },
+      {
+       "label": "Held them to 200–299 yards",
+       "value": "",
+       "points": 2
+      },
+      {
+       "label": "Points allowed",
+       "value": "10",
+       "points": 0
+      },
+      {
+       "label": "Yards allowed",
+       "value": "219",
+       "points": 0
+      }
+     ],
+     "touchdowns": 0,
+     "beat_projection": 8.98,
+     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/sea.png",
+     "team": "SEA"
+    },
+    {
+     "player_id": 4426348,
+     "name": "Jayden Daniels",
+     "pos": "QB",
+     "pro_team_id": 28,
+     "slot": "QB",
+     "injury_status": "ACTIVE",
+     "injury_type": null,
+     "injury_return": null,
+     "points": 14.66,
+     "projected": 17.79,
+     "played": true,
+     "game_state": "post",
+     "game_clock": null,
+     "kickoff": "2026-12-13T18:00Z",
+     "scoring_lines": [
+      {
+       "label": "Rushing yards",
+       "value": "75",
+       "points": 7.5
+      },
+      {
+       "label": "Passing touchdowns",
+       "value": "1",
+       "points": 4
+      },
+      {
+       "label": "Passing yards",
+       "value": "79",
+       "points": 3.16
+      },
+      {
+       "label": "Pass attempts",
+       "value": "17",
+       "points": 0
+      },
+      {
+       "label": "Completions",
+       "value": "12",
+       "points": 0
+      },
+      {
+       "label": "Carries",
+       "value": "9",
+       "points": 0
+      },
+      {
+       "label": "Sacked",
+       "value": "3",
+       "points": 0
+      }
+     ],
+     "touchdowns": 1,
+     "beat_projection": -3.13,
+     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/wsh.png",
+     "team": "WSH"
+    },
+    {
+     "player_id": 3917232,
+     "name": "Tyler Bass",
+     "pos": "K",
+     "pro_team_id": 2,
+     "slot": "K",
+     "injury_status": "ACTIVE",
+     "injury_type": null,
+     "injury_return": null,
+     "points": 4,
+     "projected": 10.07,
+     "played": true,
+     "game_state": "post",
+     "game_clock": null,
+     "kickoff": "2026-12-14T01:20Z",
+     "scoring_lines": [
+      {
+       "label": "Extra points",
+       "value": "4",
+       "points": 4
+      },
+      {
+       "label": "Extra point attempts",
+       "value": "6",
+       "points": 0
+      }
+     ],
+     "touchdowns": 0,
+     "beat_projection": -6.07,
+     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/buf.png",
+     "team": "BUF"
+    },
+    {
+     "player_id": 4373678,
+     "name": "Khalil Shakir",
+     "pos": "WR",
+     "pro_team_id": 2,
+     "slot": "WR",
+     "injury_status": "ACTIVE",
+     "injury_type": null,
+     "injury_return": null,
+     "points": 21.3,
+     "projected": 10.24,
+     "played": true,
+     "game_state": "post",
+     "game_clock": null,
+     "kickoff": "2026-12-14T01:20Z",
+     "scoring_lines": [
+      {
+       "label": "Catches",
+       "value": "9",
+       "points": 9
+      },
+      {
+       "label": "Receiving yards",
+       "value": "68",
+       "points": 6.8
+      },
+      {
+       "label": "Receiving touchdowns",
+       "value": "1",
+       "points": 6
+      },
+      {
+       "label": "Rushing yards",
+       "value": "-5",
+       "points": -0.5
+      },
+      {
+       "label": "Carries",
+       "value": "1",
+       "points": 0
+      },
+      {
+       "label": "Targets",
+       "value": "9",
+       "points": 0
+      }
+     ],
+     "touchdowns": 1,
+     "beat_projection": 11.06,
+     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/buf.png",
+     "team": "BUF"
+    }
+   ],
+   "bench": [
+    {
+     "player_id": 4685702,
+     "name": "Quinshon Judkins",
+     "pos": "RB",
+     "pro_team_id": 5,
+     "slot": "BENCH",
+     "injury_status": "QUESTIONABLE",
+     "injury_type": "Concussion",
+     "injury_return": "2026-12-20",
+     "points": 0,
+     "projected": 0,
+     "played": true,
+     "game_state": "post",
+     "game_clock": null,
+     "kickoff": "2026-12-13T18:00Z",
+     "scoring_lines": [],
+     "touchdowns": 0,
+     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/cle.png",
+     "team": "CLE"
+    },
+    {
+     "player_id": 4432620,
+     "name": "Parker Washington",
+     "pos": "WR",
+     "pro_team_id": 30,
+     "slot": "IR",
+     "injury_status": "QUESTIONABLE",
+     "injury_type": "Shoulder - AC Joint",
+     "injury_return": "2026-12-20",
+     "points": 0,
+     "projected": 0,
+     "played": true,
+     "game_state": "post",
+     "game_clock": null,
+     "kickoff": "2026-12-15T01:15Z",
+     "scoring_lines": [],
+     "touchdowns": 0,
+     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/jax.png",
+     "team": "JAX"
+    },
+    {
+     "player_id": 2473037,
+     "name": "Jason Myers",
+     "pos": "K",
+     "pro_team_id": 26,
+     "slot": "BENCH",
+     "injury_status": "ACTIVE",
+     "injury_type": null,
+     "injury_return": null,
+     "points": 8,
+     "projected": 9.03,
+     "played": true,
+     "game_state": "post",
+     "game_clock": null,
+     "kickoff": "2026-12-13T21:25Z",
+     "scoring_lines": [
+      {
+       "label": "Extra points",
+       "value": "5",
+       "points": 5
+      },
+      {
+       "label": "Field goals inside 40",
+       "value": "1",
+       "points": 3
+      },
+      {
+       "label": "Field goal attempts",
+       "value": "1",
+       "points": 0
+      },
+      {
+       "label": "Extra point attempts",
+       "value": "5",
+       "points": 0
+      }
+     ],
+     "touchdowns": 0,
+     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/sea.png",
+     "team": "SEA"
+    },
+    {
+     "player_id": 3126486,
+     "name": "Deebo Samuel Sr.",
+     "pos": "WR",
+     "pro_team_id": 25,
+     "slot": "BENCH",
+     "injury_status": "QUESTIONABLE",
+     "injury_type": "Shoulder",
+     "injury_return": "2026-12-17",
+     "points": 14.2,
+     "projected": 12.28,
+     "played": true,
+     "game_state": "post",
+     "game_clock": null,
+     "kickoff": "2026-12-13T21:25Z",
+     "scoring_lines": [
+      {
+       "label": "Receiving yards",
+       "value": "80",
+       "points": 8
+      },
+      {
+       "label": "Catches",
+       "value": "6",
+       "points": 6
+      },
+      {
+       "label": "Rushing yards",
+       "value": "2",
+       "points": 0.2
+      },
+      {
+       "label": "Carries",
+       "value": "1",
+       "points": 0
+      },
+      {
+       "label": "Targets",
+       "value": "8",
+       "points": 0
+      }
+     ],
+     "touchdowns": 0,
+     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/sf.png",
+     "team": "SF"
+    },
+    {
+     "player_id": 3042519,
+     "name": "Aaron Jones Sr.",
+     "pos": "RB",
+     "pro_team_id": 16,
+     "slot": "BENCH",
+     "injury_status": "ACTIVE",
+     "injury_type": null,
+     "injury_return": null,
+     "points": 9.7,
+     "projected": 10.71,
+     "played": true,
+     "game_state": "post",
+     "game_clock": null,
+     "kickoff": "2026-12-11T01:15Z",
+     "scoring_lines": [
+      {
+       "label": "Rushing yards",
+       "value": "34",
+       "points": 3.4
+      },
+      {
+       "label": "Receiving yards",
+       "value": "33",
+       "points": 3.3
+      },
+      {
+       "label": "Catches",
+       "value": "3",
+       "points": 3
+      },
+      {
+       "label": "Carries",
+       "value": "10",
+       "points": 0
+      },
+      {
+       "label": "Targets",
+       "value": "4",
+       "points": 0
+      }
+     ],
+     "touchdowns": 0,
+     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/min.png",
+     "team": "MIN"
+    },
+    {
+     "player_id": 4361741,
+     "name": "Brock Purdy",
+     "pos": "QB",
+     "pro_team_id": 25,
+     "slot": "BENCH",
+     "injury_status": "ACTIVE",
+     "injury_type": null,
+     "injury_return": null,
+     "points": 19.48,
+     "projected": 19.97,
+     "played": true,
+     "game_state": "post",
+     "game_clock": null,
+     "kickoff": "2026-12-13T21:25Z",
+     "scoring_lines": [
+      {
+       "label": "Passing yards",
+       "value": "217",
+       "points": 8.68
+      },
+      {
+       "label": "Passing touchdowns",
+       "value": "2",
+       "points": 8
+      },
+      {
+       "label": "Rushing yards",
+       "value": "28",
+       "points": 2.8
+      },
+      {
+       "label": "Pass attempts",
+       "value": "28",
+       "points": 0
+      },
+      {
+       "label": "Completions",
+       "value": "20",
+       "points": 0
+      },
+      {
+       "label": "Carries",
+       "value": "8",
+       "points": 0
+      },
+      {
+       "label": "Sacked",
+       "value": "1",
+       "points": 0
+      }
+     ],
+     "touchdowns": 2,
+     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/sf.png",
+     "team": "SF"
+    },
+    {
+     "player_id": 4429059,
+     "name": "Woody Marks",
+     "pos": "RB",
+     "pro_team_id": 34,
+     "slot": "BENCH",
+     "injury_status": "ACTIVE",
+     "injury_type": null,
+     "injury_return": null,
+     "points": 8.5,
+     "projected": 10.14,
+     "played": true,
+     "game_state": "post",
+     "game_clock": null,
+     "kickoff": "2026-12-13T18:00Z",
+     "scoring_lines": [
+      {
+       "label": "Rushing yards",
+       "value": "40",
+       "points": 4
+      },
+      {
+       "label": "Catches",
+       "value": "3",
+       "points": 3
+      },
+      {
+       "label": "Receiving yards",
+       "value": "15",
+       "points": 1.5
+      },
+      {
+       "label": "Carries",
+       "value": "13",
+       "points": 0
+      },
+      {
+       "label": "Targets",
+       "value": "5",
+       "points": 0
+      }
+     ],
+     "touchdowns": 0,
+     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/hou.png",
+     "team": "HOU"
+    },
+    {
+     "player_id": -16020,
+     "name": "Jets D/ST",
+     "pos": "DST",
+     "pro_team_id": 20,
+     "slot": "BENCH",
+     "injury_status": null,
+     "injury_type": null,
+     "injury_return": null,
+     "points": 4,
+     "projected": 4.14,
+     "played": true,
+     "game_state": "post",
+     "game_clock": null,
+     "kickoff": "2026-12-13T18:00Z",
+     "scoring_lines": [
+      {
+       "label": "Sacks",
+       "value": "3",
+       "points": 3
+      },
+      {
+       "label": "Interceptions",
+       "value": "1",
+       "points": 2
+      },
+      {
+       "label": "Held them to 350–399 yards",
+       "value": "",
+       "points": -1
+      },
+      {
+       "label": "Points allowed",
+       "value": "24",
+       "points": 0
+      },
+      {
+       "label": "Yards allowed",
+       "value": "355",
+       "points": 0
+      }
+     ],
+     "touchdowns": 0,
+     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/nyj.png",
+     "team": "NYJ"
+    }
+   ],
+   "playing_now": 0,
+   "yet_to_play": 1,
+   "remaining_projection": 0.0,
+   "zero_point_starters": [
+    "Trey McBride"
+   ],
+   "pickups_started": [
+    {
+     "name": "Seahawks D/ST",
+     "points": 17,
+     "slot": "DST",
+     "week_added": 6,
+     "type": "FREEAGENT",
+     "date": "2026-10-15T21:47:20.584Z",
+     "bid": 0
+    },
+    {
+     "name": "Jayden Daniels",
+     "points": 14.66,
+     "slot": "QB",
+     "week_added": 8,
+     "type": "FREEAGENT",
+     "date": "2026-10-29T03:47:23.056Z",
+     "bid": 0
+    },
+    {
+     "name": "Tyler Bass",
+     "points": 4,
+     "slot": "K",
+     "week_added": 11,
+     "type": "FREEAGENT",
+     "date": "2026-11-20T21:51:43.265Z",
+     "bid": 0
+    },
+    {
+     "name": "Khalil Shakir",
+     "points": 21.3,
+     "slot": "WR",
+     "week_added": 13,
+     "type": "FREEAGENT",
+     "date": "2026-12-06T16:45:52.536Z",
+     "bid": 0
+    }
+   ]
+  },
+  {
+   "team_id": 3,
+   "points": 186.78,
+   "projected": 119.46,
+   "opponent_id": 4,
+   "opponent_points": 111.76,
+   "result": "W",
+   "margin": 75.02,
+   "live_projection": 119.45,
+   "win_probability": null,
+   "score_rank": 1,
+   "manager": "Maddie",
+   "team_name": "Waddle Deez Nutz",
+   "optimal_points": 196.68,
+   "points_left_on_bench": 9.9,
+   "would_have_won_with_optimal": false,
+   "worst_bench_call": {
+    "benched": "Jonathan Taylor",
+    "benched_points": 23.5,
+    "benched_projected": 17.13,
+    "started": "Tetairoa McMillan",
+    "started_points": 18.1,
+    "started_projected": 14.89,
+    "slot": "FLEX",
+    "gap": 5.4
+   },
+   "lineup_swaps": [
+    {
+     "date": "2026-12-10T17:38:44.213Z",
+     "started": "Isaiah Likely",
+     "started_points": 19.6,
+     "started_pos": "TE",
+     "benched": "Colston Loveland",
+     "benched_points": 0,
+     "benched_pos": "TE",
+     "slot": "TE",
+     "gain": 19.6
+    },
+    {
+     "date": "2026-12-10T17:38:58.020Z",
+     "started": "Zay Flowers",
+     "started_points": 18.8,
+     "started_pos": "WR",
+     "benched": "Denzel Boston",
+     "benched_points": 3.2,
+     "benched_pos": "WR",
+     "slot": "WR",
+     "gain": 15.6
+    }
+   ],
+   "starters": [
+    {
+     "player_id": 4362238,
+     "name": "Chase Brown",
+     "pos": "RB",
+     "pro_team_id": 4,
+     "slot": "RB",
+     "injury_status": "ACTIVE",
+     "injury_type": null,
+     "injury_return": null,
+     "points": 21,
+     "projected": 12.36,
+     "played": true,
+     "game_state": "post",
+     "game_clock": null,
+     "kickoff": "2026-12-13T18:00Z",
+     "scoring_lines": [
+      {
+       "label": "Rushing yards",
+       "value": "80",
+       "points": 8
+      },
+      {
+       "label": "Rushing touchdowns",
+       "value": "1",
+       "points": 6
+      },
+      {
+       "label": "Catches",
+       "value": "4",
+       "points": 4
+      },
+      {
+       "label": "Receiving yards",
+       "value": "30",
+       "points": 3
+      },
+      {
+       "label": "Carries",
+       "value": "17",
+       "points": 0
+      },
+      {
+       "label": "Targets",
+       "value": "5",
+       "points": 0
+      }
+     ],
+     "touchdowns": 1,
+     "beat_projection": 8.64,
+     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/cin.png",
+     "team": "CIN"
+    },
+    {
+     "player_id": 4595348,
+     "name": "Malik Nabers",
+     "pos": "WR",
+     "pro_team_id": 19,
+     "slot": "WR",
+     "injury_status": "ACTIVE",
+     "injury_type": null,
+     "injury_return": null,
+     "points": 13.6,
+     "projected": 13.81,
+     "played": true,
+     "game_state": "post",
+     "game_clock": null,
+     "kickoff": "2026-12-13T21:25Z",
+     "scoring_lines": [
+      {
+       "label": "Catches",
+       "value": "7",
+       "points": 7
+      },
+      {
+       "label": "Receiving yards",
+       "value": "66",
+       "points": 6.6
+      },
+      {
+       "label": "Targets",
+       "value": "9",
+       "points": 0
+      }
+     ],
+     "touchdowns": 0,
+     "beat_projection": -0.21,
+     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/nyg.png",
+     "team": "NYG"
+    },
+    {
+     "player_id": 4241416,
+     "name": "Chuba Hubbard",
+     "pos": "RB",
+     "pro_team_id": 29,
+     "slot": "RB",
+     "injury_status": "ACTIVE",
+     "injury_type": null,
+     "injury_return": null,
+     "points": 39.5,
+     "projected": 22.57,
+     "played": true,
+     "game_state": "post",
+     "game_clock": null,
+     "kickoff": "2026-12-13T18:00Z",
+     "scoring_lines": [
+      {
+       "label": "Rushing touchdowns",
+       "value": "3",
+       "points": 18
+      },
+      {
+       "label": "Rushing yards",
+       "value": "174",
+       "points": 17.4
+      },
+      {
+       "label": "Receiving yards",
+       "value": "21",
+       "points": 2.1
+      },
+      {
+       "label": "Catches",
+       "value": "2",
+       "points": 2
+      },
+      {
+       "label": "Carries",
+       "value": "31",
+       "points": 0
+      },
+      {
+       "label": "Targets",
+       "value": "2",
+       "points": 0
+      }
+     ],
+     "touchdowns": 3,
+     "beat_projection": 16.93,
+     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/car.png",
+     "team": "CAR"
+    },
+    {
+     "player_id": 4685720,
+     "name": "Bryce Young",
+     "pos": "QB",
+     "pro_team_id": 29,
+     "slot": "QB",
+     "injury_status": "ACTIVE",
+     "injury_type": null,
+     "injury_return": null,
+     "points": 28.18,
+     "projected": 17.68,
+     "played": true,
+     "game_state": "post",
+     "game_clock": null,
+     "kickoff": "2026-12-13T18:00Z",
+     "scoring_lines": [
+      {
+       "label": "Passing touchdowns",
+       "value": "4",
+       "points": 16
+      },
+      {
+       "label": "Passing yards",
+       "value": "312",
+       "points": 12.48
+      },
+      {
+       "label": "Rushing yards",
+       "value": "-3",
+       "points": -0.3
+      },
+      {
+       "label": "Pass attempts",
+       "value": "30",
+       "points": 0
+      },
+      {
+       "label": "Completions",
+       "value": "23",
+       "points": 0
+      },
+      {
+       "label": "Carries",
+       "value": "3",
+       "points": 0
+      },
+      {
+       "label": "Sacked",
+       "value": "2",
+       "points": 0
+      }
+     ],
+     "touchdowns": 4,
+     "beat_projection": 10.5,
+     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/car.png",
+     "team": "CAR"
+    },
+    {
+     "player_id": 4429615,
+     "name": "Zay Flowers",
+     "pos": "WR",
+     "pro_team_id": 33,
+     "slot": "WR",
+     "injury_status": "ACTIVE",
+     "injury_type": null,
+     "injury_return": null,
+     "points": 18.8,
+     "projected": 14.02,
+     "played": true,
+     "game_state": "post",
+     "game_clock": null,
+     "kickoff": "2026-12-13T18:00Z",
+     "scoring_lines": [
+      {
+       "label": "Receiving yards",
+       "value": "104",
+       "points": 10.4
+      },
+      {
+       "label": "Receiving touchdowns",
+       "value": "1",
+       "points": 6
+      },
+      {
+       "label": "Catches",
+       "value": "4",
+       "points": 4
+      },
+      {
+       "label": "Fumbles lost",
+       "value": "1",
+       "points": -2
+      },
+      {
+       "label": "Rushing yards",
+       "value": "4",
+       "points": 0.4
+      },
+      {
+       "label": "Carries",
+       "value": "1",
+       "points": 0
+      },
+      {
+       "label": "Targets",
+       "value": "9",
+       "points": 0
+      }
+     ],
+     "touchdowns": 1,
+     "beat_projection": 4.78,
+     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/bal.png",
+     "team": "BAL"
+    },
+    {
+     "player_id": 4361050,
+     "name": "Isaiah Likely",
+     "pos": "TE",
+     "pro_team_id": 19,
+     "slot": "TE",
+     "injury_status": "ACTIVE",
+     "injury_type": null,
+     "injury_return": null,
+     "points": 19.6,
+     "projected": 11.3,
+     "played": true,
+     "game_state": "post",
+     "game_clock": null,
+     "kickoff": "2026-12-13T21:25Z",
+     "scoring_lines": [
+      {
+       "label": "Catches",
+       "value": "7",
+       "points": 7
+      },
+      {
+       "label": "Receiving yards",
+       "value": "66",
+       "points": 6.6
+      },
+      {
+       "label": "Receiving touchdowns",
+       "value": "1",
+       "points": 6
+      },
+      {
+       "label": "Targets",
+       "value": "12",
+       "points": 0
+      }
+     ],
+     "touchdowns": 1,
+     "beat_projection": 8.3,
+     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/nyg.png",
+     "team": "NYG"
+    },
+    {
+     "player_id": 4685472,
+     "name": "Tetairoa McMillan",
+     "pos": "WR",
+     "pro_team_id": 29,
+     "slot": "FLEX",
+     "injury_status": "ACTIVE",
+     "injury_type": null,
+     "injury_return": null,
+     "points": 18.1,
+     "projected": 14.89,
+     "played": true,
+     "game_state": "post",
+     "game_clock": null,
+     "kickoff": "2026-12-13T18:00Z",
+     "scoring_lines": [
+      {
+       "label": "Receiving yards",
+       "value": "71",
+       "points": 7.1
+      },
+      {
+       "label": "Receiving touchdowns",
+       "value": "1",
+       "points": 6
+      },
+      {
+       "label": "Catches",
+       "value": "5",
+       "points": 5
+      },
+      {
+       "label": "Targets",
+       "value": "6",
+       "points": 0
+      }
+     ],
+     "touchdowns": 1,
+     "beat_projection": 3.21,
+     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/car.png",
+     "team": "CAR"
+    },
+    {
+     "player_id": -16004,
+     "name": "Bengals D/ST",
+     "pos": "DST",
+     "pro_team_id": 4,
+     "slot": "DST",
+     "injury_status": null,
+     "injury_type": null,
+     "injury_return": null,
+     "points": 14,
+     "projected": 3.36,
+     "played": true,
+     "game_state": "post",
+     "game_clock": null,
+     "kickoff": "2026-12-13T18:00Z",
+     "scoring_lines": [
+      {
+       "label": "Fumble returned for a touchdown",
+       "value": "1",
+       "points": 6
+      },
+      {
+       "label": "Interceptions",
+       "value": "2",
+       "points": 4
+      },
+      {
+       "label": "Fumbles recovered",
+       "value": "1",
+       "points": 2
+      },
+      {
+       "label": "Sacks",
+       "value": "2",
+       "points": 2
+      },
+      {
+       "label": "Points allowed",
+       "value": "20",
+       "points": 0
+      },
+      {
+       "label": "Yards allowed",
+       "value": "319",
+       "points": 0
+      }
+     ],
+     "touchdowns": 0,
+     "beat_projection": 10.64,
+     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/cin.png",
+     "team": "CIN"
+    },
+    {
+     "player_id": 17427,
+     "name": "Cairo Santos",
+     "pos": "K",
+     "pro_team_id": 3,
+     "slot": "K",
+     "injury_status": "ACTIVE",
+     "injury_type": null,
+     "injury_return": null,
+     "points": 14,
+     "projected": 9.47,
+     "played": true,
+     "game_state": "post",
+     "game_clock": null,
+     "kickoff": "2026-12-13T18:00Z",
+     "scoring_lines": [
+      {
+       "label": "Field goals from 40–49",
+       "value": "3",
+       "points": 12
+      },
+      {
+       "label": "Extra points",
+       "value": "2",
+       "points": 2
+      },
+      {
+       "label": "Field goal attempts",
+       "value": "3",
+       "points": 0
+      },
+      {
+       "label": "Extra point attempts",
+       "value": "3",
+       "points": 0
+      }
+     ],
+     "touchdowns": 0,
+     "beat_projection": 4.53,
+     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/chi.png",
+     "team": "CHI"
+    }
+   ],
+   "bench": [
+    {
+     "player_id": 4242335,
+     "name": "Jonathan Taylor",
+     "pos": "RB",
+     "pro_team_id": 11,
+     "slot": "BENCH",
+     "injury_status": "ACTIVE",
+     "injury_type": null,
+     "injury_return": null,
+     "points": 23.5,
+     "projected": 17.13,
+     "played": true,
+     "game_state": "post",
+     "game_clock": null,
+     "kickoff": "2026-12-13T18:00Z",
+     "scoring_lines": [
+      {
+       "label": "Rushing yards",
+       "value": "107",
+       "points": 10.7
+      },
+      {
+       "label": "Receiving touchdowns",
+       "value": "1",
+       "points": 6
+      },
+      {
+       "label": "Catches",
+       "value": "4",
+       "points": 4
+      },
+      {
+       "label": "Receiving yards",
+       "value": "28",
+       "points": 2.8
+      },
+      {
+       "label": "Carries",
+       "value": "31",
+       "points": 0
+      },
+      {
+       "label": "Targets",
+       "value": "4",
+       "points": 0
+      }
+     ],
+     "touchdowns": 1,
+     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/ind.png",
+     "team": "IND"
+    },
+    {
+     "player_id": 4723086,
+     "name": "Colston Loveland",
+     "pos": "TE",
+     "pro_team_id": 3,
+     "slot": "BENCH",
+     "injury_status": "OUT",
+     "injury_type": "Knee - MCL",
+     "injury_return": "2026-12-25",
+     "points": 0,
+     "projected": 0,
+     "played": true,
+     "game_state": "post",
+     "game_clock": null,
+     "kickoff": "2026-12-13T18:00Z",
+     "scoring_lines": [],
+     "touchdowns": 0,
+     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/chi.png",
+     "team": "CHI"
+    },
+    {
+     "player_id": 4372016,
+     "name": "Jaylen Waddle",
+     "pos": "WR",
+     "pro_team_id": 7,
+     "slot": "BENCH",
+     "injury_status": "ACTIVE",
+     "injury_type": null,
+     "injury_return": null,
+     "points": 9.7,
+     "projected": 9.65,
+     "played": true,
+     "game_state": "post",
+     "game_clock": null,
+     "kickoff": "2026-12-13T18:00Z",
+     "scoring_lines": [
+      {
+       "label": "Receiving yards",
+       "value": "57",
+       "points": 5.7
+      },
+      {
+       "label": "Catches",
+       "value": "4",
+       "points": 4
+      },
+      {
+       "label": "Targets",
+       "value": "4",
+       "points": 0
+      }
+     ],
+     "touchdowns": 0,
+     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/den.png",
+     "team": "DEN"
+    },
+    {
+     "player_id": 4047650,
+     "name": "DK Metcalf",
+     "pos": "WR",
+     "pro_team_id": 23,
+     "slot": "BENCH",
+     "injury_status": "ACTIVE",
+     "injury_type": null,
+     "injury_return": null,
+     "points": 12.1,
+     "projected": 9.9,
+     "played": true,
+     "game_state": "post",
+     "game_clock": null,
+     "kickoff": "2026-12-15T01:15Z",
+     "scoring_lines": [
+      {
+       "label": "Receiving yards",
+       "value": "91",
+       "points": 9.1
+      },
+      {
+       "label": "Catches",
+       "value": "3",
+       "points": 3
+      },
+      {
+       "label": "Targets",
+       "value": "6",
+       "points": 0
+      }
+     ],
+     "touchdowns": 0,
+     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/pit.png",
+     "team": "PIT"
+    },
+    {
+     "player_id": 4360078,
+     "name": "Alec Pierce",
+     "pos": "WR",
+     "pro_team_id": 11,
+     "slot": "IR",
+     "injury_status": "INJURY_RESERVE",
+     "injury_type": "Heel",
+     "injury_return": "2027-01-03",
+     "points": 0,
+     "projected": 0,
+     "played": true,
+     "game_state": "post",
+     "game_clock": null,
+     "kickoff": "2026-12-13T18:00Z",
+     "scoring_lines": [],
+     "touchdowns": 0,
+     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/ind.png",
+     "team": "IND"
+    },
+    {
+     "player_id": 4832800,
+     "name": "Denzel Boston",
+     "pos": "WR",
+     "pro_team_id": 5,
+     "slot": "BENCH",
+     "injury_status": "QUESTIONABLE",
+     "injury_type": "Concussion",
+     "injury_return": "2026-12-20",
+     "points": 3.2,
+     "projected": 11.19,
+     "played": true,
+     "game_state": "post",
+     "game_clock": null,
+     "kickoff": "2026-12-13T18:00Z",
+     "scoring_lines": [
+      {
+       "label": "Catches",
+       "value": "2",
+       "points": 2
+      },
+      {
+       "label": "Receiving yards",
+       "value": "12",
+       "points": 1.2
+      },
+      {
+       "label": "Targets",
+       "value": "2",
+       "points": 0
+      }
+     ],
+     "touchdowns": 0,
+     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/cle.png",
+     "team": "CLE"
+    },
+    {
+     "player_id": 2577417,
+     "name": "Dak Prescott",
+     "pos": "QB",
+     "pro_team_id": 6,
+     "slot": "BENCH",
+     "injury_status": "ACTIVE",
+     "injury_type": null,
+     "injury_return": null,
+     "points": 0,
+     "projected": 0,
+     "played": false,
+     "game_state": null,
+     "game_clock": null,
+     "kickoff": null,
+     "scoring_lines": [],
+     "touchdowns": 0,
+     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/dal.png",
+     "team": "DAL"
+    },
+    {
+     "player_id": 4373626,
+     "name": "Tyler Allgeier",
+     "pos": "RB",
+     "pro_team_id": 22,
+     "slot": "BENCH",
+     "injury_status": "ACTIVE",
+     "injury_type": null,
+     "injury_return": null,
+     "points": 0,
+     "projected": 0,
+     "played": false,
+     "game_state": null,
+     "game_clock": null,
+     "kickoff": null,
+     "scoring_lines": [],
+     "touchdowns": 0,
+     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/ari.png",
+     "team": "ARI"
+    }
+   ],
+   "playing_now": 0,
+   "yet_to_play": 0,
+   "remaining_projection": 0.0,
+   "zero_point_starters": [],
+   "pickups_started": [
+    {
+     "name": "Bryce Young",
+     "points": 28.18,
+     "slot": "QB",
+     "week_added": 3,
+     "type": "FREEAGENT",
+     "date": "2026-09-23T07:23:13.417Z",
+     "bid": 0
+    },
+    {
+     "name": "Bengals D/ST",
+     "points": 14,
+     "slot": "DST",
+     "week_added": 13,
+     "type": "FREEAGENT",
+     "date": "2026-12-03T02:37:32.623Z",
+     "bid": 0
+    },
+    {
+     "name": "Cairo Santos",
+     "points": 14,
+     "slot": "K",
+     "week_added": 13,
+     "type": "FREEAGENT",
+     "date": "2026-12-03T02:38:15.212Z",
+     "bid": 0
+    }
+   ]
+  },
+  {
+   "team_id": 8,
+   "points": 155.26,
+   "projected": 126.34,
+   "opponent_id": 1,
+   "opponent_points": 135.54,
+   "result": "W",
+   "margin": 19.72,
+   "live_projection": 126.32,
+   "win_probability": null,
+   "score_rank": 2,
+   "manager": "Cambri",
+   "team_name": "Cleated Rivalry",
+   "optimal_points": 192.56,
+   "points_left_on_bench": 37.3,
+   "would_have_won_with_optimal": false,
+   "worst_bench_call": {
+    "benched": "Jameson Williams",
+    "benched_points": 31.5,
+    "benched_projected": 14.58,
+    "started": "Justin Jefferson",
+    "started_points": 15.3,
+    "started_projected": 19.79,
+    "slot": "WR",
+    "gap": 16.2
+   },
+   "lineup_swaps": [
+    {
+     "date": "2026-12-13T16:16:33.398Z",
+     "started": "Travis Kelce",
+     "started_points": 23,
+     "started_pos": "TE",
+     "benched": "Tucker Kraft",
+     "benched_points": 8.7,
+     "benched_pos": "TE",
+     "slot": "TE",
+     "gain": 14.3
+    }
+   ],
+   "starters": [
+    {
+     "player_id": 4262921,
+     "name": "Justin Jefferson",
+     "pos": "WR",
+     "pro_team_id": 16,
+     "slot": "WR",
+     "injury_status": "ACTIVE",
+     "injury_type": null,
+     "injury_return": null,
+     "points": 15.3,
+     "projected": 19.79,
+     "played": true,
+     "game_state": "post",
+     "game_clock": null,
+     "kickoff": "2026-12-11T01:15Z",
+     "scoring_lines": [
+      {
+       "label": "Receiving yards",
+       "value": "83",
+       "points": 8.3
+      },
+      {
+       "label": "Catches",
+       "value": "7",
+       "points": 7
+      },
+      {
+       "label": "Targets",
+       "value": "14",
+       "points": 0
+      }
+     ],
+     "touchdowns": 0,
+     "beat_projection": -4.49,
+     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/min.png",
+     "team": "MIN"
+    },
+    {
+     "player_id": 4239996,
+     "name": "Travis Etienne Jr.",
+     "pos": "RB",
+     "pro_team_id": 18,
+     "slot": "RB",
+     "injury_status": "ACTIVE",
+     "injury_type": null,
+     "injury_return": null,
+     "points": 14.9,
+     "projected": 12.34,
+     "played": true,
+     "game_state": "post",
+     "game_clock": null,
+     "kickoff": "2026-12-13T18:00Z",
+     "scoring_lines": [
+      {
+       "label": "Rushing touchdowns",
+       "value": "1",
+       "points": 6
+      },
+      {
+       "label": "Receiving yards",
+       "value": "37",
+       "points": 3.7
+      },
+      {
+       "label": "Catches",
+       "value": "3",
+       "points": 3
+      },
+      {
+       "label": "Rushing yards",
+       "value": "22",
+       "points": 2.2
+      },
+      {
+       "label": "Carries",
+       "value": "10",
+       "points": 0
+      },
+      {
+       "label": "Targets",
+       "value": "3",
+       "points": 0
+      }
+     ],
+     "touchdowns": 1,
+     "beat_projection": 2.56,
+     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/no.png",
+     "team": "NO"
+    },
+    {
+     "player_id": 4871023,
+     "name": "Carnell Tate",
+     "pos": "WR",
+     "pro_team_id": 10,
+     "slot": "WR",
+     "injury_status": "ACTIVE",
+     "injury_type": null,
+     "injury_return": null,
+     "points": 23.2,
+     "projected": 15.1,
+     "played": true,
+     "game_state": "post",
+     "game_clock": null,
+     "kickoff": "2026-12-13T18:00Z",
+     "scoring_lines": [
+      {
+       "label": "Receiving yards",
+       "value": "112",
+       "points": 11.2
+      },
+      {
+       "label": "Receiving touchdowns",
+       "value": "1",
+       "points": 6
+      },
+      {
+       "label": "Catches",
+       "value": "6",
+       "points": 6
+      },
+      {
+       "label": "Targets",
+       "value": "11",
+       "points": 0
+      }
+     ],
+     "touchdowns": 1,
+     "beat_projection": 8.1,
+     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/ten.png",
+     "team": "TEN"
+    },
+    {
+     "player_id": 15847,
+     "name": "Travis Kelce",
+     "pos": "TE",
+     "pro_team_id": 12,
+     "slot": "TE",
+     "injury_status": "ACTIVE",
+     "injury_type": null,
+     "injury_return": null,
+     "points": 23,
+     "projected": 10.89,
+     "played": true,
+     "game_state": "post",
+     "game_clock": null,
+     "kickoff": "2026-12-13T18:00Z",
+     "scoring_lines": [
+      {
+       "label": "Receiving yards",
+       "value": "100",
+       "points": 10
+      },
+      {
+       "label": "Catches",
+       "value": "7",
+       "points": 7
+      },
+      {
+       "label": "Receiving touchdowns",
+       "value": "1",
+       "points": 6
+      },
+      {
+       "label": "Targets",
+       "value": "10",
+       "points": 0
+      }
+     ],
+     "touchdowns": 1,
+     "beat_projection": 12.11,
+     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/kc.png",
+     "team": "KC"
+    },
+    {
+     "player_id": 3916148,
+     "name": "Tony Pollard",
+     "pos": "RB",
+     "pro_team_id": 10,
+     "slot": "RB",
+     "injury_status": "ACTIVE",
+     "injury_type": null,
+     "injury_return": null,
+     "points": 24.8,
+     "projected": 16.99,
+     "played": true,
+     "game_state": "post",
+     "game_clock": null,
+     "kickoff": "2026-12-13T18:00Z",
+     "scoring_lines": [
+      {
+       "label": "Rushing yards",
+       "value": "62",
+       "points": 6.2
+      },
+      {
+       "label": "Rushing touchdowns",
+       "value": "1",
+       "points": 6
+      },
+      {
+       "label": "Receiving touchdowns",
+       "value": "1",
+       "points": 6
+      },
+      {
+       "label": "Catches",
+       "value": "5",
+       "points": 5
+      },
+      {
+       "label": "Receiving yards",
+       "value": "16",
+       "points": 1.6
+      },
+      {
+       "label": "Carries",
+       "value": "18",
+       "points": 0
+      },
+      {
+       "label": "Targets",
+       "value": "5",
+       "points": 0
+      }
+     ],
+     "touchdowns": 2,
+     "beat_projection": 7.81,
+     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/ten.png",
+     "team": "TEN"
+    },
+    {
+     "player_id": 4426385,
+     "name": "Zach Charbonnet",
+     "pos": "RB",
+     "pro_team_id": 26,
+     "slot": "FLEX",
+     "injury_status": "ACTIVE",
+     "injury_type": null,
+     "injury_return": null,
+     "points": 16.9,
+     "projected": 17.48,
+     "played": true,
+     "game_state": "post",
+     "game_clock": null,
+     "kickoff": "2026-12-13T21:25Z",
+     "scoring_lines": [
+      {
+       "label": "Rushing yards",
+       "value": "65",
+       "points": 6.5
+      },
+      {
+       "label": "Receiving touchdowns",
+       "value": "1",
+       "points": 6
+      },
+      {
+       "label": "Receiving yards",
+       "value": "24",
+       "points": 2.4
+      },
+      {
+       "label": "Catches",
+       "value": "2",
+       "points": 2
+      },
+      {
+       "label": "Carries",
+       "value": "18",
+       "points": 0
+      },
+      {
+       "label": "Targets",
+       "value": "2",
+       "points": 0
+      }
+     ],
+     "touchdowns": 1,
+     "beat_projection": -0.58,
+     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/sea.png",
+     "team": "SEA"
+    },
+    {
+     "player_id": 4426338,
+     "name": "Bo Nix",
+     "pos": "QB",
+     "pro_team_id": 7,
+     "slot": "QB",
+     "injury_status": "ACTIVE",
+     "injury_type": null,
+     "injury_return": null,
+     "points": 17.16,
+     "projected": 16.91,
+     "played": true,
+     "game_state": "post",
+     "game_clock": null,
+     "kickoff": "2026-12-13T18:00Z",
+     "scoring_lines": [
+      {
+       "label": "Passing yards",
+       "value": "314",
+       "points": 12.56
+      },
+      {
+       "label": "Passing touchdowns",
+       "value": "1",
+       "points": 4
+      },
+      {
+       "label": "Two-point pass",
+       "value": "",
+       "points": 2
+      },
+      {
+       "label": "Interceptions thrown",
+       "value": "1",
+       "points": -2
+      },
+      {
+       "label": "Rushing yards",
+       "value": "6",
+       "points": 0.6
+      },
+      {
+       "label": "Pass attempts",
+       "value": "37",
+       "points": 0
+      },
+      {
+       "label": "Completions",
+       "value": "24",
+       "points": 0
+      },
+      {
+       "label": "Carries",
+       "value": "5",
+       "points": 0
+      },
+      {
+       "label": "Sacked",
+       "value": "3",
+       "points": 0
+      }
+     ],
+     "touchdowns": 1,
+     "beat_projection": 0.25,
+     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/den.png",
+     "team": "DEN"
+    },
+    {
+     "player_id": -16025,
+     "name": "49ers D/ST",
+     "pos": "DST",
+     "pro_team_id": 25,
+     "slot": "DST",
+     "injury_status": null,
+     "injury_type": null,
+     "injury_return": null,
+     "points": 11,
+     "projected": 5.76,
+     "played": true,
+     "game_state": "post",
+     "game_clock": null,
+     "kickoff": "2026-12-13T21:25Z",
+     "scoring_lines": [
+      {
+       "label": "Interceptions",
+       "value": "2",
+       "points": 4
+      },
+      {
+       "label": "Sacks",
+       "value": "4",
+       "points": 4
+      },
+      {
+       "label": "Held them to 7–13 points",
+       "value": "",
+       "points": 3
+      },
+      {
+       "label": "Points allowed",
+       "value": "12",
+       "points": 0
+      },
+      {
+       "label": "Yards allowed",
+       "value": "323",
+       "points": 0
+      }
+     ],
+     "touchdowns": 0,
+     "beat_projection": 5.24,
+     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/sf.png",
+     "team": "SF"
+    },
+    {
+     "player_id": 4689936,
+     "name": "Jake Bates",
+     "pos": "K",
+     "pro_team_id": 8,
+     "slot": "K",
+     "injury_status": "ACTIVE",
+     "injury_type": null,
+     "injury_return": null,
+     "points": 9,
+     "projected": 11.08,
+     "played": true,
+     "game_state": "post",
+     "game_clock": null,
+     "kickoff": "2026-12-13T18:00Z",
+     "scoring_lines": [
+      {
+       "label": "Extra points",
+       "value": "4",
+       "points": 4
+      },
+      {
+       "label": "Field goal attempts",
+       "value": "1",
+       "points": 0
+      },
+      {
+       "label": "Extra point attempts",
+       "value": "4",
+       "points": 0
+      },
+      {
+       "label": "Other scoring",
+       "value": "",
+       "points": 5.0
+      }
+     ],
+     "touchdowns": 0,
+     "beat_projection": -2.08,
+     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/det.png",
+     "team": "DET"
+    }
+   ],
+   "bench": [
+    {
+     "player_id": 4426515,
+     "name": "Puka Nacua",
+     "pos": "WR",
+     "pro_team_id": 14,
+     "slot": "IR",
+     "injury_status": "INJURY_RESERVE",
+     "injury_type": "Knee - MCL",
+     "injury_return": "2027-02-15",
+     "points": 0,
+     "projected": 0,
+     "played": true,
+     "game_state": "post",
+     "game_clock": null,
+     "kickoff": "2026-12-13T21:25Z",
+     "scoring_lines": [],
+     "touchdowns": 0,
+     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/lar.png",
+     "team": "LAR"
+    },
+    {
+     "player_id": 3043078,
+     "name": "Derrick Henry",
+     "pos": "RB",
+     "pro_team_id": 33,
+     "slot": "BENCH",
+     "injury_status": "ACTIVE",
+     "injury_type": null,
+     "injury_return": null,
+     "points": 8.6,
+     "projected": 16.53,
+     "played": true,
+     "game_state": "post",
+     "game_clock": null,
+     "kickoff": "2026-12-13T18:00Z",
+     "scoring_lines": [
+      {
+       "label": "Rushing touchdowns",
+       "value": "1",
+       "points": 6
+      },
+      {
+       "label": "Rushing yards",
+       "value": "26",
+       "points": 2.6
+      },
+      {
+       "label": "Carries",
+       "value": "15",
+       "points": 0
+      },
+      {
+       "label": "Targets",
+       "value": "1",
+       "points": 0
+      }
+     ],
+     "touchdowns": 1,
+     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/bal.png",
+     "team": "BAL"
+    },
+    {
+     "player_id": 4870808,
+     "name": "Jeremiyah Love",
+     "pos": "RB",
+     "pro_team_id": 22,
+     "slot": "BENCH",
+     "injury_status": "INJURY_RESERVE",
+     "injury_type": "Ankle",
+     "injury_return": "2026-12-20",
+     "points": 0,
+     "projected": 0,
+     "played": false,
+     "game_state": null,
+     "game_clock": null,
+     "kickoff": null,
+     "scoring_lines": [],
+     "touchdowns": 0,
+     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/ari.png",
+     "team": "ARI"
+    },
+    {
+     "player_id": 4239993,
+     "name": "Tee Higgins",
+     "pos": "WR",
+     "pro_team_id": 4,
+     "slot": "BENCH",
+     "injury_status": "ACTIVE",
+     "injury_type": null,
+     "injury_return": null,
+     "points": 7.6,
+     "projected": 13.3,
+     "played": true,
+     "game_state": "post",
+     "game_clock": null,
+     "kickoff": "2026-12-13T18:00Z",
+     "scoring_lines": [
+      {
+       "label": "Receiving yards",
+       "value": "46",
+       "points": 4.6
+      },
+      {
+       "label": "Catches",
+       "value": "3",
+       "points": 3
+      },
+      {
+       "label": "Targets",
+       "value": "6",
+       "points": 0
+      }
+     ],
+     "touchdowns": 0,
+     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/cin.png",
+     "team": "CIN"
+    },
+    {
+     "player_id": 4426388,
+     "name": "Jameson Williams",
+     "pos": "WR",
+     "pro_team_id": 8,
+     "slot": "BENCH",
+     "injury_status": "ACTIVE",
+     "injury_type": null,
+     "injury_return": null,
+     "points": 31.5,
+     "projected": 14.58,
+     "played": true,
+     "game_state": "post",
+     "game_clock": null,
+     "kickoff": "2026-12-13T18:00Z",
+     "scoring_lines": [
+      {
+       "label": "Receiving yards",
+       "value": "132",
+       "points": 13.2
+      },
+      {
+       "label": "Rushing touchdowns",
+       "value": "1",
+       "points": 6
+      },
+      {
+       "label": "Receiving touchdowns",
+       "value": "1",
+       "points": 6
+      },
+      {
+       "label": "Catches",
+       "value": "6",
+       "points": 6
+      },
+      {
+       "label": "Rushing yards",
+       "value": "3",
+       "points": 0.3
+      },
+      {
+       "label": "Carries",
+       "value": "1",
+       "points": 0
+      },
+      {
+       "label": "Targets",
+       "value": "10",
+       "points": 0
+      }
+     ],
+     "touchdowns": 2,
+     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/det.png",
+     "team": "DET"
+    },
+    {
+     "player_id": 3916433,
+     "name": "Jakobi Meyers",
+     "pos": "WR",
+     "pro_team_id": 30,
+     "slot": "BENCH",
+     "injury_status": "ACTIVE",
+     "injury_type": null,
+     "injury_return": null,
+     "points": 23.8,
+     "projected": 12.54,
+     "played": true,
+     "game_state": "post",
+     "game_clock": null,
+     "kickoff": "2026-12-15T01:15Z",
+     "scoring_lines": [
+      {
+       "label": "Catches",
+       "value": "9",
+       "points": 9
+      },
+      {
+       "label": "Receiving yards",
+       "value": "88",
+       "points": 8.8
+      },
+      {
+       "label": "Receiving touchdowns",
+       "value": "1",
+       "points": 6
+      },
+      {
+       "label": "Targets",
+       "value": "12",
+       "points": 0
+      }
+     ],
+     "touchdowns": 1,
+     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/jax.png",
+     "team": "JAX"
+    },
+    {
+     "player_id": 4572680,
+     "name": "Tucker Kraft",
+     "pos": "TE",
+     "pro_team_id": 9,
+     "slot": "BENCH",
+     "injury_status": "OUT",
+     "injury_type": "Knee - MCL",
+     "injury_return": "2027-02-15",
+     "points": 8.7,
+     "projected": 7.76,
+     "played": true,
+     "game_state": "post",
+     "game_clock": null,
+     "kickoff": "2026-12-14T01:20Z",
+     "scoring_lines": [
+      {
+       "label": "Receiving yards",
+       "value": "47",
+       "points": 4.7
+      },
+      {
+       "label": "Catches",
+       "value": "4",
+       "points": 4
+      },
+      {
+       "label": "Targets",
+       "value": "4",
+       "points": 0
+      }
+     ],
+     "touchdowns": 0,
+     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/gb.png",
+     "team": "GB"
+    },
+    {
+     "player_id": 3912547,
+     "name": "Sam Darnold",
+     "pos": "QB",
+     "pro_team_id": 26,
+     "slot": "BENCH",
+     "injury_status": "ACTIVE",
+     "injury_type": null,
+     "injury_return": null,
+     "points": 29.36,
+     "projected": 12.9,
+     "played": true,
+     "game_state": "post",
+     "game_clock": null,
+     "kickoff": "2026-12-13T21:25Z",
+     "scoring_lines": [
+      {
+       "label": "Passing touchdowns",
+       "value": "5",
+       "points": 20
+      },
+      {
+       "label": "Passing yards",
+       "value": "234",
+       "points": 9.36
+      },
+      {
+       "label": "Pass attempts",
+       "value": "18",
+       "points": 0
+      },
+      {
+       "label": "Completions",
+       "value": "14",
+       "points": 0
+      },
+      {
+       "label": "Sacked",
+       "value": "2",
+       "points": 0
+      }
+     ],
+     "touchdowns": 5,
+     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/sea.png",
+     "team": "SEA"
+    }
+   ],
+   "playing_now": 0,
+   "yet_to_play": 0,
+   "remaining_projection": 0.0,
+   "zero_point_starters": [],
+   "pickups_started": [
+    {
+     "name": "Tony Pollard",
+     "points": 24.8,
+     "slot": "RB",
+     "week_added": 4,
+     "type": "WAIVER",
+     "date": "2026-10-02T07:37:48.711Z",
+     "bid": 0
+    },
+    {
+     "name": "Zach Charbonnet",
+     "points": 16.9,
+     "slot": "FLEX",
+     "week_added": 4,
+     "type": "FREEAGENT",
+     "date": "2026-10-03T22:52:27.728Z",
+     "bid": 0
+    },
+    {
+     "name": "Bo Nix",
+     "points": 17.16,
+     "slot": "QB",
+     "week_added": 11,
+     "type": "FREEAGENT",
+     "date": "2026-11-19T03:38:38.896Z",
+     "bid": 0
+    },
+    {
+     "name": "49ers D/ST",
+     "points": 11,
+     "slot": "DST",
+     "week_added": 12,
+     "type": "FREEAGENT",
+     "date": "2026-11-26T20:58:20.163Z",
+     "bid": 0
+    },
+    {
+     "name": "Jake Bates",
+     "points": 9,
+     "slot": "K",
+     "week_added": 14,
+     "type": "FREEAGENT",
+     "date": "2026-12-12T02:50:47.661Z",
+     "bid": 0
+    }
+   ]
+  },
+  {
+   "team_id": 1,
+   "points": 135.54,
+   "projected": 132.16,
+   "opponent_id": 8,
+   "opponent_points": 155.26,
+   "result": "L",
+   "margin": -19.72,
+   "live_projection": 132.15,
+   "win_probability": null,
+   "score_rank": 4,
+   "manager": "Marlee",
+   "team_name": "Amon Raw, Next Question",
+   "optimal_points": 165.54,
+   "points_left_on_bench": 30.0,
+   "would_have_won_with_optimal": true,
+   "worst_bench_call": {
+    "benched": "Tre Tucker",
+    "benched_points": 19.7,
+    "benched_projected": 8.28,
+    "started": "Josh Downs",
+    "started_points": 3.7,
+    "started_projected": 10.94,
+    "slot": "FLEX",
+    "gap": 16.0
+   },
+   "lineup_swaps": [
+    {
+     "date": "2026-12-08T14:55:59.400Z",
+     "started": "Bears D/ST",
+     "started_points": -1,
+     "started_pos": "DST",
+     "benched": "Vikings D/ST",
+     "benched_points": 13,
+     "benched_pos": "DST",
+     "slot": "DST",
+     "gain": -14
+    },
+    {
+     "date": "2026-12-08T14:56:36.371Z",
+     "started": "Josh Downs",
+     "started_points": 3.7,
+     "started_pos": "WR",
+     "benched": "David Montgomery",
+     "benched_points": 0,
+     "benched_pos": "RB",
+     "slot": "FLEX",
+     "gain": 3.7
+    }
+   ],
+   "starters": [
+    {
+     "player_id": 4374302,
+     "name": "Amon-Ra St. Brown",
+     "pos": "WR",
+     "pro_team_id": 8,
+     "slot": "WR",
+     "injury_status": "ACTIVE",
+     "injury_type": null,
+     "injury_return": null,
+     "points": 25.2,
+     "projected": 22.21,
+     "played": true,
+     "game_state": "post",
+     "game_clock": null,
+     "kickoff": "2026-12-13T18:00Z",
+     "scoring_lines": [
+      {
+       "label": "Catches",
+       "value": "10",
+       "points": 10
+      },
+      {
+       "label": "Receiving yards",
+       "value": "92",
+       "points": 9.2
+      },
+      {
+       "label": "Receiving touchdowns",
+       "value": "1",
+       "points": 6
+      },
+      {
+       "label": "Targets",
+       "value": "13",
+       "points": 0
+      }
+     ],
+     "touchdowns": 1,
+     "beat_projection": 2.99,
+     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/det.png",
+     "team": "DET"
+    },
+    {
+     "player_id": 4379399,
+     "name": "James Cook III",
+     "pos": "RB",
+     "pro_team_id": 2,
+     "slot": "RB",
+     "injury_status": "ACTIVE",
+     "injury_type": null,
+     "injury_return": null,
+     "points": 26.7,
+     "projected": 17.5,
+     "played": true,
+     "game_state": "post",
+     "game_clock": null,
+     "kickoff": "2026-12-14T01:20Z",
+     "scoring_lines": [
+      {
+       "label": "Rushing yards",
+       "value": "96",
+       "points": 9.6
+      },
+      {
+       "label": "Rushing touchdowns",
+       "value": "1",
+       "points": 6
+      },
+      {
+       "label": "Receiving touchdowns",
+       "value": "1",
+       "points": 6
+      },
+      {
+       "label": "Catches",
+       "value": "3",
+       "points": 3
+      },
+      {
+       "label": "Receiving yards",
+       "value": "21",
+       "points": 2.1
+      },
+      {
+       "label": "Carries",
+       "value": "14",
+       "points": 0
+      },
+      {
+       "label": "Targets",
+       "value": "3",
+       "points": 0
+      }
+     ],
+     "touchdowns": 2,
+     "beat_projection": 9.2,
+     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/buf.png",
+     "team": "BUF"
+    },
+    {
+     "player_id": 3915416,
+     "name": "DJ Moore",
+     "pos": "WR",
+     "pro_team_id": 2,
+     "slot": "WR",
+     "injury_status": "ACTIVE",
+     "injury_type": null,
+     "injury_return": null,
+     "points": 20,
+     "projected": 12.09,
+     "played": true,
+     "game_state": "post",
+     "game_clock": null,
+     "kickoff": "2026-12-14T01:20Z",
+     "scoring_lines": [
+      {
+       "label": "Receiving yards",
+       "value": "98",
+       "points": 9.8
+      },
+      {
+       "label": "Catches",
+       "value": "7",
+       "points": 7
+      },
+      {
+       "label": "Receiving touchdowns",
+       "value": "1",
+       "points": 6
+      },
+      {
+       "label": "Fumbles lost",
+       "value": "1",
+       "points": -2
+      },
+      {
+       "label": "Rushing yards",
+       "value": "-8",
+       "points": -0.8
+      },
+      {
+       "label": "Carries",
+       "value": "1",
+       "points": 0
+      },
+      {
+       "label": "Targets",
+       "value": "8",
+       "points": 0
+      }
+     ],
+     "touchdowns": 1,
+     "beat_projection": 7.91,
+     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/buf.png",
+     "team": "BUF"
+    },
+    {
+     "player_id": 3040151,
+     "name": "George Kittle",
+     "pos": "TE",
+     "pro_team_id": 25,
+     "slot": "TE",
+     "injury_status": "ACTIVE",
+     "injury_type": null,
+     "injury_return": null,
+     "points": 11,
+     "projected": 13.44,
+     "played": true,
+     "game_state": "post",
+     "game_clock": null,
+     "kickoff": "2026-12-13T21:25Z",
+     "scoring_lines": [
+      {
+       "label": "Receiving touchdowns",
+       "value": "1",
+       "points": 6
+      },
+      {
+       "label": "Catches",
+       "value": "3",
+       "points": 3
+      },
+      {
+       "label": "Receiving yards",
+       "value": "20",
+       "points": 2
+      },
+      {
+       "label": "Targets",
+       "value": "4",
+       "points": 0
+      }
+     ],
+     "touchdowns": 1,
+     "beat_projection": -2.44,
+     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/sf.png",
+     "team": "SF"
+    },
+    {
+     "player_id": 3046779,
+     "name": "Jared Goff",
+     "pos": "QB",
+     "pro_team_id": 8,
+     "slot": "QB",
+     "injury_status": "ACTIVE",
+     "injury_type": null,
+     "injury_return": null,
+     "points": 25.84,
+     "projected": 22.13,
+     "played": true,
+     "game_state": "post",
+     "game_clock": null,
+     "kickoff": "2026-12-13T18:00Z",
+     "scoring_lines": [
+      {
+       "label": "Passing yards",
+       "value": "286",
+       "points": 11.44
+      },
+      {
+       "label": "Passing touchdowns",
+       "value": "2",
+       "points": 8
+      },
+      {
+       "label": "Rushing touchdowns",
+       "value": "1",
+       "points": 6
+      },
+      {
+       "label": "Rushing yards",
+       "value": "4",
+       "points": 0.4
+      },
+      {
+       "label": "Pass attempts",
+       "value": "33",
+       "points": 0
+      },
+      {
+       "label": "Completions",
+       "value": "24",
+       "points": 0
+      },
+      {
+       "label": "Carries",
+       "value": "6",
+       "points": 0
+      },
+      {
+       "label": "Sacked",
+       "value": "1",
+       "points": 0
+      }
+     ],
+     "touchdowns": 3,
+     "beat_projection": 3.71,
+     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/det.png",
+     "team": "DET"
+    },
+    {
+     "player_id": 4567104,
+     "name": "Will Reichard",
+     "pos": "K",
+     "pro_team_id": 16,
+     "slot": "K",
+     "injury_status": "ACTIVE",
+     "injury_type": null,
+     "injury_return": null,
+     "points": 6,
+     "projected": 10.04,
+     "played": true,
+     "game_state": "post",
+     "game_clock": null,
+     "kickoff": "2026-12-11T01:15Z",
+     "scoring_lines": [
+      {
+       "label": "Extra points",
+       "value": "1",
+       "points": 1
+      },
+      {
+       "label": "Field goal attempts",
+       "value": "1",
+       "points": 0
+      },
+      {
+       "label": "Extra point attempts",
+       "value": "1",
+       "points": 0
+      },
+      {
+       "label": "Other scoring",
+       "value": "",
+       "points": 5.0
+      }
+     ],
+     "touchdowns": 0,
+     "beat_projection": -4.04,
+     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/min.png",
+     "team": "MIN"
+    },
+    {
+     "player_id": 4047365,
+     "name": "Josh Jacobs",
+     "pos": "RB",
+     "pro_team_id": 9,
+     "slot": "RB",
+     "injury_status": "ACTIVE",
+     "injury_type": null,
+     "injury_return": null,
+     "points": 18.1,
+     "projected": 15.57,
+     "played": true,
+     "game_state": "post",
+     "game_clock": null,
+     "kickoff": "2026-12-14T01:20Z",
+     "scoring_lines": [
+      {
+       "label": "Rushing yards",
+       "value": "76",
+       "points": 7.6
+      },
+      {
+       "label": "Rushing touchdowns",
+       "value": "1",
+       "points": 6
+      },
+      {
+       "label": "Catches",
+       "value": "3",
+       "points": 3
+      },
+      {
+       "label": "Receiving yards",
+       "value": "15",
+       "points": 1.5
+      },
+      {
+       "label": "Carries",
+       "value": "19",
+       "points": 0
+      },
+      {
+       "label": "Targets",
+       "value": "3",
+       "points": 0
+      }
+     ],
+     "touchdowns": 1,
+     "beat_projection": 2.53,
+     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/gb.png",
+     "team": "GB"
+    },
+    {
+     "player_id": -16003,
+     "name": "Bears D/ST",
+     "pos": "DST",
+     "pro_team_id": 3,
+     "slot": "DST",
+     "injury_status": null,
+     "injury_type": null,
+     "injury_return": null,
+     "points": -1,
+     "projected": 8.24,
+     "played": true,
+     "game_state": "post",
+     "game_clock": null,
+     "kickoff": "2026-12-13T18:00Z",
+     "scoring_lines": [
+      {
+       "label": "Gave up 400–449 yards",
+       "value": "",
+       "points": -3
+      },
+      {
+       "label": "Sacks",
+       "value": "2",
+       "points": 2
+      },
+      {
+       "label": "Points allowed",
+       "value": "23",
+       "points": 0
+      },
+      {
+       "label": "Yards allowed",
+       "value": "405",
+       "points": 0
+      }
+     ],
+     "touchdowns": 0,
+     "beat_projection": -9.24,
+     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/chi.png",
+     "team": "CHI"
+    },
+    {
+     "player_id": 4688813,
+     "name": "Josh Downs",
+     "pos": "WR",
+     "pro_team_id": 12,
+     "slot": "FLEX",
+     "injury_status": "ACTIVE",
+     "injury_type": null,
+     "injury_return": null,
+     "points": 3.7,
+     "projected": 10.94,
+     "played": true,
+     "game_state": "post",
+     "game_clock": null,
+     "kickoff": "2026-12-13T18:00Z",
+     "scoring_lines": [
+      {
+       "label": "Catches",
+       "value": "2",
+       "points": 2
+      },
+      {
+       "label": "Receiving yards",
+       "value": "17",
+       "points": 1.7
+      },
+      {
+       "label": "Targets",
+       "value": "5",
+       "points": 0
+      }
+     ],
+     "touchdowns": 0,
+     "beat_projection": -7.24,
+     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/kc.png",
+     "team": "KC"
+    }
+   ],
+   "bench": [
+    {
+     "player_id": 4426354,
+     "name": "George Pickens",
+     "pos": "WR",
+     "pro_team_id": 6,
+     "slot": "BENCH",
+     "injury_status": "ACTIVE",
+     "injury_type": null,
+     "injury_return": null,
+     "points": 0,
+     "projected": 0,
+     "played": false,
+     "game_state": null,
+     "game_clock": null,
+     "kickoff": null,
+     "scoring_lines": [],
+     "touchdowns": 0,
+     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/dal.png",
+     "team": "DAL"
+    },
+    {
+     "player_id": 4361579,
+     "name": "Javonte Williams",
+     "pos": "RB",
+     "pro_team_id": 6,
+     "slot": "BENCH",
+     "injury_status": "QUESTIONABLE",
+     "injury_type": "Ankle",
+     "injury_return": "2026-12-20",
+     "points": 0,
+     "projected": 0,
+     "played": false,
+     "game_state": null,
+     "game_clock": null,
+     "kickoff": null,
+     "scoring_lines": [],
+     "touchdowns": 0,
+     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/dal.png",
+     "team": "DAL"
+    },
+    {
+     "player_id": -16016,
+     "name": "Vikings D/ST",
+     "pos": "DST",
+     "pro_team_id": 16,
+     "slot": "BENCH",
+     "injury_status": null,
+     "injury_type": null,
+     "injury_return": null,
+     "points": 13,
+     "projected": 7.49,
+     "played": true,
+     "game_state": "post",
+     "game_clock": null,
+     "kickoff": "2026-12-11T01:15Z",
+     "scoring_lines": [
+      {
+       "label": "Interceptions",
+       "value": "2",
+       "points": 4
+      },
+      {
+       "label": "Held them to 7–13 points",
+       "value": "",
+       "points": 3
+      },
+      {
+       "label": "Sacks",
+       "value": "3",
+       "points": 3
+      },
+      {
+       "label": "Held them to 100–199 yards",
+       "value": "",
+       "points": 3
+      },
+      {
+       "label": "Points allowed",
+       "value": "9",
+       "points": 0
+      },
+      {
+       "label": "Yards allowed",
+       "value": "193",
+       "points": 0
+      }
+     ],
+     "touchdowns": 0,
+     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/min.png",
+     "team": "MIN"
+    },
+    {
+     "player_id": 4428718,
+     "name": "Tre Tucker",
+     "pos": "WR",
+     "pro_team_id": 13,
+     "slot": "BENCH",
+     "injury_status": "ACTIVE",
+     "injury_type": null,
+     "injury_return": null,
+     "points": 19.7,
+     "projected": 8.28,
+     "played": true,
+     "game_state": "post",
+     "game_clock": null,
+     "kickoff": "2026-12-13T21:05Z",
+     "scoring_lines": [
+      {
+       "label": "Receiving yards",
+       "value": "87",
+       "points": 8.7
+      },
+      {
+       "label": "Receiving touchdowns",
+       "value": "1",
+       "points": 6
+      },
+      {
+       "label": "Catches",
+       "value": "5",
+       "points": 5
+      },
+      {
+       "label": "Targets",
+       "value": "7",
+       "points": 0
+      }
+     ],
+     "touchdowns": 1,
+     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/lv.png",
+     "team": "LV"
+    },
+    {
+     "player_id": 4569559,
+     "name": "Devaughn Vele",
+     "pos": "WR",
+     "pro_team_id": 18,
+     "slot": "BENCH",
+     "injury_status": "ACTIVE",
+     "injury_type": null,
+     "injury_return": null,
+     "points": 6.1,
+     "projected": 8.54,
+     "played": true,
+     "game_state": "post",
+     "game_clock": null,
+     "kickoff": "2026-12-13T18:00Z",
+     "scoring_lines": [
+      {
+       "label": "Receiving yards",
+       "value": "31",
+       "points": 3.1
+      },
+      {
+       "label": "Catches",
+       "value": "3",
+       "points": 3
+      },
+      {
+       "label": "Targets",
+       "value": "4",
+       "points": 0
+      }
+     ],
+     "touchdowns": 0,
+     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/no.png",
+     "team": "NO"
+    },
+    {
+     "player_id": 5083754,
+     "name": "Ryan Flournoy",
+     "pos": "WR",
+     "pro_team_id": 6,
+     "slot": "BENCH",
+     "injury_status": "ACTIVE",
+     "injury_type": null,
+     "injury_return": null,
+     "points": 0,
+     "projected": 0,
+     "played": false,
+     "game_state": null,
+     "game_clock": null,
+     "kickoff": null,
+     "scoring_lines": [],
+     "touchdowns": 0,
+     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/dal.png",
+     "team": "DAL"
+    },
+    {
+     "player_id": 4035538,
+     "name": "David Montgomery",
+     "pos": "RB",
+     "pro_team_id": 34,
+     "slot": "BENCH",
+     "injury_status": "INJURY_RESERVE",
+     "injury_type": "Foot",
+     "injury_return": "2027-02-15",
+     "points": 0,
+     "projected": 0,
+     "played": true,
+     "game_state": "post",
+     "game_clock": null,
+     "kickoff": "2026-12-13T18:00Z",
+     "scoring_lines": [],
+     "touchdowns": 0,
+     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/hou.png",
+     "team": "HOU"
+    }
+   ],
+   "playing_now": 0,
+   "yet_to_play": 0,
+   "remaining_projection": 0.0,
+   "zero_point_starters": [],
+   "pickups_started": [
+    {
+     "name": "Will Reichard",
+     "points": 6,
+     "slot": "K",
+     "week_added": 4,
+     "type": "FREEAGENT",
+     "date": "2026-10-01T01:31:12.954Z",
+     "bid": 0
+    },
+    {
+     "name": "Josh Jacobs",
+     "points": 18.1,
+     "slot": "RB",
+     "week_added": 6,
+     "type": "FREEAGENT",
+     "date": "2026-10-16T20:01:43.452Z",
+     "bid": 0
+    },
+    {
+     "name": "Bears D/ST",
+     "points": -1,
+     "slot": "DST",
+     "week_added": 9,
+     "type": "FREEAGENT",
+     "date": "2026-11-04T22:36:34.954Z",
+     "bid": 0
+    },
+    {
+     "name": "Josh Downs",
+     "points": 3.7,
+     "slot": "FLEX",
+     "week_added": 10,
+     "type": "WAIVER",
+     "date": "2026-11-11T08:06:11.917Z",
+     "bid": 0
+    }
+   ]
+  },
+  {
+   "team_id": 6,
+   "points": 104.38,
+   "projected": 105.41,
+   "opponent_id": 5,
+   "opponent_points": 95.16,
+   "result": "W",
+   "margin": 9.22,
+   "live_projection": 105.4,
+   "win_probability": null,
+   "score_rank": 7,
+   "manager": "Kyra",
+   "team_name": "(Foot)Balls Deep",
+   "optimal_points": 113.78,
+   "points_left_on_bench": 9.4,
+   "would_have_won_with_optimal": false,
+   "worst_bench_call": {
+    "benched": "Jaylen Warren",
+    "benched_points": 9.4,
+    "benched_projected": 12.92,
+    "started": "Jahmyr Gibbs",
+    "started_points": 0,
+    "started_projected": 0,
+    "slot": "RB",
+    "gap": 9.4
+   },
+   "lineup_swaps": [
+    {
+     "date": "2026-12-09T22:18:09.379Z",
+     "started": "Omarion Hampton",
+     "started_points": 12.9,
+     "started_pos": "RB",
+     "benched": "Kyren Williams",
+     "benched_points": 3.5,
+     "benched_pos": "RB",
+     "slot": "RB",
+     "gain": 9.4
+    },
+    {
+     "date": "2026-12-09T22:18:16.586Z",
+     "started": "Garrett Wilson",
+     "started_points": 9.6,
+     "started_pos": "WR",
+     "benched": "Malachi Fields",
+     "benched_points": 0,
+     "benched_pos": "WR",
+     "slot": "WR",
+     "gain": 9.6
+    }
+   ],
+   "starters": [
+    {
+     "player_id": 4429795,
+     "name": "Jahmyr Gibbs",
+     "pos": "RB",
+     "pro_team_id": 8,
+     "slot": "RB",
+     "injury_status": "QUESTIONABLE",
+     "injury_type": "Ankle",
+     "injury_return": "2026-12-20",
+     "points": 0,
+     "projected": 0,
+     "played": true,
+     "game_state": "post",
+     "game_clock": null,
+     "kickoff": "2026-12-13T18:00Z",
+     "scoring_lines": [],
+     "touchdowns": 0,
+     "beat_projection": 0,
+     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/det.png",
+     "team": "DET"
+    },
+    {
+     "player_id": 4426502,
+     "name": "Drake London",
+     "pos": "WR",
+     "pro_team_id": 1,
+     "slot": "WR",
+     "injury_status": "ACTIVE",
+     "injury_type": null,
+     "injury_return": null,
+     "points": 26.6,
+     "projected": 13.45,
+     "played": true,
+     "game_state": "post",
+     "game_clock": null,
+     "kickoff": "2026-12-13T18:00Z",
+     "scoring_lines": [
+      {
+       "label": "Receiving yards",
+       "value": "126",
+       "points": 12.6
+      },
+      {
+       "label": "Catches",
+       "value": "8",
+       "points": 8
+      },
+      {
+       "label": "Receiving touchdowns",
+       "value": "1",
+       "points": 6
+      },
+      {
+       "label": "Targets",
+       "value": "12",
+       "points": 0
+      }
+     ],
+     "touchdowns": 1,
+     "beat_projection": 13.15,
+     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/atl.png",
+     "team": "ATL"
+    },
+    {
+     "player_id": 4569618,
+     "name": "Garrett Wilson",
+     "pos": "WR",
+     "pro_team_id": 20,
+     "slot": "WR",
+     "injury_status": "ACTIVE",
+     "injury_type": null,
+     "injury_return": null,
+     "points": 9.6,
+     "projected": 13.01,
+     "played": true,
+     "game_state": "post",
+     "game_clock": null,
+     "kickoff": "2026-12-13T18:00Z",
+     "scoring_lines": [
+      {
+       "label": "Catches",
+       "value": "5",
+       "points": 5
+      },
+      {
+       "label": "Receiving yards",
+       "value": "46",
+       "points": 4.6
+      },
+      {
+       "label": "Targets",
+       "value": "8",
+       "points": 0
+      }
+     ],
+     "touchdowns": 0,
+     "beat_projection": -3.41,
+     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/nyj.png",
+     "team": "NYJ"
+    },
+    {
+     "player_id": 3915511,
+     "name": "Joe Burrow",
+     "pos": "QB",
+     "pro_team_id": 4,
+     "slot": "QB",
+     "injury_status": "ACTIVE",
+     "injury_type": null,
+     "injury_return": null,
+     "points": 14.68,
+     "projected": 18.57,
+     "played": true,
+     "game_state": "post",
+     "game_clock": null,
+     "kickoff": "2026-12-13T18:00Z",
+     "scoring_lines": [
+      {
+       "label": "Passing yards",
+       "value": "217",
+       "points": 8.68
+      },
+      {
+       "label": "Rushing touchdowns",
+       "value": "1",
+       "points": 6
+      },
+      {
+       "label": "Rushing yards",
+       "value": "20",
+       "points": 2
+      },
+      {
+       "label": "Fumbles lost",
+       "value": "1",
+       "points": -2
+      },
+      {
+       "label": "Pass attempts",
+       "value": "31",
+       "points": 0
+      },
+      {
+       "label": "Completions",
+       "value": "20",
+       "points": 0
+      },
+      {
+       "label": "Carries",
+       "value": "6",
+       "points": 0
+      },
+      {
+       "label": "Sacked",
+       "value": "2",
+       "points": 0
+      }
+     ],
+     "touchdowns": 1,
+     "beat_projection": -3.89,
+     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/cin.png",
+     "team": "CIN"
+    },
+    {
+     "player_id": 5083076,
+     "name": "Harold Fannin Jr.",
+     "pos": "TE",
+     "pro_team_id": 5,
+     "slot": "TE",
+     "injury_status": "ACTIVE",
+     "injury_type": null,
+     "injury_return": null,
+     "points": 16.5,
+     "projected": 11.14,
+     "played": true,
+     "game_state": "post",
+     "game_clock": null,
+     "kickoff": "2026-12-13T18:00Z",
+     "scoring_lines": [
+      {
+       "label": "Receiving touchdowns",
+       "value": "1",
+       "points": 6
+      },
+      {
+       "label": "Catches",
+       "value": "6",
+       "points": 6
+      },
+      {
+       "label": "Receiving yards",
+       "value": "45",
+       "points": 4.5
+      },
+      {
+       "label": "Targets",
+       "value": "7",
+       "points": 0
+      }
+     ],
+     "touchdowns": 1,
+     "beat_projection": 5.36,
+     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/cle.png",
+     "team": "CLE"
+    },
+    {
+     "player_id": 4429096,
+     "name": "Blake Corum",
+     "pos": "RB",
+     "pro_team_id": 14,
+     "slot": "FLEX",
+     "injury_status": "ACTIVE",
+     "injury_type": null,
+     "injury_return": null,
+     "points": 12.1,
+     "projected": 17.2,
+     "played": true,
+     "game_state": "post",
+     "game_clock": null,
+     "kickoff": "2026-12-13T21:25Z",
+     "scoring_lines": [
+      {
+       "label": "Rushing yards",
+       "value": "93",
+       "points": 9.3
+      },
+      {
+       "label": "Receiving yards",
+       "value": "18",
+       "points": 1.8
+      },
+      {
+       "label": "Catches",
+       "value": "1",
+       "points": 1
+      },
+      {
+       "label": "Carries",
+       "value": "11",
+       "points": 0
+      },
+      {
+       "label": "Targets",
+       "value": "1",
+       "points": 0
+      }
+     ],
+     "touchdowns": 0,
+     "beat_projection": -5.1,
+     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/lar.png",
+     "team": "LAR"
+    },
+    {
+     "player_id": 4686361,
+     "name": "Cam Little",
+     "pos": "K",
+     "pro_team_id": 30,
+     "slot": "K",
+     "injury_status": "ACTIVE",
+     "injury_type": null,
+     "injury_return": null,
+     "points": 9,
+     "projected": 10.41,
+     "played": true,
+     "game_state": "post",
+     "game_clock": null,
+     "kickoff": "2026-12-15T01:15Z",
+     "scoring_lines": [
+      {
+       "label": "Field goals inside 40",
+       "value": "2",
+       "points": 6
+      },
+      {
+       "label": "Extra points",
+       "value": "3",
+       "points": 3
+      },
+      {
+       "label": "Field goal attempts",
+       "value": "2",
+       "points": 0
+      },
+      {
+       "label": "Extra point attempts",
+       "value": "3",
+       "points": 0
+      }
+     ],
+     "touchdowns": 0,
+     "beat_projection": -1.41,
+     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/jax.png",
+     "team": "JAX"
+    },
+    {
+     "player_id": -16007,
+     "name": "Broncos D/ST",
+     "pos": "DST",
+     "pro_team_id": 7,
+     "slot": "DST",
+     "injury_status": null,
+     "injury_type": null,
+     "injury_return": null,
+     "points": 3,
+     "projected": 5.73,
+     "played": true,
+     "game_state": "post",
+     "game_clock": null,
+     "kickoff": "2026-12-13T18:00Z",
+     "scoring_lines": [
+      {
+       "label": "Held them to 200–299 yards",
+       "value": "",
+       "points": 2
+      },
+      {
+       "label": "Sacks",
+       "value": "1",
+       "points": 1
+      },
+      {
+       "label": "Points allowed",
+       "value": "22",
+       "points": 0
+      },
+      {
+       "label": "Yards allowed",
+       "value": "299",
+       "points": 0
+      }
+     ],
+     "touchdowns": 0,
+     "beat_projection": -2.73,
+     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/den.png",
+     "team": "DEN"
+    },
+    {
+     "player_id": 4685382,
+     "name": "Omarion Hampton",
+     "pos": "RB",
+     "pro_team_id": 24,
+     "slot": "RB",
+     "injury_status": "ACTIVE",
+     "injury_type": null,
+     "injury_return": null,
+     "points": 12.9,
+     "projected": 15.9,
+     "played": true,
+     "game_state": "post",
+     "game_clock": null,
+     "kickoff": "2026-12-13T21:05Z",
+     "scoring_lines": [
+      {
+       "label": "Rushing touchdowns",
+       "value": "1",
+       "points": 6
+      },
+      {
+       "label": "Rushing yards",
+       "value": "52",
+       "points": 5.2
+      },
+      {
+       "label": "Catches",
+       "value": "1",
+       "points": 1
+      },
+      {
+       "label": "Receiving yards",
+       "value": "7",
+       "points": 0.7
+      },
+      {
+       "label": "Carries",
+       "value": "16",
+       "points": 0
+      },
+      {
+       "label": "Targets",
+       "value": "1",
+       "points": 0
+      }
+     ],
+     "touchdowns": 1,
+     "beat_projection": -3.0,
+     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/lac.png",
+     "team": "LAC"
+    }
+   ],
+   "bench": [
+    {
+     "player_id": 4047646,
+     "name": "A.J. Brown",
+     "pos": "WR",
+     "pro_team_id": 17,
+     "slot": "IR",
+     "injury_status": "INJURY_RESERVE",
+     "injury_type": "Hamstring",
+     "injury_return": "2026-12-27",
+     "points": 0,
+     "projected": 0,
+     "played": true,
+     "game_state": "post",
+     "game_clock": null,
+     "kickoff": "2026-12-11T01:15Z",
+     "scoring_lines": [],
+     "touchdowns": 0,
+     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/ne.png",
+     "team": "NE"
+    },
+    {
+     "player_id": 4430737,
+     "name": "Kyren Williams",
+     "pos": "RB",
+     "pro_team_id": 14,
+     "slot": "BENCH",
+     "injury_status": "ACTIVE",
+     "injury_type": null,
+     "injury_return": null,
+     "points": 3.5,
+     "projected": 12.18,
+     "played": true,
+     "game_state": "post",
+     "game_clock": null,
+     "kickoff": "2026-12-13T21:25Z",
+     "scoring_lines": [
+      {
+       "label": "Rushing yards",
+       "value": "35",
+       "points": 3.5
+      },
+      {
+       "label": "Carries",
+       "value": "6",
+       "points": 0
+      }
+     ],
+     "touchdowns": 0,
+     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/lar.png",
+     "team": "LAR"
+    },
+    {
+     "player_id": 4431459,
+     "name": "Tyler Warren",
+     "pos": "TE",
+     "pro_team_id": 11,
+     "slot": "BENCH",
+     "injury_status": "ACTIVE",
+     "injury_type": null,
+     "injury_return": null,
+     "points": 6.4,
+     "projected": 8.87,
+     "played": true,
+     "game_state": "post",
+     "game_clock": null,
+     "kickoff": "2026-12-13T18:00Z",
+     "scoring_lines": [
+      {
+       "label": "Receiving yards",
+       "value": "34",
+       "points": 3.4
+      },
+      {
+       "label": "Catches",
+       "value": "3",
+       "points": 3
+      },
+      {
+       "label": "Targets",
+       "value": "6",
+       "points": 0
+      }
+     ],
+     "touchdowns": 0,
+     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/ind.png",
+     "team": "IND"
+    },
+    {
+     "player_id": 4569987,
+     "name": "Jaylen Warren",
+     "pos": "RB",
+     "pro_team_id": 23,
+     "slot": "BENCH",
+     "injury_status": "ACTIVE",
+     "injury_type": null,
+     "injury_return": null,
+     "points": 9.4,
+     "projected": 12.92,
+     "played": true,
+     "game_state": "post",
+     "game_clock": null,
+     "kickoff": "2026-12-15T01:15Z",
+     "scoring_lines": [
+      {
+       "label": "Rushing yards",
+       "value": "42",
+       "points": 4.2
+      },
+      {
+       "label": "Catches",
+       "value": "3",
+       "points": 3
+      },
+      {
+       "label": "Receiving yards",
+       "value": "22",
+       "points": 2.2
+      },
+      {
+       "label": "Carries",
+       "value": "13",
+       "points": 0
+      },
+      {
+       "label": "Targets",
+       "value": "5",
+       "points": 0
+      }
+     ],
+     "touchdowns": 0,
+     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/pit.png",
+     "team": "PIT"
+    },
+    {
+     "player_id": 12483,
+     "name": "Matthew Stafford",
+     "pos": "QB",
+     "pro_team_id": 14,
+     "slot": "BENCH",
+     "injury_status": "ACTIVE",
+     "injury_type": null,
+     "injury_return": null,
+     "points": 5.04,
+     "projected": 12.67,
+     "played": true,
+     "game_state": "post",
+     "game_clock": null,
+     "kickoff": "2026-12-13T21:25Z",
+     "scoring_lines": [
+      {
+       "label": "Passing yards",
+       "value": "236",
+       "points": 9.44
+      },
+      {
+       "label": "Interceptions thrown",
+       "value": "2",
+       "points": -4
+      },
+      {
+       "label": "Rushing yards",
+       "value": "-4",
+       "points": -0.4
+      },
+      {
+       "label": "Pass attempts",
+       "value": "34",
+       "points": 0
+      },
+      {
+       "label": "Completions",
+       "value": "20",
+       "points": 0
+      },
+      {
+       "label": "Carries",
+       "value": "1",
+       "points": 0
+      },
+      {
+       "label": "Sacked",
+       "value": "4",
+       "points": 0
+      }
+     ],
+     "touchdowns": 0,
+     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/lar.png",
+     "team": "LAR"
+    },
+    {
+     "player_id": 15818,
+     "name": "Keenan Allen",
+     "pos": "WR",
+     "pro_team_id": 25,
+     "slot": "BENCH",
+     "injury_status": "ACTIVE",
+     "injury_type": null,
+     "injury_return": null,
+     "points": 5.9,
+     "projected": 8.39,
+     "played": true,
+     "game_state": "post",
+     "game_clock": null,
+     "kickoff": "2026-12-13T21:25Z",
+     "scoring_lines": [
+      {
+       "label": "Catches",
+       "value": "3",
+       "points": 3
+      },
+      {
+       "label": "Receiving yards",
+       "value": "29",
+       "points": 2.9
+      },
+      {
+       "label": "Targets",
+       "value": "3",
+       "points": 0
+      }
+     ],
+     "touchdowns": 0,
+     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/sf.png",
+     "team": "SF"
+    },
+    {
+     "player_id": 4682648,
+     "name": "Malachi Fields",
+     "pos": "WR",
+     "pro_team_id": 19,
+     "slot": "BENCH",
+     "injury_status": "ACTIVE",
+     "injury_type": null,
+     "injury_return": null,
+     "points": 0,
+     "projected": 9.49,
+     "played": true,
+     "game_state": "post",
+     "game_clock": null,
+     "kickoff": "2026-12-13T21:25Z",
+     "scoring_lines": [
+      {
+       "label": "Targets",
+       "value": "4",
+       "points": 0
+      }
+     ],
+     "touchdowns": 0,
+     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/nyg.png",
+     "team": "NYG"
+    },
+    {
+     "player_id": 4430539,
+     "name": "Brenton Strange",
+     "pos": "TE",
+     "pro_team_id": 30,
+     "slot": "BENCH",
+     "injury_status": "ACTIVE",
+     "injury_type": null,
+     "injury_return": null,
+     "points": 0,
+     "projected": 7.73,
+     "played": true,
+     "game_state": "post",
+     "game_clock": null,
+     "kickoff": "2026-12-15T01:15Z",
+     "scoring_lines": [
+      {
+       "label": "Targets",
+       "value": "1",
+       "points": 0
+      }
+     ],
+     "touchdowns": 0,
+     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/jax.png",
+     "team": "JAX"
+    }
+   ],
+   "playing_now": 0,
+   "yet_to_play": 0,
+   "remaining_projection": 0.0,
+   "zero_point_starters": [
+    "Jahmyr Gibbs"
+   ],
+   "pickups_started": [
+    {
+     "name": "Broncos D/ST",
+     "points": 3,
+     "slot": "DST",
+     "week_added": 11,
+     "type": "FREEAGENT",
+     "date": "2026-11-18T22:25:02.646Z",
+     "bid": 0
+    },
+    {
+     "name": "Omarion Hampton",
+     "points": 12.9,
+     "slot": "RB",
+     "week_added": 11,
+     "type": "FREEAGENT",
+     "date": "2026-11-19T17:30:35.803Z",
+     "bid": 0
+    }
+   ]
+  },
+  {
+   "team_id": 5,
+   "points": 95.16,
+   "projected": 138.66,
+   "opponent_id": 6,
+   "opponent_points": 104.38,
+   "result": "L",
+   "margin": -9.22,
+   "live_projection": 138.66,
+   "win_probability": null,
+   "score_rank": 8,
+   "manager": "Maya",
+   "team_name": "MARTY SUPREME",
+   "optimal_points": 121.96,
+   "points_left_on_bench": 26.8,
+   "would_have_won_with_optimal": true,
+   "worst_bench_call": {
+    "benched": "Ladd McConkey",
+    "benched_points": 18,
+    "benched_projected": 11.94,
+    "started": "DeVonta Smith",
+    "started_points": 0,
+    "started_projected": 17.9,
+    "slot": "WR",
+    "gap": 18
+   },
+   "lineup_swaps": [
+    {
+     "date": "2026-12-12T23:37:28.448Z",
+     "started": "Nico Collins",
+     "started_points": 15.3,
+     "started_pos": "WR",
+     "benched": "Mike Evans",
+     "benched_points": 2.8,
+     "benched_pos": "WR",
+     "slot": "WR",
+     "gain": 12.5
+    }
+   ],
+   "starters": [
+    {
+     "player_id": 4430807,
+     "name": "Bijan Robinson",
+     "pos": "RB",
+     "pro_team_id": 1,
+     "slot": "RB",
+     "injury_status": "ACTIVE",
+     "injury_type": null,
+     "injury_return": null,
+     "points": 14.4,
+     "projected": 17.99,
+     "played": true,
+     "game_state": "post",
+     "game_clock": null,
+     "kickoff": "2026-12-13T18:00Z",
+     "scoring_lines": [
+      {
+       "label": "Receiving touchdowns",
+       "value": "1",
+       "points": 6
+      },
+      {
+       "label": "Rushing yards",
+       "value": "31",
+       "points": 3.1
+      },
+      {
+       "label": "Catches",
+       "value": "3",
+       "points": 3
+      },
+      {
+       "label": "Receiving yards",
+       "value": "23",
+       "points": 2.3
+      },
+      {
+       "label": "Carries",
+       "value": "8",
+       "points": 0
+      },
+      {
+       "label": "Targets",
+       "value": "4",
+       "points": 0
+      }
+     ],
+     "touchdowns": 1,
+     "beat_projection": -3.59,
+     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/atl.png",
+     "team": "ATL"
+    },
+    {
+     "player_id": 4432665,
+     "name": "Brock Bowers",
+     "pos": "TE",
+     "pro_team_id": 13,
+     "slot": "TE",
+     "injury_status": "ACTIVE",
+     "injury_type": null,
+     "injury_return": null,
+     "points": 8.5,
+     "projected": 15.71,
+     "played": true,
+     "game_state": "post",
+     "game_clock": null,
+     "kickoff": "2026-12-13T21:05Z",
+     "scoring_lines": [
+      {
+       "label": "Receiving yards",
+       "value": "55",
+       "points": 5.5
+      },
+      {
+       "label": "Catches",
+       "value": "3",
+       "points": 3
+      },
+      {
+       "label": "Targets",
+       "value": "7",
+       "points": 0
+      }
+     ],
+     "touchdowns": 0,
+     "beat_projection": -7.21,
+     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/lv.png",
+     "team": "LV"
+    },
+    {
+     "player_id": 4241478,
+     "name": "DeVonta Smith",
+     "pos": "WR",
+     "pro_team_id": 21,
+     "slot": "WR",
+     "injury_status": "ACTIVE",
+     "injury_type": null,
+     "injury_return": null,
+     "points": 0,
+     "projected": 17.9,
+     "played": true,
+     "game_state": "post",
+     "game_clock": null,
+     "kickoff": "2026-12-13T18:00Z",
+     "scoring_lines": [
+      {
+       "label": "Targets",
+       "value": "4",
+       "points": 0
+      }
+     ],
+     "touchdowns": 0,
+     "beat_projection": -17.9,
+     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/phi.png",
+     "team": "PHI"
+    },
+    {
+     "player_id": 4596448,
+     "name": "Bucky Irving",
+     "pos": "RB",
+     "pro_team_id": 27,
+     "slot": "RB",
+     "injury_status": "ACTIVE",
+     "injury_type": null,
+     "injury_return": null,
+     "points": 9.8,
+     "projected": 20.28,
+     "played": true,
+     "game_state": "post",
+     "game_clock": null,
+     "kickoff": "2026-12-13T18:00Z",
+     "scoring_lines": [
+      {
+       "label": "Rushing yards",
+       "value": "48",
+       "points": 4.8
+      },
+      {
+       "label": "Catches",
+       "value": "4",
+       "points": 4
+      },
+      {
+       "label": "Receiving yards",
+       "value": "10",
+       "points": 1
+      },
+      {
+       "label": "Carries",
+       "value": "17",
+       "points": 0
+      },
+      {
+       "label": "Targets",
+       "value": "4",
+       "points": 0
+      }
+     ],
+     "touchdowns": 0,
+     "beat_projection": -10.48,
+     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/tb.png",
+     "team": "TB"
+    },
+    {
+     "player_id": 4432577,
+     "name": "C.J. Stroud",
+     "pos": "QB",
+     "pro_team_id": 34,
+     "slot": "QB",
+     "injury_status": "ACTIVE",
+     "injury_type": null,
+     "injury_return": null,
+     "points": 13.26,
+     "projected": 18.89,
+     "played": true,
+     "game_state": "post",
+     "game_clock": null,
+     "kickoff": "2026-12-13T18:00Z",
+     "scoring_lines": [
+      {
+       "label": "Passing yards",
+       "value": "254",
+       "points": 10.16
+      },
+      {
+       "label": "Passing touchdowns",
+       "value": "1",
+       "points": 4
+      },
+      {
+       "label": "Interceptions thrown",
+       "value": "1",
+       "points": -2
+      },
+      {
+       "label": "Rushing yards",
+       "value": "11",
+       "points": 1.1
+      },
+      {
+       "label": "Pass attempts",
+       "value": "50",
+       "points": 0
+      },
+      {
+       "label": "Completions",
+       "value": "32",
+       "points": 0
+      },
+      {
+       "label": "Carries",
+       "value": "2",
+       "points": 0
+      },
+      {
+       "label": "Sacked",
+       "value": "1",
+       "points": 0
+      }
+     ],
+     "touchdowns": 1,
+     "beat_projection": -5.63,
+     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/hou.png",
+     "team": "HOU"
+    },
+    {
+     "player_id": 4702555,
+     "name": "Jonah Coleman",
+     "pos": "RB",
+     "pro_team_id": 7,
+     "slot": "FLEX",
+     "injury_status": "ACTIVE",
+     "injury_type": null,
+     "injury_return": null,
+     "points": 10.9,
+     "projected": 16.54,
+     "played": true,
+     "game_state": "post",
+     "game_clock": null,
+     "kickoff": "2026-12-13T18:00Z",
+     "scoring_lines": [
+      {
+       "label": "Rushing touchdowns",
+       "value": "1",
+       "points": 6
+      },
+      {
+       "label": "Rushing yards",
+       "value": "39",
+       "points": 3.9
+      },
+      {
+       "label": "Catches",
+       "value": "1",
+       "points": 1
+      },
+      {
+       "label": "Carries",
+       "value": "14",
+       "points": 0
+      },
+      {
+       "label": "Targets",
+       "value": "1",
+       "points": 0
+      }
+     ],
+     "touchdowns": 1,
+     "beat_projection": -5.64,
+     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/den.png",
+     "team": "DEN"
+    },
+    {
+     "player_id": 4258173,
+     "name": "Nico Collins",
+     "pos": "WR",
+     "pro_team_id": 34,
+     "slot": "WR",
+     "injury_status": "ACTIVE",
+     "injury_type": null,
+     "injury_return": null,
+     "points": 15.3,
+     "projected": 14.12,
+     "played": true,
+     "game_state": "post",
+     "game_clock": null,
+     "kickoff": "2026-12-13T18:00Z",
+     "scoring_lines": [
+      {
+       "label": "Receiving yards",
+       "value": "83",
+       "points": 8.3
+      },
+      {
+       "label": "Catches",
+       "value": "7",
+       "points": 7
+      },
+      {
+       "label": "Targets",
+       "value": "9",
+       "points": 0
+      }
+     ],
+     "touchdowns": 0,
+     "beat_projection": 1.18,
+     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/hou.png",
+     "team": "HOU"
+    },
+    {
+     "player_id": 2971573,
+     "name": "Ka'imi Fairbairn",
+     "pos": "K",
+     "pro_team_id": 34,
+     "slot": "K",
+     "injury_status": "ACTIVE",
+     "injury_type": null,
+     "injury_return": null,
+     "points": 15,
+     "projected": 10.09,
+     "played": true,
+     "game_state": "post",
+     "game_clock": null,
+     "kickoff": "2026-12-13T18:00Z",
+     "scoring_lines": [
+      {
+       "label": "Field goals inside 40",
+       "value": "3",
+       "points": 9
+      },
+      {
+       "label": "Extra points",
+       "value": "1",
+       "points": 1
+      },
+      {
+       "label": "Field goal attempts",
+       "value": "4",
+       "points": 0
+      },
+      {
+       "label": "Extra point attempts",
+       "value": "1",
+       "points": 0
+      },
+      {
+       "label": "Other scoring",
+       "value": "",
+       "points": 5.0
+      }
+     ],
+     "touchdowns": 0,
+     "beat_projection": 4.91,
+     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/hou.png",
+     "team": "HOU"
+    },
+    {
+     "player_id": -16005,
+     "name": "Browns D/ST",
+     "pos": "DST",
+     "pro_team_id": 5,
+     "slot": "DST",
+     "injury_status": null,
+     "injury_type": null,
+     "injury_return": null,
+     "points": 8,
+     "projected": 7.14,
+     "played": true,
+     "game_state": "post",
+     "game_clock": null,
+     "kickoff": "2026-12-13T18:00Z",
+     "scoring_lines": [
+      {
+       "label": "Held them to 7–13 points",
+       "value": "",
+       "points": 3
+      },
+      {
+       "label": "Blocked kicks",
+       "value": "1",
+       "points": 2
+      },
+      {
+       "label": "Held them to 200–299 yards",
+       "value": "",
+       "points": 2
+      },
+      {
+       "label": "Sacks",
+       "value": "1",
+       "points": 1
+      },
+      {
+       "label": "Points allowed",
+       "value": "13",
+       "points": 0
+      },
+      {
+       "label": "Yards allowed",
+       "value": "271",
+       "points": 0
+      }
+     ],
+     "touchdowns": 0,
+     "beat_projection": 0.86,
+     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/cle.png",
+     "team": "CLE"
+    }
+   ],
+   "bench": [
+    {
+     "player_id": 16800,
+     "name": "Davante Adams",
+     "pos": "WR",
+     "pro_team_id": 14,
+     "slot": "IR",
+     "injury_status": "INJURY_RESERVE",
+     "injury_type": "Hamstring",
+     "injury_return": "2026-12-20",
+     "points": 0,
+     "projected": 0,
+     "played": true,
+     "game_state": "post",
+     "game_clock": null,
+     "kickoff": "2026-12-13T21:25Z",
+     "scoring_lines": [],
+     "touchdowns": 0,
+     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/lar.png",
+     "team": "LAR"
+    },
+    {
+     "player_id": 4685278,
+     "name": "Luther Burden III",
+     "pos": "WR",
+     "pro_team_id": 3,
+     "slot": "BENCH",
+     "injury_status": "ACTIVE",
+     "injury_type": null,
+     "injury_return": null,
+     "points": 14.1,
+     "projected": 12.77,
+     "played": true,
+     "game_state": "post",
+     "game_clock": null,
+     "kickoff": "2026-12-13T18:00Z",
+     "scoring_lines": [
+      {
+       "label": "Receiving yards",
+       "value": "61",
+       "points": 6.1
+      },
+      {
+       "label": "Receiving touchdowns",
+       "value": "1",
+       "points": 6
+      },
+      {
+       "label": "Catches",
+       "value": "2",
+       "points": 2
+      },
+      {
+       "label": "Targets",
+       "value": "5",
+       "points": 0
+      }
+     ],
+     "touchdowns": 1,
+     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/chi.png",
+     "team": "CHI"
+    },
+    {
+     "player_id": 16737,
+     "name": "Mike Evans",
+     "pos": "WR",
+     "pro_team_id": 25,
+     "slot": "BENCH",
+     "injury_status": "QUESTIONABLE",
+     "injury_type": "Achilles",
+     "injury_return": "2026-12-17",
+     "points": 2.8,
+     "projected": 14.42,
+     "played": true,
+     "game_state": "post",
+     "game_clock": null,
+     "kickoff": "2026-12-13T21:25Z",
+     "scoring_lines": [
+      {
+       "label": "Receiving yards",
+       "value": "18",
+       "points": 1.8
+      },
+      {
+       "label": "Catches",
+       "value": "1",
+       "points": 1
+      },
+      {
+       "label": "Targets",
+       "value": "3",
+       "points": 0
+      }
+     ],
+     "touchdowns": 0,
+     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/sf.png",
+     "team": "SF"
+    },
+    {
+     "player_id": 4360310,
+     "name": "Trevor Lawrence",
+     "pos": "QB",
+     "pro_team_id": 30,
+     "slot": "BENCH",
+     "injury_status": "QUESTIONABLE",
+     "injury_type": "Concussion",
+     "injury_return": "2026-12-20",
+     "points": 7.2,
+     "projected": 15.39,
+     "played": true,
+     "game_state": "post",
+     "game_clock": null,
+     "kickoff": "2026-12-15T01:15Z",
+     "scoring_lines": [
+      {
+       "label": "Passing yards",
+       "value": "175",
+       "points": 7
+      },
+      {
+       "label": "Passing touchdowns",
+       "value": "1",
+       "points": 4
+      },
+      {
+       "label": "Interceptions thrown",
+       "value": "1",
+       "points": -2
+      },
+      {
+       "label": "Fumbles lost",
+       "value": "1",
+       "points": -2
+      },
+      {
+       "label": "Rushing yards",
+       "value": "2",
+       "points": 0.2
+      },
+      {
+       "label": "Pass attempts",
+       "value": "28",
+       "points": 0
+      },
+      {
+       "label": "Completions",
+       "value": "17",
+       "points": 0
+      },
+      {
+       "label": "Carries",
+       "value": "7",
+       "points": 0
+      }
+     ],
+     "touchdowns": 1,
+     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/jax.png",
+     "team": "JAX"
+    },
+    {
+     "player_id": 4695883,
+     "name": "Jalen Coker",
+     "pos": "WR",
+     "pro_team_id": 29,
+     "slot": "BENCH",
+     "injury_status": "ACTIVE",
+     "injury_type": null,
+     "injury_return": null,
+     "points": 17,
+     "projected": 11.17,
+     "played": true,
+     "game_state": "post",
+     "game_clock": null,
+     "kickoff": "2026-12-13T18:00Z",
+     "scoring_lines": [
+      {
+       "label": "Receiving yards",
+       "value": "90",
+       "points": 9
+      },
+      {
+       "label": "Catches",
+       "value": "8",
+       "points": 8
+      },
+      {
+       "label": "Targets",
+       "value": "9",
+       "points": 0
+      }
+     ],
+     "touchdowns": 0,
+     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/car.png",
+     "team": "CAR"
+    },
+    {
+     "player_id": 4870653,
+     "name": "KC Concepcion",
+     "pos": "WR",
+     "pro_team_id": 5,
+     "slot": "BENCH",
+     "injury_status": "ACTIVE",
+     "injury_type": null,
+     "injury_return": null,
+     "points": 16.9,
+     "projected": 12.02,
+     "played": true,
+     "game_state": "post",
+     "game_clock": null,
+     "kickoff": "2026-12-13T18:00Z",
+     "scoring_lines": [
+      {
+       "label": "Catches",
+       "value": "9",
+       "points": 9
+      },
+      {
+       "label": "Receiving yards",
+       "value": "79",
+       "points": 7.9
+      },
+      {
+       "label": "Targets",
+       "value": "10",
+       "points": 0
+      }
+     ],
+     "touchdowns": 0,
+     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/cle.png",
+     "team": "CLE"
+    },
+    {
+     "player_id": 4612826,
+     "name": "Ladd McConkey",
+     "pos": "WR",
+     "pro_team_id": 24,
+     "slot": "BENCH",
+     "injury_status": "ACTIVE",
+     "injury_type": null,
+     "injury_return": null,
+     "points": 18,
+     "projected": 11.94,
+     "played": true,
+     "game_state": "post",
+     "game_clock": null,
+     "kickoff": "2026-12-13T21:05Z",
+     "scoring_lines": [
+      {
+       "label": "Receiving yards",
+       "value": "60",
+       "points": 6
+      },
+      {
+       "label": "Receiving touchdowns",
+       "value": "1",
+       "points": 6
+      },
+      {
+       "label": "Catches",
+       "value": "6",
+       "points": 6
+      },
+      {
+       "label": "Targets",
+       "value": "7",
+       "points": 0
+      }
+     ],
+     "touchdowns": 1,
+     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/lac.png",
+     "team": "LAC"
+    },
+    {
+     "player_id": 4385690,
+     "name": "Dalton Kincaid",
+     "pos": "TE",
+     "pro_team_id": 2,
+     "slot": "BENCH",
+     "injury_status": "ACTIVE",
+     "injury_type": null,
+     "injury_return": null,
+     "points": 7.8,
+     "projected": 7.55,
+     "played": true,
+     "game_state": "post",
+     "game_clock": null,
+     "kickoff": "2026-12-14T01:20Z",
+     "scoring_lines": [
+      {
+       "label": "Catches",
+       "value": "4",
+       "points": 4
+      },
+      {
+       "label": "Receiving yards",
+       "value": "38",
+       "points": 3.8
+      },
+      {
+       "label": "Targets",
+       "value": "5",
+       "points": 0
+      }
+     ],
+     "touchdowns": 0,
+     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/buf.png",
+     "team": "BUF"
+    }
+   ],
+   "playing_now": 0,
+   "yet_to_play": 0,
+   "remaining_projection": 0.0,
+   "zero_point_starters": [
+    "DeVonta Smith"
+   ],
+   "pickups_started": [
+    {
+     "name": "C.J. Stroud",
+     "points": 13.26,
+     "slot": "QB",
+     "week_added": 7,
+     "type": "WAIVER",
+     "date": "2026-10-21T07:37:42.966Z",
+     "bid": 0
+    },
+    {
+     "name": "Jonah Coleman",
+     "points": 10.9,
+     "slot": "FLEX",
+     "week_added": 9,
+     "type": "FREEAGENT",
+     "date": "2026-11-04T11:25:01.097Z",
+     "bid": 0
+    },
+    {
+     "name": "Ka'imi Fairbairn",
+     "points": 15,
+     "slot": "K",
+     "week_added": 9,
+     "type": "WAIVER",
+     "date": "2026-11-07T08:36:33.500Z",
+     "bid": 0
+    },
+    {
+     "name": "Browns D/ST",
+     "points": 8,
+     "slot": "DST",
+     "week_added": 14,
+     "type": "WAIVER",
+     "date": "2026-12-09T08:57:05.645Z",
+     "bid": 0
+    }
+   ]
+  }
+ ],
+ "standings": [
+  {
+   "team_id": 6,
+   "manager": "Kyra",
+   "team_name": "(Foot)Balls Deep",
+   "wins": 11,
+   "losses": 3,
+   "ties": 0,
+   "points_for": 1808.66,
+   "points_against": 1594.04
+  },
+  {
+   "team_id": 2,
+   "manager": "Amie",
+   "team_name": "JSN Derulo",
+   "wins": 8,
+   "losses": 6,
+   "ties": 0,
+   "points_for": 1927.98,
+   "points_against": 1839.98
+  },
+  {
+   "team_id": 1,
+   "manager": "Marlee",
+   "team_name": "Amon Raw, Next Question",
+   "wins": 8,
+   "losses": 6,
+   "ties": 0,
+   "points_for": 1787.72,
+   "points_against": 1740.58
+  },
+  {
+   "team_id": 5,
+   "manager": "Maya",
+   "team_name": "MARTY SUPREME",
+   "wins": 8,
+   "losses": 6,
+   "ties": 0,
+   "points_for": 1734.44,
+   "points_against": 1605.26
+  },
+  {
+   "team_id": 8,
+   "manager": "Cambri",
+   "team_name": "Cleated Rivalry",
+   "wins": 6,
+   "losses": 8,
+   "ties": 0,
+   "points_for": 1757.8,
+   "points_against": 1802.74
+  },
+  {
+   "team_id": 3,
+   "manager": "Maddie",
+   "team_name": "Waddle Deez Nutz",
+   "wins": 6,
+   "losses": 8,
+   "ties": 0,
+   "points_for": 1649.28,
+   "points_against": 1695.14
+  },
+  {
+   "team_id": 7,
+   "manager": "Samantha",
+   "team_name": "Cloff Campus",
+   "wins": 5,
+   "losses": 9,
+   "ties": 0,
+   "points_for": 1670.2,
+   "points_against": 1825.06
+  },
+  {
+   "team_id": 4,
+   "manager": "Tara",
+   "team_name": "Tara's Turf",
+   "wins": 4,
+   "losses": 10,
+   "ties": 0,
+   "points_for": 1648.04,
+   "points_against": 1881.32
+  }
+ ]
+}
