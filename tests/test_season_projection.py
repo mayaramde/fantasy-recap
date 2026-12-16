@@ -1,4 +1,4 @@
-"""season_payload's points-vs-projection numbers behind the Season story's projection ticks."""
+"""season_payload's points-vs-projection numbers behind the Season story's projection dots."""
 import sys
 import unittest
 from pathlib import Path
