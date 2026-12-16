@@ -250,6 +250,93 @@ class LadderTest(unittest.TestCase):
         self.assertIsNone(six["ladder"])
 
 
+class FieldTest(unittest.TestCase):
+    """Once the regular season is over, the field: ESPN's real first-round games, split at the playoff line.
+
+    A three-week season here, so weeks 1-3 are all of it and seeds 1-8 are teams 1, 5, 2, 6, 3, 7, 4, 8.
+    ESPN's ladder plays 5v6 and 7v8, which is what the round-one pairs below do."""
+    DONE = {"regular_season_weeks": 3, "first_round_week": 4, "consolation_ladder": True}
+    ESPN_R1 = [(6, 1), (2, 5), (3, 7), (8, 4)]     # seeds 1v4, 2v3, 5v6, 7v8, home/away as ESPN gives them
+
+    def build(self, schedule, **cfg):
+        return po.build(standings([1, 2, 3]), [1, 2, 3], league(**{**self.DONE, **cfg}), schedule, n_sims=SIMS)
+
+    def test_title_and_ladder_games_follow_espn_with_final_seeds(self):
+        f = self.build({4: self.ESPN_R1})["field"]
+        self.assertEqual(f["week"], 4)
+        self.assertEqual([[t["seed"] for t in g["teams"]] for g in f["title"]], [[1, 4], [2, 3]])
+        self.assertEqual([[t["seed"] for t in g["teams"]] for g in f["ladder"]], [[5, 6], [7, 8]])
+        self.assertEqual([[t["team_id"] for t in g["teams"]] for g in f["ladder"]], [[3, 7], [4, 8]])
+        for g in f["title"] + f["ladder"]:
+            self.assertIn(g["favorite"], [t["team_id"] for t in g["teams"]])
+            self.assertGreaterEqual(g["win_prob"], 0.5)
+
+    def test_next_round_is_the_multi_week_final(self):
+        self.assertEqual(self.build({4: self.ESPN_R1})["field"]["next"], {"week": 5, "weeks": 2, "final": True})
+
+    def test_the_real_field_replaces_the_guessed_ladder(self):
+        self.assertIsNone(self.build({4: self.ESPN_R1})["ladder"])
+        self.assertIsNotNone(self.build({})["ladder"])
+
+    def test_no_field_while_regular_season_games_are_left(self):
+        r = self.build({15: self.ESPN_R1}, regular_season_weeks=14, first_round_week=15)
+        self.assertIsNone(r["field"])
+        self.assertIsNotNone(r["ladder"])
+
+    def test_no_field_without_espns_first_round(self):
+        self.assertIsNone(self.build({})["field"])
+
+    def test_title_games_that_are_not_the_brackets_first_round_keep_the_projections(self):
+        stale = [(1, 2), (5, 6), (3, 7), (4, 8)]     # seeds 1v3 and 2v4: one side of the line, wrong shape
+        r = self.build({4: stale})
+        self.assertIsNone(r["field"])
+        self.assertIsNotNone(r["ladder"])
+
+    def test_a_game_across_the_playoff_line_keeps_the_projections(self):
+        crossed = [(1, 3), (5, 2), (6, 7), (8, 4)]  # seed 1 against seed 5: these seeds aren't ESPN's
+        r = self.build({4: crossed})
+        self.assertIsNone(r["field"])
+        self.assertIsNotNone(r["ladder"])
+
+
+class PostseasonPairsTest(unittest.TestCase):
+    """site/build.py's postseason_pairs(): ESPN's first-round games out of the captures, once the season is over."""
+    @classmethod
+    def setUpClass(cls):
+        import build
+        cls.pairs = staticmethod(build.postseason_pairs)
+        cls.last = int(build.LEAGUE["playoffs"]["regular_season_weeks"])
+        cls.first = int(build.LEAGUE["playoffs"]["first_round_week"])
+        cls.season = list(range(1, cls.last + 1))
+
+    def capture(self, week, at="2026-12-15T16:00:00Z", matchups=None):
+        return {"week": week, "captured_at": at,
+                "matchups": matchups if matchups is not None else [{"home": {"team_id": 6}, "away": {"team_id": 5}},
+                                                                   {"home": {"team_id": 2}, "away": {"team_id": 1}}]}
+
+    def test_reads_the_first_round_capture_once_the_season_is_over(self):
+        got = self.pairs([self.capture(self.last), self.capture(self.first)], None, self.season)
+        self.assertEqual(got, (self.first, [(6, 5), (2, 1)]))
+
+    def test_nothing_before_the_last_regular_season_week_is_played(self):
+        self.assertIsNone(self.pairs([self.capture(self.first)], None, self.season[:-1]))
+
+    def test_nothing_without_a_capture_of_that_week(self):
+        self.assertIsNone(self.pairs([self.capture(self.last), None], None, self.season))
+
+    def test_week_ahead_capture_counts_only_if_taken_after_the_last_week(self):
+        final = self.capture(self.last, at="2026-12-15T16:00:00Z")
+        fresh = self.capture(self.first, at="2026-12-15T17:00:00Z")
+        stale = self.capture(self.first, at="2026-12-13T17:00:00Z")
+        self.assertEqual(self.pairs([final], fresh, self.season), (self.first, [(6, 5), (2, 1)]))
+        self.assertIsNone(self.pairs([final], stale, self.season))
+
+    def test_a_side_without_a_team_is_skipped_not_a_crash(self):
+        odd = self.capture(self.first, matchups=[{"home": {"team_id": 6}, "away": {"points": 0}},
+                                                 {"home": {"team_id": 2}, "away": {"team_id": 1}}, None])
+        self.assertEqual(self.pairs([odd], None, self.season), (self.first, [(2, 1)]))
+
+
 class SixTeamBracketTest(unittest.TestCase):
     """A six-team, two-bye field still works, so a format change is a league.json edit."""
     @classmethod

@@ -1930,6 +1930,38 @@ def load_schedule(season):
         return {}
 
 
+def postseason_pairs(captures, ahead, weeks_played):
+    """(week, [(a, b), ...]): ESPN's real first-round games, or None.
+
+    `captures` are the captured weeks' espn.json payloads; the first round's own capture (the live
+    week once it starts) wins. Before that, the week-ahead capture `ahead` counts only if it was taken
+    after the last regular-season week's capture, since one taken mid-week could carry pairings ESPN
+    hadn't settled yet. Only once every regular-season week has been played, so the field is actually
+    set: before that, adding these games would change the odds' random seed and make them wobble
+    between builds that did and didn't have the week-ahead capture."""
+    cfg = LEAGUE.get("playoffs") or {}
+    last = int(cfg.get("regular_season_weeks", 14))
+    week = int(cfg.get("first_round_week", last + 1))
+    if not weeks_played or max(weeks_played) < last:
+        return None
+    own = [c for c in captures if isinstance(c, dict) and c.get("week") == week]
+    final_week = next((c for c in captures if isinstance(c, dict) and c.get("week") == last), None)
+    if (isinstance(ahead, dict) and ahead.get("week") == week and final_week
+            and str(ahead.get("captured_at") or "") > str(final_week.get("captured_at") or "")):
+        own.append(ahead)
+    for capture in own:
+        pairs = []
+        for m in capture.get("matchups") or []:
+            home, away = m.get("home") if isinstance(m, dict) else None, m.get("away") if isinstance(m, dict) else None
+            a = home.get("team_id") if isinstance(home, dict) else None
+            b = away.get("team_id") if isinstance(away, dict) else None
+            if type(a) is int and type(b) is int:
+                pairs.append((a, b))
+        if pairs:
+            return week, pairs
+    return None
+
+
 def _live_shape_ok(live):
     """Is a borrowed payload shaped the way site_data and the template read it? Production can
     lag a schema change on a branch, and a draft build must never fail on that."""
@@ -1991,6 +2023,9 @@ def site_data(recap_weeks, captured, preview, ahead=None, fp=None, news=None, li
     # league.json's season is only the default.
     year = next((f["season"] for f, _ in included if f.get("season")), LEAGUE["season"])
     schedule = load_schedule(year)
+    first_round = postseason_pairs([e for _, e in captured], ahead, season["weeks_played"])
+    if first_round:
+        schedule = {**schedule, first_round[0]: first_round[1]}
     season["playoffs"] = playoffs.build(season["standings"], season["weeks_played"], LEAGUE, schedule)
     season["waiver_order"] = waiver_order([e for _, e in captured] + ([ahead] if ahead else []))
     # Team profiles: the audit reads only this output's included weeks (a draft week never
