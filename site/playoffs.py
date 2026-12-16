@@ -429,10 +429,53 @@ def _build(teams, weeks_played, cfg, sched, n_sims, key):
     if min(cfg["teams"], len(ranked)) >= 2:
         bracket = _projected_bracket(ranked, cfg, now["mu"], now["sigma"])
 
+    field = None
+    if games_left == 0 and bracket and cfg["first_round_week"] in sched:
+        field = _field(ranked, cfg, sched[cfg["first_round_week"]], now["mu"], now["sigma"], bracket)
+
     return {"config": cfg, "sims": n_sims, "sigma": round(now["sigma"], 2), "games_left": games_left,
             "real_schedule": all(w in sched for w in now["remaining"]),
             "weeks_played": weeks_played, "now_cut": now_cut, "bracket": bracket,
-            "ladder": _projected_ladder(ranked, cfg, now["mu"], now["sigma"]), "teams": rows}
+            "ladder": None if field else _projected_ladder(ranked, cfg, now["mu"], now["sigma"]),
+            "field": field, "teams": rows}
+
+
+def _field(ranked, cfg, pairs, mu, sigma, bracket):
+    """The set field once the regular season is over: the first postseason week's real games, as ESPN
+    scheduled them, split into title games (both teams inside the playoff line) and consolation games
+    (both outside it). Seeds are final here, so `ranked` is the standings order.
+
+    Only the first round is read from ESPN, because it's the only one ESPN has scheduled: the next
+    round's pairings depend on who wins, so the page says when they get set and never guesses them.
+    (The projected ladder guessed round one as 5v8 and 6v7; ESPN's ladder plays 5v6 and 7v8, which is
+    why the real pairings replace it.) Returns None if a game crosses the playoff line, or the title games
+    aren't the bracket's own first round (`bracket`, the chalk bracket the page draws below the field):
+    either means the seeds here don't match ESPN's, or the capture is stale, so the page keeps its
+    projections rather than show two brackets that disagree."""
+    n_po = min(cfg["teams"], len(ranked))
+    seed_of = {t: k + 1 for k, t in enumerate(ranked)}
+    title, ladder = [], []
+    for pair in sorted(pairs, key=lambda p: min(seed_of.get(t, 99) for t in p)):
+        if not all(t in seed_of for t in pair):
+            return None
+        a, b = sorted(pair, key=seed_of.get)
+        inside = [seed_of[t] <= n_po for t in (a, b)]
+        if inside[0] != inside[1]:
+            return None
+        p = win_prob(mu[a], mu[b], sigma)
+        fav, p_fav = (a, p) if p >= 0.5 else (b, 1 - p)
+        (title if inside[0] else ladder).append({"teams": [{"seed": seed_of[t], "team_id": t} for t in (a, b)],
+                                                 "favorite": fav, "win_prob": round(p_fav, 3)})
+    seeds = lambda games: sorted(tuple(t["seed"] for t in g["teams"]) for g in games)  # noqa: E731
+    if not title or seeds(title) != seeds(bracket["rounds"][0]["games"]):
+        return None
+    week = cfg["first_round_week"]
+    # The next round is the final when round one leaves two teams standing (the winners plus any byes).
+    # The final can span weeks; every earlier round is one week. ESPN's matchup periods agree: in 2026
+    # the period after Week 15 covers Weeks 16 and 17 for every game, consolation ladder included.
+    final_next = len(title) + cfg["byes"] == 2
+    return {"week": week, "title": title, "ladder": ladder,
+            "next": {"week": week + 1, "weeks": cfg["championship_weeks"] if final_next else 1, "final": final_next}}
 
 
 # ---------- trade_odds: what a trade does to both teams' odds ----------

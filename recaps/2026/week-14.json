@@ -1,0 +1,87 @@
+{
+  "season": 2026,
+  "week": 14,
+  "status": "published",
+  "headline": "One week after missing the playoffs, Maddie set the season scoring record. The trophy is out of reach. The screenshot is not.",
+  "dek": "Trey McBride took the week off without leaving Tara's lineup. Next week Kyra and Maya do this again, and this time it's win or go home.",
+  "matchups": {
+    "1-8": "Marlee's Bears defense scored −1, the only score in this game that would have gone up if they'd stayed home. Cambri left 37.3 points on her bench, the most in the league, and won anyway. She was already eliminated, so this one was purely recreational.",
+    "2-7": "Samantha's best possible lineup would still have lost. Some weeks the other team is just perfect, and for the third time this season, Amie literally was.",
+    "3-4": "Two eliminated teams played a game with nothing on the line, and Maddie used it to set the season scoring record. It was a scrimmage. Nobody told Maddie. Tara's quarterbacks kept it casual: Brock Purdy outscored her starter from the bench for the third time in four weeks.",
+    "5-6": "Consider this the trailer: Kyra and Maya meet again next week in the first round of the playoff bracket. This week both started a player who scored zero. Kyra's, Jahmyr Gibbs, was a game-time decision and sat out with an ankle injury. Maya's, DeVonta Smith, played."
+  },
+  "game_balls": [
+    {
+      "manager": "Maddie",
+      "title": "The workhorse",
+      "text": "Chuba Hubbard carried the ball 31 times, which is less a game plan than a lifestyle. Three of them ended in the end zone. Somebody get that man a chair.",
+      "stat": "39.5 pts at RB",
+      "emoji": "🐆",
+      "player": "Chuba Hubbard"
+    },
+    {
+      "manager": "Amie",
+      "title": "Second-half specialist",
+      "text": "Jaxon Smith-Njigba barely showed up in the first half, then caught three touchdowns after halftime, one from 89 yards out. Whatever got said in that locker room, Amie would like it in writing.",
+      "stat": "42.1 pts, week high",
+      "emoji": "⏱️",
+      "player": "Jaxon Smith-Njigba"
+    }
+  ],
+  "flags": [
+    {
+      "manager": "Maya",
+      "title": "DeVonta Smith, results may vary",
+      "text": "In Week 12, DeVonta Smith scored 43 on Maya's bench. This week she gave him the start, and he caught none of his four targets. Past performance is not a guarantee of future results.",
+      "stat": "−18 at WR",
+      "emoji": "📉",
+      "player": "DeVonta Smith"
+    },
+    {
+      "manager": "Samantha",
+      "title": "Breece Hall, shared office",
+      "text": "Breece Hall is still a senior partner at Samantha's firm. At the Jets he now shares an office, and Braelon Allen out-touched him 17 to 14. Meanwhile Jaylen Wright outscored him from her bench, which is how associates make partner.",
+      "stat": "−6.1 at RB",
+      "emoji": "🗂️",
+      "player": "Breece Hall"
+    }
+  ],
+  "tough_breaks": [
+    {
+      "manager": "Maya",
+      "title": "Bucky Irving, out for now",
+      "text": "Bucky Irving won't play in Week 15 and could miss the rest of the season. We're hoping he's back on the field soon.",
+      "stat": "Out for Week 15",
+      "player": "Bucky Irving"
+    },
+    {
+      "manager": "Cambri",
+      "title": "Tucker Kraft, knee",
+      "text": "Tucker Kraft was carted off in the first quarter on Sunday night with an MCL injury that ends his season, and we're wishing him a smooth recovery.",
+      "stat": "Knee, out for season",
+      "player": "Tucker Kraft"
+    },
+    {
+      "manager": "Samantha",
+      "title": "Best seat in the house",
+      "text": "Samantha had both quarterbacks in Sunday night's 40-37 shootout: Josh Allen's one-yard touchdown run with 21 seconds left, and three Jordan Love touchdowns from her bench. Great game. Wrong scoreboard.",
+      "stat": "35.14 pts at QB",
+      "emoji": "🍿",
+      "player": "Josh Allen"
+    }
+  ],
+  "glossary": [
+    {
+      "term": "Bye week",
+      "definition": "The one week each NFL team takes off, when its players score zero, which is how Maddie finally ended up starting Bryce Young."
+    },
+    {
+      "term": "Bracket",
+      "definition": "The playoff draw, which pairs the four teams best against worst, so first-place Kyra plays fourth-place Maya, and Amie plays Marlee."
+    },
+    {
+      "term": "Game-time decision",
+      "definition": "A player whose team won't say whether he's playing until close to kickoff, like Jahmyr Gibbs, who was ruled out on Sunday morning."
+    }
+  ]
+}
