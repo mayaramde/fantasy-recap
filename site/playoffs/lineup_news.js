@@ -64,11 +64,12 @@ function lineupNews(games, alive) {
     const total = {};
     let gap = false;
     for (const s of sides) {
+      // Points banked earlier in the matchup (Week 16, in the final's second week) count too
       total[s.team_id] = (s.starters || []).reduce((a, p) => {
         const v = poD.poValue(p);
         if (v == null) gap = true;
         return a + (v || 0);
-      }, 0);
+      }, typeof s.carry === 'number' ? s.carry : 0);
     }
     for (const s of sides) {
       if (want && !want.has(s.team_id)) continue;
