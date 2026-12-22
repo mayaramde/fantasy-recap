@@ -69,16 +69,17 @@ ESPN's league settings, mirrored in `league.json` (the source of truth; edit it,
   file check keeps coach-daily honest but isn't a security boundary: anything that can push a `coach-daily-*` branch
   can get it merged unreviewed. It works in its own git worktree so it never switches branches under another
   session, and it never deploys itself — merging its PR triggers the push-deploy above, same as a recap.
-  It's scheduled on Maya's Mac, so it stalls when the Mac sleeps (a closed lid beats the app's keep-awake setting):
-  FantasyPros calls timed out that way on Nov 26-29 2026. A session marked "succeeded" may have pushed nothing, so check for the branch
-  or its PR. The skill can also run as a Claude cloud routine; smoke tests on 2026-12-01 passed for the connector, captures,
-  `voice-check`, and a worktree push, but not a full run. What a cloud routine needs:
+  It runs as a Claude cloud scheduled task, `fantasy-coach-daily (cloud)`, at 4:37 AM Pacific, in the `fantasy-recap`
+  cloud environment. The first full run was 2026-12-22 (about 8 minutes, merged and deployed on its own). The older task
+  on Maya's Mac is paused: it stalled whenever the Mac slept (FantasyPros calls timed out that way on Nov 26-29 2026).
+  A session marked "succeeded" may have pushed nothing, so check for the branch or its PR. What the cloud task needs:
   - **Connectors:** only FantasyPros. Creating a routine without naming connectors attaches all of the account's.
   - **Network:** with Limited access, allow `lm-api-reads.fantasy.espn.com`, `site.api.espn.com` and
     `site.web.api.espn.com`. Connector and GitHub traffic don't need entries.
   - **Differences:** the clock is UTC, `gh pr list` gets a 403 (GraphQL is blocked; REST works), and a stop hook asks
     for untracked files to be committed. The skill handles all three, and never commits a capture.
-  - **One place at a time:** turn the Mac's task off before a full cloud run. Both push the same branch name.
+  - **One place at a time:** keep the Mac's task paused while the cloud one is on. Both push the same branch name. The
+    cloud task stops if today's branch or history file already exists, but only checks once, at the start.
   - **Usage:** cloud runs draw on the same Claude plan, so a usage or spend limit can still stop one.
   - **Planned: retire `coach-daily-pr.yml`**, but only once full cloud runs have worked with it. A separate PR first
     moves its jobs to the routine or `checks.yml` and stops `coach-daily-*` pushes from starting it: opening the PR,
