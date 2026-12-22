@@ -139,7 +139,8 @@ ESPN's league settings, mirrored in `league.json` (the source of truth; edit it,
   behind a toggle when they change the totals), a lead bar per window, the third-place game in one line, the
   lineup news for the two finalists (margins include `carry`), each finalist's weekly scores, and their earlier
   meetings. Once Week 17 is final it names the champion. Every sentence is a fixed template around ESPN's numbers;
-  `/api/live` refreshes redraw it like the Live page.
+  `/api/live` refreshes redraw it like the Live page. A rainbow button (`poCta`) under the header of This week and
+  Live links to the tab, and shows only while the tab does.
 - The "Still to come" meter uses `remaining_projection` (`scripts/analyze.py`): full projection for starters whose
   game is ahead, what is left of it for one mid-game, nothing once his game is over. ESPN's own team figure
   (`live_projection`) is not points plus remaining, so it is shown only as "Projected".

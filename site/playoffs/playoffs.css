@@ -74,3 +74,19 @@
     .pt-row { grid-template-columns: 1fr; gap: 4px; }
     .pt-by { text-align: left; }
   }
+
+  /* The rainbow button to this tab, on This week and Live. Every stop is light enough for ink text, in both themes.
+     The gradient holds the rainbow twice at double width, so the whole of it always shows.
+     The colors sweep once when the page opens (#main.enter, so a live refresh doesn't replay it) and slide on hover. */
+  .pt-cta { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px 18px; margin: 18px 0 22px; padding: 14px 18px;
+    border: 2px solid var(--edge); border-radius: 16px; box-shadow: 5px 5px 0 var(--drop); color: var(--on-pop); text-decoration: none;
+    background: linear-gradient(90deg, #ff8fc6, #ffa25c, #ffe05c, #c7f04a, #7fe0ff, #c3a8ff, #ff8fc6, #ffa25c, #ffe05c, #c7f04a, #7fe0ff, #c3a8ff, #ff8fc6) 0 50% / 200% 100%; }
+  .pt-cta-t { font: 900 clamp(24px, 4vw, 32px)/1.05 var(--display); text-transform: uppercase; }
+  .pt-cta-go { font: 600 15px/1 var(--script); padding: 10px 15px; border: 2px solid var(--on-pop); border-radius: 999px; background: #fff; white-space: nowrap; }
+  .pt-cta:focus-visible { outline: 3px solid var(--accent); outline-offset: 4px; }
+  @media (prefers-reduced-motion: no-preference) {
+    .pt-cta { transition: background-position 0.6s, transform 0.15s, box-shadow 0.15s; }
+    .pt-cta:hover { background-position: 100% 50%; transform: translate(-2px, -2px); box-shadow: 7px 7px 0 var(--drop); }
+    #main.enter .pt-cta { animation: pt-sweep 1.8s ease-out; }
+    @keyframes pt-sweep { from { background-position: 100% 50%; } }
+  }
