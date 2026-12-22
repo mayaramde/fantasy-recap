@@ -1,0 +1,79 @@
+{
+  "season": 2026,
+  "week": 15,
+  "status": "published",
+  "headline": "Maya brought three Houston Texans to a win-or-go-home game. Jahmyr Gibbs outscored all three of them by himself. Houston, we have a problem.",
+  "dek": "The week's two best scores met in the consolation bracket, which is a strange place to peak. Kyra and Amie, meanwhile, play for the trophy.",
+  "matchups": {
+    "5-6": "Maya's lineup was rewritten before Sunday: Bucky Irving out, Trevor Lawrence in the concussion protocol, and C.J. Stroud promoted on Saturday. Mike Evans did his part, 15.6 points before leaving Thursday's game with an Achilles injury. Kyra's week went the other way. Jahmyr Gibbs came back from his ankle injury and ran for two touchdowns on Sunday night, and she's going to the championship. Same week, better luck.",
+    "1-2": "Both teams lost someone this week. Marlee lost Amon-Ra St. Brown to a rib injury in the second quarter. Amie lost her kicker before kickoff, and it didn't matter, because she won by 45.46.",
+    "3-8": "Maddie started two Panthers, Bryce Young and Chuba Hubbard. She also started the Bengals defense, whose opponent this week was the Panthers. Carolina won easily, her defense scored −8, and Cambri won a game Maddie mostly played against herself.",
+    "4-7": "Samantha and Tara split the Buffalo Bills this week. Tara got Khalil Shakir and the kicker. Samantha got custody of the quarterback, and the court ruled for her by 2.46, in absentia. Our lawyer is in Africa on a family trip with another case still on the docket, and honestly, who could blame her."
+  },
+  "game_balls": [
+    {
+      "manager": "Samantha",
+      "title": "Same-day hire",
+      "text": "Last week Breece Hall was a senior partner at Samantha's firm. On Sunday morning she hired Sean Tucker, and within two minutes Tucker had Hall's spot in the lineup. He put up 21.3. Hall has been moved to of counsel.",
+      "stat": "21.3 pts, hired Sunday",
+      "emoji": "⏰",
+      "player": "Sean Tucker"
+    },
+    {
+      "manager": "Amie",
+      "title": "Started her own birthday present",
+      "text": "Amie benched Patrick Mahomes for Caleb Williams, then had everyone over to watch Bills-Bears the night before her birthday. Williams scored 32.54 and Mahomes scored 6.46. Most people wait to open their presents. Amie started hers at quarterback.",
+      "stat": "+26.08 from QB swap",
+      "emoji": "🎁",
+      "player": "Caleb Williams"
+    },
+    {
+      "manager": "Maddie",
+      "title": "Bryce Young, by choice",
+      "text": "Last week a bye made Maddie start Bryce Young. This week Dak Prescott was available, and she started Young anyway. He threw four touchdowns. This time it was a choice.",
+      "stat": "30.5 pts at QB",
+      "emoji": "🪄",
+      "player": "Bryce Young"
+    }
+  ],
+  "flags": [
+    {
+      "manager": "Tara",
+      "title": "Two ways to win, neither taken",
+      "text": "Tara had two winning moves on her bench. Brock Purdy outscored her starting quarterback again, his fourth time since Week 11, and Jason Myers outscored her starting kicker by 6, which alone would have covered the margin. Tara had a menu and ordered the wrong two things.",
+      "stat": "−8.8 at QB",
+      "emoji": "🍽️",
+      "player": "Brock Purdy"
+    }
+  ],
+  "tough_breaks": [
+    {
+      "manager": "Kyra",
+      "title": "Drake London, concussion",
+      "text": "Drake London left in the second quarter with a concussion and is now in the NFL's concussion protocol. We're hoping he feels better soon.",
+      "stat": "Left in 2nd quarter",
+      "player": "Drake London"
+    },
+    {
+      "manager": "Marlee",
+      "title": "Amon-Ra St. Brown, ribs",
+      "text": "Amon-Ra St. Brown left Sunday night's game in the second quarter with a rib injury. His coach said it isn't expected to be a long-term issue, and reports say he has a chance to play next week.",
+      "stat": "Ribs, left early",
+      "player": "Amon-Ra St. Brown"
+    }
+  ],
+  "glossary": [
+    {
+      "term": "Win-or-go-home",
+      "definition": "A playoff game where the loser is out of the title race, which is how Maya's title run ended this week."
+    },
+    {
+      "term": "Consolation bracket",
+      "definition": "The games for the teams that missed the playoffs, played for final placement instead of the trophy, like Samantha vs. Tara, this week's custody hearing over the Bills."
+    },
+    {
+      "term": "Championship",
+      "definition": "The final, which in this league is scored over two weeks with the points added together, so Kyra and Amie play it through Week 17."
+    }
+  ]
+}
