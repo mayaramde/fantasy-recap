@@ -1,6 +1,6 @@
 const test = require('node:test');
 const assert = require('node:assert/strict');
-const { poPage, poRange } = require('../../site/playoffs/page.js');
+const { poPage, poRange, poCtaText } = require('../../site/playoffs/page.js');
 const { game, byName, sideOf, swapItem } = require('./fixture.js');
 
 const tiered = (g, tier, extra = {}) => ({ ...g,
@@ -103,4 +103,15 @@ test('floor and ceiling keeps every single-week score, week one of the final inc
   assert.equal(poRange({ weekly: [] }), null);
   assert.deepEqual(poRange({ weekly: [{ week: 1, points: 100 }, { week: 16, points: 90, result: '-' }] }),
     { weeks: [{ week: 1, points: 100 }, { week: 16, points: 90 }], low: 90, high: 100, avg: 95 });
+});
+
+test('the rainbow button: nothing without a playoff game, then the semis, the final and the champion', () => {
+  const g = game();
+  assert.equal(poCtaText(poPage({ week: 12, games: [g.kyraMaya] }, SEASON)), null);
+  const semis = { week: 15, games: [tiered(g.kyraMaya, 'WINNERS_BRACKET'), tiered(g.amieMarlee, 'WINNERS_BRACKET')] };
+  assert.equal(poCtaText(poPage(semis, SEASON)).go, 'See the semifinals');
+  assert.equal(poCtaText(poPage({ ...semis, complete: true }, SEASON)).title, 'Two teams left, one trophy');
+  const final = (week, complete, extra) => ({ week, complete, games: [tiered(g.kyraMaya, 'WINNERS_BRACKET', extra)] });
+  assert.equal(poCtaText(poPage(final(16, true), SEASON)).title, 'Maya vs. Kyra for the trophy');
+  assert.equal(poCtaText(poPage(final(17, true, { 6: { result: 'W' }, 5: { result: 'L' } }), SEASON)).title, 'Kyra wins the title');
 });

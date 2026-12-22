@@ -78,9 +78,25 @@ function poPage(live, season, weeks) {
     news: poP.lineupNews(title, alive), ranges, met };
 }
 
-if (typeof module !== 'undefined') module.exports = { poPage, poRange, PO_TITLE, PO_THIRD };
+// The words on the rainbow button that opens this tab from This week / Live, or null with no playoff game on the board.
+function poCtaText(model) {
+  if (!model) return null;
+  if (model.champion) return { title: `${model.champion.manager} wins the title`, go: 'See how it ended' };
+  if (!model.isFinal && model.complete) return { title: 'Two teams left, one trophy', go: 'See the semifinals' };
+  if (!model.isFinal) return { title: 'Four teams left, one trophy', go: 'See the semifinals' };
+  const g = model.games[0].game;
+  const [a, b] = [g.winner, g.loser].sort((x, y) => x.team_id - y.team_id);
+  return { title: `${a.manager} vs. ${b.manager} for the trophy`, go: 'See the final' };
+}
+
+if (typeof module !== 'undefined') module.exports = { poPage, poRange, poCtaText, PO_TITLE, PO_THIRD };
 
 /* ---------- markup (browser only: uses the page's esc, f2, f1, secHead, liveBanked, wlOf) ---------- */
+
+function poCta(model) {
+  const t = poCtaText(model);
+  return t ? `<a class="pt-cta" href="#playoffs"><span class="pt-cta-t"><span aria-hidden="true">🏆</span> ${esc(t.title)}</span><span class="pt-cta-go">${t.go} <span aria-hidden="true">→</span></span></a>` : '';
+}
 
 // The title games whose chart shows Coach's swaps, by game key. Kept across refreshes.
 const poShown = new Set();

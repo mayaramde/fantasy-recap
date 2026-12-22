@@ -3369,6 +3369,7 @@ __BTS_SPRITE__<template id="bts-tpl">__BTS_PAGE__</template>
         <p class="dek">${liveLabel(w)} ${!w.complete && liveStale(w.captured_at, Date.now(), window.FANTASY_LIVE_API) ? `<span class="lv-stale">Updated ${updated(w.captured_at)}, a few minutes behind</span>.` : `Updated ${updated(w.captured_at)}.`} ${window.FANTASY_LIVE_API ? `Scores refresh about every ${w.complete || !anyPlaying ? 'minute' : `${LIVE_PLAYING / 1000} seconds`}${w.complete ? '' : anyPlaying ? ' while games are on' : ', and nothing is on the field right now'}.` : `Scores refresh once a day${w.complete ? '' : ', so the real-time numbers are on ESPN'}.`}</p>
       </div>
 
+      ${poCta(poModel())}
       ${showBanner ? `<a class="live-banner" href="${coachHref()}"><span>Want to know what to do about it? <b>Coach</b> has ${myTeam.get() ? 'your' : 'every team\'s'} swaps, injuries and empty slots for Week ${leadWithNext() ? ahead().week : w.week}${myTeam.get() ? '' : '. Pick yours'}.</span><span class="go">Open Coach →</span></a>` : ''}
 
       ${w.complete ? `<section>
@@ -4052,6 +4053,7 @@ __BTS_SPRITE__<template id="bts-tpl">__BTS_PAGE__</template>
         ${seasonStrip(w)}
       </div>
 
+      ${poCta(poModel())}
       ${stickers.length ? (w.complete
         ? `<div class="stickers hub-chips">${stickers.map(sticker).join('')}</div>`
         : `<div class="stickers hub-chips scoreboard">${stickers.map(scoreCard).join('')}</div>`) : ''}
@@ -5565,6 +5567,7 @@ __BTS_JS__
     if (d.snw) return `button[data-snw="${d.snw}"][data-sn-team="${d.snTeam}"]`;
     if (el.matches('[data-tp-sheet]')) return '[data-tp-sheet]';
     if (el.matches('.tp-seg a')) return `.tp-seg a[href="${el.getAttribute('href')}"]`;
+    if (el.matches('.pt-cta')) return '.pt-cta';
     const det = el.tagName === 'SUMMARY' && el.parentElement;
     if (det && det.dataset.bench) return `details[data-bench="${det.dataset.bench}"] > summary`;
     if (det && det.dataset.hubOpen) return `details[data-hub-open="${CSS.escape(det.dataset.hubOpen)}"] > summary`;
