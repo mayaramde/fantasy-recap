@@ -10,7 +10,8 @@ An article is kept only if
   - it tags at most MAX_ATHLETES players (a rankings listicle that tags forty is not news about any
     one of them), and at least one of them is on a league roster in the newest capture; and
   - nothing in its headline or description reads as off-field (see OFF_FIELD). When in doubt it's
-    dropped: this module is for football, and a courtroom story has no business under a team's name.
+    dropped: this module is for football, and a courtroom story has no business under a team's name; and
+  - it tags no player that an off-field story in the same feed is about (see off_field_players).
 
 Best effort, like the scoreboard fetch: the feed is public and needs no cookies, and any failure
 (network, a changed shape, no capture to match against) writes nothing and exits 0, so the build
@@ -39,7 +40,22 @@ OFF_FIELD = re.compile(
     r"|custody|probation|sentenc\w+|plea|plead(?:s|ed|ing)?|guilty|victim|crash|hospitali[sz]ed|murder\w*|homicide"
     r"|manslaughter|rape\w*|sexual\w*|misconduct|guns?|firearms?|weapons?|stabb\w+|fatal\w*|die|dying"
     r"|pass(?:es|ed) away|mourn\w*|overdos\w+|drugs?|burglar\w*|theft|robb\w+|warrant|detained"
-    r"|arraign\w*)\b", re.IGNORECASE)
+    r"|arraign\w*"
+    # Personal life and a player's NFL future: absences, social media, retirement talk. Mostly phrases, so
+    # "personal best", "future picks", a "post" route, "away games", a vet's rest day ("excused from
+    # practice"), "walk away with the win", "closing in on" and "a new chapter" stay football.
+    r"|personal (?:reasons?|matters?|issues?)|family (?:matters?|reasons?|emergency)|bereavement"
+    r"|(?:un)?excused (?:for|due|from (?:the )?team)|unexcused|leave[- ]of[- ]absence|mental[- ]health"
+    r"|away from (?:the )?(?:team|club|facility|building)|cryptic (?:\w+ )?(?:posts?|messages?|tweets?)"
+    r"|instagram|ig (?:posts?|stor(?:y|ies)|live)|social[- ]media|tiktok|twitter|snapchat"
+    r"|(?:posted|posting|posts?) (?:on|to) x|delet(?:e|es|ed|ing) (?:\w+ )?(?:posts?|account)"
+    r"|(?:un)?retir(?:e|es|ed|ing|ement|ements)|(?:nfl|playing|football) future|(?:his|\w+'s) future"
+    r"|future with|hang(?:s|ed|ing)? up (?:his|the) cleats|call(?:s|ed|ing)? it a career|quit(?:s|ting)?"
+    r"|clos(?:e|es|ed|ing) (?:a|the|this|one) chapter|chapter closed"
+    r"|not expected (?:to be |back )?at (?:the )?(?:team(?:'s)? )?facilit(?:y|ies)"
+    r"|(?:step(?:s|ped|ping)?|walk(?:s|ed|ing)?) away from (?:the game|football|the nfl|the team))\b"
+    # Injury-report wording for a personal absence; outside the \b group since it starts with "(".
+    r"|\(personal\)|\bno[nt][- ]injury[- ]related\b", re.IGNORECASE)
 
 
 INJURY = re.compile(
@@ -78,17 +94,45 @@ def roster_ids(season):
     return {p["player_id"] for m in capture["matchups"] for s in ("home", "away") for p in m[s]["lineup"]}
 
 
+def off_field_players(articles):
+    """ESPN ids of the players an off-field story in this feed is about. A story about one of them that
+    reads as football ("How should fantasy managers handle uncertainty with Bucky Irving?") still exists
+    because of the off-field one, so it goes too. Only stories naming at most MAX_ATHLETES distinct players
+    count: an off-field roundup that tags forty players isn't about any one of them. Unlike keep(), a bad
+    tag skips only that tag, not the story, since skipping here would let the player's other stories back in.
+    Only this feed is seen: once the off-field story ages out of it, the player's other stories come back."""
+    ids = set()
+    for a in articles:
+        try:
+            if not OFF_FIELD.search(f"{a.get('headline') or ''} {a.get('description') or ''}"):
+                continue
+            tagged = set()
+            for c in a.get("categories") or []:
+                try:
+                    if c.get("type") == "athlete" and c.get("athleteId") is not None:
+                        tagged.add(int(c["athleteId"]))
+                except (KeyError, TypeError, ValueError, AttributeError):
+                    continue
+            if len(tagged) <= MAX_ATHLETES:
+                ids |= tagged
+        except (TypeError, AttributeError):
+            continue
+    return ids
+
+
 def keep(feed, rostered):
     """The trimmed articles worth keeping from one feed response. Anything malformed is skipped."""
     out = []
-    for a in feed.get("articles") or []:
+    articles = feed.get("articles") or []
+    shunned = off_field_players(articles)
+    for a in articles:
         try:
             ids = [int(c["athleteId"]) for c in a.get("categories") or []
                    if c.get("type") == "athlete" and c.get("athleteId") is not None]
             link = a["links"]["web"]["href"]
             headline, published = a["headline"], a["published"]
             datetime.fromisoformat(published.replace("Z", "+00:00"))
-            if (not ids or len(ids) > MAX_ATHLETES or not rostered.intersection(ids)
+            if (not ids or len(ids) > MAX_ATHLETES or not rostered.intersection(ids) or shunned.intersection(ids)
                     or not isinstance(headline, str) or not LINK.fullmatch(link)
                     or OFF_FIELD.search(f"{headline} {a.get('description') or ''}")):
                 continue
