@@ -1,0 +1,79 @@
+{
+  "season": 2026,
+  "week": 15,
+  "status": "draft",
+  "headline": "Maya brought three Houston Texans to a win-or-go-home game. Jahmyr Gibbs outscored all three of them by himself. Houston, we have a problem.",
+  "dek": "The week's two best scores met in the consolation bracket, which is a strange place to peak. Kyra and Amie, meanwhile, play for the trophy.",
+  "matchups": {
+    "5-6": "Kyra's gut had to pick between Burrow and Stafford again, this time with a playoff game on it, and it picked Burrow by barely more than a point. It's going to the championship, and it's bringing Kyra.",
+    "1-2": "In Week 5 it was George Pickens. In Week 13 it was Josh Downs. This week it was DJ Moore: 29.3 from Marlee's bench, more than any receiver she started. The chair is undefeated.",
+    "3-8": "In Week 11, Maddie started both sides of Ravens vs. Panthers. This week she went back to Carolina and started Bryce Young, Chuba Hubbard and the Bengals defense whose job was to stop them. It could not. Her defense finished at −8, and Cambri won a game Maddie mostly played against herself.",
+    "4-7": "Samantha and Tara split the Buffalo Bills this week. Tara got Khalil Shakir and the kicker. Samantha got custody of the quarterback, and the court ruled for her by 2.46."
+  },
+  "game_balls": [
+    {
+      "manager": "Samantha",
+      "title": "Same-day hire",
+      "text": "Last week Breece Hall was a senior partner at Samantha's firm. On Sunday morning she hired Sean Tucker, and within two minutes Tucker had Hall's spot in the lineup. He put up 21.3. Hall has been moved to of counsel.",
+      "stat": "21.3 pts, hired Sunday",
+      "emoji": "⏰",
+      "player": "Sean Tucker"
+    },
+    {
+      "manager": "Amie",
+      "title": "Benched Mahomes, on purpose",
+      "text": "Amie benched Patrick Mahomes for Caleb Williams in a playoff game, a move that would have sounded unhinged in August. Williams scored 32.54, tied for the most in the league. Mahomes scored 6.46. It's December.",
+      "stat": "+26.08 from QB swap",
+      "emoji": "🔄",
+      "player": "Caleb Williams"
+    },
+    {
+      "manager": "Maddie",
+      "title": "Bryce Young, by choice",
+      "text": "Last week a bye made Maddie start Bryce Young. This week Dak Prescott was available, and she started Young anyway. He threw four touchdowns. This time it was a choice.",
+      "stat": "30.5 pts at QB",
+      "emoji": "🪄",
+      "player": "Bryce Young"
+    }
+  ],
+  "flags": [
+    {
+      "manager": "Tara",
+      "title": "Two ways to win, neither taken",
+      "text": "Tara had two winning moves on her bench. Brock Purdy outscored her starting quarterback again, his fourth time since Week 11, and Jason Myers outscored her starting kicker by 6, which alone would have covered the margin. Tara had a menu and ordered the wrong two things.",
+      "stat": "−8.8 at QB",
+      "emoji": "🍽️",
+      "player": "Brock Purdy"
+    }
+  ],
+  "tough_breaks": [
+    {
+      "manager": "Kyra",
+      "title": "Drake London, concussion",
+      "text": "Drake London left in the second quarter with a concussion and is now in the NFL's concussion protocol. We're hoping he feels better soon.",
+      "stat": "Left in 2nd quarter",
+      "player": "Drake London"
+    },
+    {
+      "manager": "Marlee",
+      "title": "Amon-Ra St. Brown, ribs",
+      "text": "Amon-Ra St. Brown left Sunday night's game in the second quarter with a rib injury. His coach said it isn't expected to be a long-term issue, and reports say he has a chance to play next week.",
+      "stat": "Ribs, left early",
+      "player": "Amon-Ra St. Brown"
+    }
+  ],
+  "glossary": [
+    {
+      "term": "Win-or-go-home",
+      "definition": "A playoff game where the loser is out of the title race, which is how Maya's title run ended this week."
+    },
+    {
+      "term": "Consolation bracket",
+      "definition": "The games for the teams that missed the playoffs, played for final placement instead of the trophy, like Samantha vs. Tara, this week's custody hearing over the Bills."
+    },
+    {
+      "term": "Championship",
+      "definition": "The final, which in this league is scored over two weeks with the points added together, so Kyra and Amie play it through Week 17."
+    }
+  ]
+}
