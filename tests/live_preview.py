@@ -84,6 +84,11 @@ def scenario(name, step=0):
     if name == "flip":
         kw["bump"] = {t1: 0 if step == 0 else 60, t2: 0}
     nxt = inprogress(last, **kw)
+    if name == "final":
+        # The second week of the two-week final: every side banked a made-up week one, the left
+        # side far more, so she leads the game while trailing this week
+        for m in nxt["matchups"]:
+            m["home"]["carry"], m["away"]["carry"] = 140.5, 80.25
     return recap_weeks, captured, nxt, history, fp
 
 
@@ -100,7 +105,7 @@ def payload(name, step):
     return build.live_payload(facts, nxt, history[-1], fp=fp, history=history)
 
 
-STATES = ["live", "idle", "noprob", "stale", "delta", "flip"]
+STATES = ["live", "idle", "noprob", "stale", "delta", "flip", "final"]
 
 
 def main(out, serve):

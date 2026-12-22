@@ -139,7 +139,10 @@ def _pick_stat(stats, source, week):
     return None
 
 
-def _side(s, week, names, games):
+def _side(s, week, names, games, earlier=(), multi=False):
+    """One team's side of a matchup, for scoring period `week`. `earlier` lists the scoring
+    periods of the same matchup before this one: the two-week final is one ESPN matchup
+    period (16) over scoring periods 16 and 17, and ESPN's totals for it run across both."""
     if not s:
         return None
     lineup = []
@@ -175,11 +178,43 @@ def _side(s, week, names, games):
         })
     return {
         "team_id": s.get("teamId"),
-        "points": round2(_nn(s.get("totalPointsLive"), s.get("totalPoints"))),
-        "projected": round2(_nn(s.get("totalProjectedPointsLive"), s.get("totalProjectedPoints"))),
+        **_week_totals(s, earlier, lineup, multi),
         "win_probability": s.get("winProbability"),
         "lineup": lineup,
     }
+
+
+def _week_totals(s, earlier, lineup, multi=False):
+    """This week's points and ESPN's live projection, plus `carry`: what the side banked in the
+    matchup's earlier weeks (0 for a one-week matchup). The twin of weekTotals() in capture.js.
+
+    A one-week matchup keeps ESPN's totals as they are. In a multi-week one (`multi`, the two-week
+    final) ESPN's totals may run across the whole matchup, so this week's points are its starters'
+    own, which is exact either way. The projection is ESPN's with the banked points taken off when
+    ESPN's total turns out to run across both weeks, ESPN's as is when it covers this week alone,
+    and otherwise (a past week recaptured later) the starters' own projections."""
+    total = _nn(s.get("totalPointsLive"), s.get("totalPoints"))
+    proj = _nn(s.get("totalProjectedPointsLive"), s.get("totalProjectedPoints"))
+    by = s.get("pointsByScoringPeriod") or {}
+    carry = round2(sum(by.get(str(w)) or 0 for w in earlier))
+    if not multi:
+        return {"points": round2(total), "projected": round2(proj), "carry": carry}
+    starting = [p for p in lineup if p["slot"] not in ("BENCH", "IR")]
+    points = round2(sum(p["points"] for p in starting))
+    if total is not None and proj is not None and abs(total - carry - points) < 0.05:
+        proj = proj - carry
+    elif total is None or proj is None or abs(total - points) >= 0.05:
+        proj = sum(p["projected"] or 0 for p in starting)
+    return {"points": points, "projected": round2(proj), "carry": carry}
+
+
+def _periods(settings, week):
+    """(matchup period, its scoring periods) for scoring period `week`, from ESPN's
+    scheduleSettings.matchupPeriods ({"16": [16, 17]}). One week, one period when ESPN says nothing."""
+    for k, weeks in (((settings or {}).get("scheduleSettings") or {}).get("matchupPeriods") or {}).items():
+        if week in (weeks or []):
+            return int(k), sorted(weeks)
+    return week, [week]
 
 
 def _add_injury_details(rows, week):
@@ -212,8 +247,18 @@ def _add_injury_details(rows, week):
         return
 
 
+def week_of(status):
+    """The scoring period (the site's "week") ESPN is on. Not currentMatchupPeriod: the two-week
+    final is one matchup period, so in Week 17 that still reads 16. Capped at the season's last
+    scoring period. The twin of weekOf() in capture.js."""
+    status = status or {}
+    week = status.get("latestScoringPeriod") or status.get("currentMatchupPeriod")
+    last = status.get("finalScoringPeriod")
+    return min(week, last) if week and last else week
+
+
 def current_week():
-    return _get(f"{BASE}?view=mStatus")["status"]["currentMatchupPeriod"]
+    return week_of(_get(f"{BASE}?view=mStatus")["status"])
 
 
 def fetch_week(week):
@@ -222,13 +267,23 @@ def fetch_week(week):
     teams_res = _get(f"{BASE}?view=mTeam")
     status_res = _get(f"{BASE}?view=mStatus")
     tx_res = _get(f"{BASE}?view=mTransactions2&scoringPeriodId={week}")
+    settings_res = _get(f"{BASE}?view=mSettings")
     games = _pro_games(week)
 
+    period, weeks = _periods(settings_res.get("settings"), week)
+    earlier = [w for w in weeks if w < week]
     names = {}
-    matchups = [{"id": m.get("id"), "winner": m.get("winner"),
-                 "home": _side(m.get("home"), week, names, games),
-                 "away": _side(m.get("away"), week, names, games)}
-                for m in box.get("schedule") or [] if m.get("matchupPeriodId") == week]
+    multi = len(weeks) > 1
+    # ESPN decides a multi-week matchup only at its end, so an earlier week never takes its winner
+    # (a recapture of Week 16 once the final is over would otherwise count the title twice)
+    matchups = [{"id": m.get("id"), "winner": m.get("winner") if week == max(weeks) else "UNDECIDED",
+                 # ESPN's bracket: WINNERS_BRACKET (the title game), WINNERS_CONSOLATION_LADDER
+                 # (third place), LOSERS_CONSOLATION_LADDER, or NONE in the regular season
+                 "playoff_tier": m.get("playoffTierType"),
+                 "matchup_period": period,
+                 "home": _side(m.get("home"), week, names, games, earlier, multi),
+                 "away": _side(m.get("away"), week, names, games, earlier, multi)}
+                for m in box.get("schedule") or [] if m.get("matchupPeriodId") == period]
     _add_injury_details([p for m in matchups for s in (m["home"], m["away"]) if s for p in s["lineup"]], week)
 
     # Names for transacted players who aren't on anyone's current lineup (e.g. dropped)
@@ -275,11 +330,21 @@ def fetch_week(week):
         "captured_at": _now_iso(),
         "espn_status": {"current_matchup_period": status.get("currentMatchupPeriod"),
                         "latest_scoring_period": status.get("latestScoringPeriod")},
-        "complete": bool(matchups) and all(m["winner"] and m["winner"] != "UNDECIDED" for m in matchups),
+        "complete": week_complete(matchups, week, weeks, status),
         "matchups": matchups,
         "teams": teams,
         "transactions": transactions,
     }
+
+
+def week_complete(matchups, week, weeks, status):
+    """Every game of this week is decided. In an earlier week of a multi-week matchup ESPN names
+    no winner until the last week, so that week is done once ESPN has moved past it."""
+    if not matchups:
+        return False
+    if week < max(weeks):
+        return ((status or {}).get("latestScoringPeriod") or 0) > week
+    return all(m["winner"] and m["winner"] != "UNDECIDED" for m in matchups)
 
 
 # ---------- the shape capture.js and fetch_week must agree on ----------
@@ -300,6 +365,8 @@ _PLAYER = {"player_id": "int", "name": "str", "pos": "str", "pro_team_id": "int?
 # A "?" on a key means the key may be absent (week-01 and week-02 were captured before
 # capture.js started recording win_probability); a "?" on a type means the value may be null.
 _SIDE = {"team_id": "int", "points": "num", "projected": "num?", "win_probability?": "num?",
+         # Points banked in the matchup's earlier weeks (the two-week final); absent before it
+         "carry?": "num",
          "lineup": [_PLAYER]}
 _ITEM = {"type": "str", "player_id": "int", "name": "str", "from_team_id": "int?",
          "to_team_id": "int?", "from_slot": "str?", "to_slot": "str?"}
@@ -307,7 +374,10 @@ SHAPE = {
     "season": "int", "week": "int", "captured_at": "str",
     "espn_status": {"current_matchup_period": "int?", "latest_scoring_period": "int?"},
     "complete": "bool",
-    "matchups": [{"id": "int", "winner": "str", "home": _SIDE, "away": _SIDE}],
+    "matchups": [{"id": "int", "winner": "str",
+                  # Added with the two-week final; absent for weeks captured before it
+                  "playoff_tier?": "str?", "matchup_period?": "int",
+                  "home": _SIDE, "away": _SIDE}],
     "teams": [{"team_id": "int", "wins": "int", "losses": "int", "ties": "int",
                "points_for": "num", "points_against": "num", "waiver_rank?": "int?"}],
     "transactions": [{"type": "str", "team_id": "int", "date": "str", "bid": "num",

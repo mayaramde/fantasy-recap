@@ -393,9 +393,14 @@ def analyze(week, history):
             teams.append({"team_id": s["team_id"], "points": s["points"], "projected": s["projected"],
                           "opponent_id": o["team_id"], "opponent_points": o["points"],
                           "result": "W" if won else ("T" if m["winner"] == "TIE" else ("L" if m["winner"] in ("HOME", "AWAY") else "-")),
-                          "margin": round(s["points"] - o["points"], 2),
+                          # Over the whole matchup: the two-week final is decided on both weeks'
+                          # points, so its margin (and ESPN's W/L) counts what each side banked
+                          "margin": round(s["points"] + (s.get("carry") or 0) - o["points"] - (o.get("carry") or 0), 2),
+                          "opponent_carry": o.get("carry") or 0,
                           # ESPN's in-week estimate of the final score (points so far + remaining projections)
-                          "live_projection": s["projected"], "win_probability": s.get("win_probability")})
+                          "live_projection": s["projected"], "win_probability": s.get("win_probability"),
+                          # The two-week final: points banked in its first week, and ESPN's bracket tier
+                          "carry": s.get("carry") or 0, "playoff_tier": m.get("playoff_tier")})
 
     ranked = sorted(teams, key=lambda t: t["points"], reverse=True)
     for rank, t in enumerate(ranked, 1):
@@ -413,7 +418,8 @@ def analyze(week, history):
         t["team_name"] = TEAM_NAME[t["team_id"]]
         t["optimal_points"] = opt_total
         t["points_left_on_bench"] = round(opt_total - t["points"], 2)
-        t["would_have_won_with_optimal"] = t["result"] == "L" and opt_total > t["opponent_points"]
+        t["would_have_won_with_optimal"] = (t["result"] == "L" and
+                                            opt_total + t["carry"] > t["opponent_points"] + t["opponent_carry"])
         t["worst_bench_call"] = worst_bench_call(r)
         t["lineup_swaps"] = lineup_swaps(week, t["team_id"], r)
         # The box score shows each player's NFL team as its logo, so carry it here with the

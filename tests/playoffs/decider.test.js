@@ -199,3 +199,11 @@ test('the named player is one still to play in that window', () => {
   assert.equal(r.type, 'swing');
   assert.equal(r.decider.last, 'Gibbs');
 });
+
+test('decide reads banked points from the payload sides when no carry is passed', () => {
+  const s = (id, pts, carry) => ({ team_id: id, manager: `M${id}`, carry, starters: [{ player_id: id, name: `P ${id}`, slot: 'RB', points: pts, projected: pts, state: 'post', kickoff: '2026-12-27T18:00:00Z' }], bench: [] });
+  const r = decide({ key: '2-6', winner: s(6, 120.25, 100), loser: s(2, 110, 140) });
+  assert.equal(r.winner, 2);
+  assert.equal(r.totals[2], 250);
+  assert.deepEqual(decide({ key: '2-6', winner: s(6, 120.25, 100), loser: s(2, 110, 140) }, { carry: {} }).winner, 6);
+});

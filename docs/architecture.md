@@ -12,7 +12,19 @@ ESPN's league settings, mirrored in `league.json` (the source of truth; edit it,
   a win in the standings), no home-field advantage, no bonus wins.
 - **Playoffs** (`playoffs`): top 4, **no byes**. Seeds 1v4 and 2v3 play Week 15; the championship is the two
   teams' combined points over Weeks 16 and 17 (`championship_weeks: 2`). Seeding ties go to total points for;
-  no reseeding; no playoff home-field advantage; everyone else plays a consolation ladder. `site/playoffs.py`
+  no reseeding; no playoff home-field advantage; everyone else plays a consolation ladder.
+  ESPN keeps each two-week game as one matchup period (16) over scoring periods 16 and 17
+  (`scheduleSettings.matchupPeriods`), and `status.currentMatchupPeriod` reads 16 all through Week 17. So both
+  captures (`capture.js` and its twin `espn_fetch.py`) take the week from `status.latestScoringPeriod`, find its games
+  by their matchup period, and report each side's points for that week alone, with what she banked in the earlier
+  week as `carry` (ESPN's totals run across both weeks, so the capture takes it back off). Each game also carries
+  ESPN's `playoff_tier`: `WINNERS_BRACKET` is the title game, `WINNERS_CONSOLATION_LADDER` third place. ESPN names no
+  winner until Week 17 is over, so Week 16 counts as complete once ESPN's scoring period moves past it, with every
+  result `-` (and an earlier week never takes ESPN's two-week winner, even recaptured later). Downstream the game is
+  the two weeks together: `analyze.py`'s margins, and in the page payload each side's `points`, `projected`,
+  `optimal` and `live_projection`, include `carry`, so every scoreboard, margin and W/L agrees with ESPN's result;
+  `week_points` is this week alone, and the Live and matchup pages show it under the score ("X this week, Y from
+  week one"). Week one's `-` shows no W/L badge and no final-score stickers. `site/playoffs.py`
   simulates and draws exactly this bracket. It derives byes from the field size (a power-of-two field has
   none), so the Standings page's Bye column and stickers can't disagree with the bracket.
   The Playoff picture also draws the consolation ladder behind a toggle (`season.playoffs.ladder`, only when
@@ -114,7 +126,7 @@ ESPN's league settings, mirrored in `league.json` (the source of truth; edit it,
   ("It comes down to Gibbs on Sunday night"); earlier, or once that window is over, it is `early` ("from Saturday on"); leading after every window is `wire`; nobody left to play is `final`;
   a missing projection or kickoff is `unknown`, and nothing there throws. `decideWithSwaps` reruns it with the
   Coach advice swaps made. The championship is two weeks, so in its second week the caller passes week one's
-  score as `decide(game, {carry})`; the payload doesn't carry it. `lineup_news.js` makes one card per
+  score as `decide(game, {carry})`; without it, `decide` reads each side's `carry` from the live payload. `lineup_news.js` makes one card per
   pre-kickoff starter on a team still alive (the semifinal four, then the two finalists) with an
   ESPN designation (`injury` on the row) or a 0.0 projection without a bye, priced against the best healthy
   bench player who fits his slot, with her projected margin if he sits (null while any projection is

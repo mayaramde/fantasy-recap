@@ -85,7 +85,8 @@ function decide(game, opts) {
     if (!sides.every((s) => s && typeof s.team_id === 'number' && Array.isArray(s.starters) && s.starters.length)) throw new Error('shape');
     const ids = sides.map((s) => s.team_id);
     const mgr = Object.fromEntries(sides.map((s) => [s.team_id, s.manager]));
-    const carry = (opts && opts.carry) || {};
+    // Banked points: opts.carry, or else each side's own `carry` from the live payload
+    const carry = (opts && opts.carry) || Object.fromEntries(sides.filter((s) => typeof s.carry === 'number').map((s) => [s.team_id, s.carry]));
     const banked = (id) => (typeof carry[id] === 'number' ? carry[id] : 0);
     const totals = {}, stillToPlay = {}, windows = new Map(), before = {};
     let missing = false;
@@ -192,10 +193,10 @@ function withSwaps(game, advice, teamIds) {
 }
 
 // decide() for the better lineup button: the same game with `teamIds`' advice swaps applied.
-function decideWithSwaps(game, advice, teamIds) {
+function decideWithSwaps(game, advice, teamIds, opts) {
   let swapped;
   try { swapped = withSwaps(game, Array.isArray(advice) ? advice : [], teamIds); } catch { swapped = game; }
-  return decide(swapped);
+  return decide(swapped, opts);
 }
 
 if (typeof module !== 'undefined') module.exports = { decide, decideWithSwaps, withSwaps, poValue, poWindowOf, poLastName, poSides, poRound, poFmt };

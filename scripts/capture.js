@@ -15,14 +15,15 @@
 // Note: `teams` records are season-to-date as of capture time; per-week
 // standings are rebuilt from matchup results in site/build.py.
 
-// weeks: an array of week numbers, 'current' for ESPN's current matchup week, or
+// weeks: an array of week numbers, 'current' for ESPN's current scoring week, or
 // 'next' for the week after it (a preview: rosters and projections, no scores).
 window.fantasyCapture = async (weeks) => {
 if (weeks === 'current' || weeks === 'next') {
-  const { get } = espnHelpers();
-  const week = (await get('view=mStatus')).status.currentMatchupPeriod;
+  const { get, weekOf } = espnHelpers();
+  const status = (await get('view=mStatus')).status;
+  const week = weekOf(status);
   if (weeks === 'next') {
-    if (week >= 18) throw new Error(`no week after ${week}`);
+    if (week >= (status.finalScoringPeriod || 18)) throw new Error(`no week after ${week}`);
     return [await captureNextWeek(week + 1)];
   }
   weeks = [week];
@@ -176,22 +177,69 @@ const addInjuryDetails = async (rows, week) => {
   }
 };
 
-return { SEASON, SLOT, POS, round2, get, pickStat, trimPlayer, proGames, addInjuryDetails };
+// The scoring period (the site's "week") ESPN is on. Not currentMatchupPeriod: the two-week
+// final is one matchup period, so in Week 17 that still reads 16. The twin of week_of() in
+// scripts/espn_fetch.py.
+const weekOf = (status) => {
+  const week = status?.latestScoringPeriod || status?.currentMatchupPeriod;
+  const last = status?.finalScoringPeriod;
+  return week && last ? Math.min(week, last) : week;
+};
+
+// [matchup period, its scoring periods] for scoring period `week`, from ESPN's
+// scheduleSettings.matchupPeriods ({"16": [16, 17]}). The twin of _periods().
+const periodsOf = (settings, week) => {
+  for (const [k, weeks] of Object.entries(settings?.scheduleSettings?.matchupPeriods || {})) {
+    if ((weeks || []).includes(week)) return [Number(k), [...weeks].sort((a, b) => a - b)];
+  }
+  return [week, [week]];
+};
+
+// This week's points and ESPN's live projection, plus `carry`: what the side banked in the
+// matchup's earlier weeks. A one-week matchup keeps ESPN's totals. In a multi-week one (the
+// two-week final) ESPN's totals may run across the whole matchup, so this week's points are its
+// starters' own; the projection follows ESPN's when its total checks out against them, and the
+// starters' own projections otherwise. The twin of _week_totals().
+const weekTotals = (s, earlier, lineup, multi = false) => {
+  const total = s.totalPointsLive ?? s.totalPoints ?? null;
+  let proj = s.totalProjectedPointsLive ?? s.totalProjectedPoints ?? null;
+  const by = s.pointsByScoringPeriod || {};
+  const carry = round2(earlier.reduce((n, w) => n + (by[String(w)] || 0), 0));
+  if (!multi) return { points: round2(total), projected: round2(proj), carry };
+  const starting = lineup.filter((p) => p.slot !== 'BENCH' && p.slot !== 'IR');
+  const points = round2(starting.reduce((n, p) => n + p.points, 0));
+  if (total != null && proj != null && Math.abs(total - carry - points) < 0.05) proj -= carry;
+  else if (total == null || proj == null || Math.abs(total - points) >= 0.05) proj = starting.reduce((n, p) => n + (p.projected || 0), 0);
+  return { points, projected: round2(proj), carry };
+};
+
+// Every game of this week is decided. In an earlier week of a multi-week matchup ESPN names
+// no winner until the last week, so that week is done once ESPN has moved past it.
+const weekComplete = (matchups, week, weeks, status) => {
+  if (!matchups.length) return false;
+  if (week < Math.max(...weeks)) return (status?.latestScoringPeriod || 0) > week;
+  return matchups.every((m) => m.winner && m.winner !== 'UNDECIDED');
+};
+
+return { SEASON, SLOT, POS, round2, get, pickStat, trimPlayer, proGames, addInjuryDetails, weekOf, periodsOf, weekTotals, weekComplete };
 }
 
 // One played (or in-progress) week: scores, rosters and the week's transactions.
 async function captureWeek(WEEK) {
-const { SEASON, SLOT, round2, get, pickStat, trimPlayer, proGames, addInjuryDetails } = espnHelpers();
+const { SEASON, SLOT, round2, get, pickStat, trimPlayer, proGames, addInjuryDetails, periodsOf, weekTotals, weekComplete } = espnHelpers();
 
-const [box, teamsRes, statusRes, txRes, games] = await Promise.all([
+const [box, teamsRes, statusRes, txRes, settingsRes, games] = await Promise.all([
   get(`view=mBoxscore&view=mMatchupScore&scoringPeriodId=${WEEK}`),
   get('view=mTeam'),
   get('view=mStatus'),
   get(`view=mTransactions2&scoringPeriodId=${WEEK}`),
+  get('view=mSettings'),
   proGames(WEEK),
 ]);
 
 const names = {};
+const [PERIOD, PERIOD_WEEKS] = periodsOf(settingsRes.settings, WEEK);
+const EARLIER = PERIOD_WEEKS.filter((w) => w < WEEK);
 
 const side = (s) => {
   if (!s) return null;
@@ -201,16 +249,19 @@ const side = (s) => {
   });
   return {
     team_id: s.teamId,
-    points: round2(s.totalPointsLive ?? s.totalPoints),
-    projected: round2(s.totalProjectedPointsLive ?? s.totalProjectedPoints ?? null),
+    ...weekTotals(s, EARLIER, lineup, PERIOD_WEEKS.length > 1),
     win_probability: s.winProbability ?? null,
     lineup,
   };
 };
 
 const matchups = box.schedule
-  .filter((m) => m.matchupPeriodId === WEEK)
-  .map((m) => ({ id: m.id, winner: m.winner, home: side(m.home), away: side(m.away) }));
+  .filter((m) => m.matchupPeriodId === PERIOD)
+  // playoff_tier: ESPN's bracket, WINNERS_BRACKET (the title game), WINNERS_CONSOLATION_LADDER
+  // (third place), LOSERS_CONSOLATION_LADDER, or NONE in the regular season
+  // ESPN decides a multi-week matchup only at its end, so an earlier week never takes its winner
+  .map((m) => ({ id: m.id, winner: WEEK === Math.max(...PERIOD_WEEKS) ? m.winner : 'UNDECIDED', playoff_tier: m.playoffTierType ?? null, matchup_period: PERIOD,
+    home: side(m.home), away: side(m.away) }));
 await addInjuryDetails(matchups.flatMap((m) => [m.home, m.away]).filter(Boolean).flatMap((s) => s.lineup), WEEK);
 
 // Player names for transacted players not on a current lineup (e.g., dropped players)
@@ -267,7 +318,7 @@ const capture = {
     current_matchup_period: statusRes.status?.currentMatchupPeriod,
     latest_scoring_period: statusRes.status?.latestScoringPeriod,
   },
-  complete: matchups.every((m) => m.winner && m.winner !== 'UNDECIDED'),
+  complete: weekComplete(matchups, WEEK, PERIOD_WEEKS, statusRes.status),
   matchups,
   teams,
   transactions,
@@ -302,15 +353,17 @@ return {
 // a file under week-NN/ would look to the site like a week in progress and take the Live
 // page over from the real one.
 async function captureNextWeek(WEEK) {
-const { SEASON, SLOT, round2, get, trimPlayer, proGames, addInjuryDetails } = espnHelpers();
+const { SEASON, SLOT, round2, get, trimPlayer, proGames, addInjuryDetails, periodsOf } = espnHelpers();
 
-const [sched, rosterRes, teamsRes, statusRes, games] = await Promise.all([
+const [sched, rosterRes, teamsRes, statusRes, settingsRes, games] = await Promise.all([
   get(`view=mMatchupScore&scoringPeriodId=${WEEK}`),
   get(`view=mRoster&scoringPeriodId=${WEEK}`),
   get('view=mTeam'),
   get('view=mStatus'),
+  get('view=mSettings'),
   proGames(WEEK),
 ]);
+const [PERIOD] = periodsOf(settingsRes.settings, WEEK);
 
 const rosters = {};
 for (const t of rosterRes.teams || []) {
@@ -333,8 +386,9 @@ const side = (teamId) => {
 };
 
 const matchups = (sched.schedule || [])
-  .filter((m) => m.matchupPeriodId === WEEK)
-  .map((m) => ({ id: m.id, winner: 'UNDECIDED', home: side(m.home?.teamId), away: side(m.away?.teamId) }));
+  .filter((m) => m.matchupPeriodId === PERIOD)
+  .map((m) => ({ id: m.id, winner: 'UNDECIDED', playoff_tier: m.playoffTierType ?? null, matchup_period: PERIOD,
+    home: side(m.home?.teamId), away: side(m.away?.teamId) }));
 
 const teams = (teamsRes.teams || []).map((t) => ({
   team_id: t.id,
