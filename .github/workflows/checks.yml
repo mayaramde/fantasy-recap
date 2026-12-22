@@ -38,6 +38,7 @@ jobs:
       - run: python -m unittest tests.test_odds_range -v
       - run: python -m unittest tests.test_swap_field -v
       - run: python -m unittest tests.test_lineup_swaps -v
+      - run: python -m unittest tests.test_two_week_final -v
       - run: python -m unittest tests.test_team_profile_gameday -v
       - run: python -m unittest tests.test_team_profile_season -v
       - run: python -m unittest tests.test_finale_popup -v

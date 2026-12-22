@@ -218,12 +218,19 @@ def write_box_lines(out, recap_weeks, preview):
 
 
 def side(t, live, states_known, stats=None):
+    # The two-week final is one game over Weeks 16 and 17, so in Week 17 a side's score is the
+    # game's: what she banked in Week 16 (`carry`) plus this week, the total ESPN decides it on.
+    # Every scoreboard, margin and W/L on the page then agrees; `week_points` is this week alone,
+    # which is what her starters' rows add up to.
+    carry = t.get("carry") or 0
+    plus = lambda x: x if x is None or not carry else round(x + carry, 2)
     return {
         "team_id": t["team_id"], "manager": t["manager"], "team_name": t["team_name"],
-        "points": t["points"], "projected": t["projected"], "optimal": t["optimal_points"],
+        "points": plus(t["points"]), "projected": plus(t["projected"]), "optimal": plus(t["optimal_points"]),
         "points_left": t["points_left_on_bench"], "result": t["result"],
-        "live_projection": t.get("live_projection"), "win_probability": t.get("win_probability"),
+        "live_projection": plus(t.get("live_projection")), "win_probability": t.get("win_probability"),
         "remaining_projection": t.get("remaining_projection"),
+        "week_points": t["points"], "carry": carry, "playoff_tier": t.get("playoff_tier"),
         "yet_to_play": t.get("yet_to_play", 0), "playing_now": t.get("playing_now", 0),
         "swaps": [{k: s[k] for k in ("started", "started_points", "started_pos", "benched", "benched_points",
                                      "benched_pos", "slot", "gain")}
@@ -290,7 +297,9 @@ def week_payload(facts, recap, live=False, stats=None):
             continue
         seen.add(key)
         a, b = teams[key[0]], teams[key[1]]
-        winner, loser = (a, b) if a["points"] >= b["points"] else (b, a)
+        # The two-week final is won on both weeks' points, so the leader counts what each banked
+        lead = lambda t: t["points"] + (t.get("carry") or 0)
+        winner, loser = (a, b) if lead(a) >= lead(b) else (b, a)
         games.append({"key": f"{key[0]}-{key[1]}", "winner": side(winner, live, states_known, stats),
                       "loser": side(loser, live, states_known, stats),
                       "blurb": recap.get("matchups", {}).get(f"{key[0]}-{key[1]}", "")})
@@ -1476,10 +1485,18 @@ def lookback_card(team, teams, week):
     ranked = sorted(teams, key=lambda t: t["points"], reverse=True)
     rank = next(i for i, t in enumerate(ranked, 1) if t["team_id"] == team["team_id"])
     pts, opp_pts = team["points"], team["opponent_points"]
-    margin = abs(round(pts - opp_pts, 2))
+    carry, opp_carry = team.get("carry") or 0, team.get("opponent_carry") or 0
+    margin = abs(round(pts + carry - opp_pts - opp_carry, 2))
     won = team["result"] == "W"
     verb = "Won" if won else "Lost"
-    if rank == 1:
+    if team["result"] not in ("W", "L", "T"):
+        # The first week of the two-week final: nobody has won yet
+        lead = pts + carry >= opp_pts + opp_carry
+        text = (f"{'Leads' if lead else 'Trails'} {_pts(pts)}-{_pts(opp_pts)} after week one of two."
+                if margin else f"Tied at {_pts(pts)} after week one of two.")
+    elif carry or opp_carry:
+        text = (f"{verb} {_pts(round(pts + carry, 2))}-{_pts(round(opp_pts + opp_carry, 2))} over the two weeks.")
+    elif rank == 1:
         text = f"Top score in the league this week: {_pts(pts)} points."
     elif rank == len(teams):
         text = f"Bottom of the league this week with {_pts(pts)} points. Nowhere to go but up."
@@ -1888,6 +1905,8 @@ def season_payload(facts_list, weeks):
     for s in teams.values():
         streak = ""
         for g in reversed(s["weekly"]):
+            if g["result"] == "-":
+                continue  # week one of the two-week final decides nothing on its own
             if not streak:
                 streak = g["result"]
                 count = 1

@@ -2281,7 +2281,7 @@ __BTS_SPRITE__<template id="bts-tpl">__BTS_PAGE__</template>
           ${[['winner', g.winner, 'W'], ['loser', g.loser, 'L']].map(([cls, s, r]) => `
             <div class="bug-row ${cls}">
               <div><div class="bug-mgr">${esc(s.manager)}</div><div class="bug-team">${esc(s.team_name)}</div></div>
-              <div class="bug-score">${f2(s.points)}${w.complete ? `<span class="wl ${r}">${r}</span>` : ''}</div>
+              <div class="bug-score">${f2(s.points)}${w.complete && wlOf(s) ? `<span class="wl ${wlOf(s)}">${wlOf(s)}</span>` : ''}</div>
             </div>`).join('')}
         </div>
         ${w.live && !w.complete ? liveStrip(g) : ''}
@@ -3002,7 +3002,7 @@ __BTS_SPRITE__<template id="bts-tpl">__BTS_PAGE__</template>
       <button type="button" class="gb${on ? ' sel' : ''}${mine ? ' mine' : ''}" data-rp-game="${esc(g.key)}" aria-pressed="${on}" aria-controls="rp-tape-${esc(g.key)}">
         ${mine ? '<span class="gb-you">Your game</span>' : ''}
         <span class="gb-split">${[['win', g.winner, 'W'], ['lose', g.loser, 'L']].map(([cls, s, r]) => {
-          const badge = w.complete ? `<span class="wl ${r}">${r}</span>` : '';
+          const badge = w.complete && wlOf(s) ? `<span class="wl ${wlOf(s)}">${wlOf(s)}</span>` : '';
           return `
           <span class="gb-row ${cls}">
             <span class="gb-who"><span class="gb-mgr">${esc(s.manager)}</span><span class="gb-team">${esc(s.team_name)}</span><span class="gb-stand">${standAt(s.team_id, w)}</span></span>
@@ -3250,7 +3250,7 @@ __BTS_SPRITE__<template id="bts-tpl">__BTS_PAGE__</template>
     const side = (s, cls) => `
       <div class="lv-side ${cls}">
         <div class="mgr">${esc(s.manager)}</div><div class="team">${esc(s.team_name)}</div>
-        <div class="lv-score num ${lead === s.team_id ? 'lead' : ''}">${cls === 'r' ? liveDelta(s.team_id) : ''}${f2(s.points)}${cls === 'r' ? '' : liveDelta(s.team_id)}</div>
+        <div class="lv-score num ${lead === s.team_id ? 'lead' : ''}">${cls === 'r' ? liveDelta(s.team_id) : ''}${f2(s.points)}${cls === 'r' ? '' : liveDelta(s.team_id)}</div>${liveBanked(s)}
       </div>`;
     return `
       <section class="lv-hero-wrap" aria-labelledby="lv-hero-h">
@@ -3259,7 +3259,7 @@ __BTS_SPRITE__<template id="bts-tpl">__BTS_PAGE__</template>
           <div class="lv-top"><span>${picked ? `Viewing as ${esc(a.manager)}` : 'Closest to a coin flip'}</span><span class="lv-tag ${picked ? '' : 'pick'}">${picked ? (onField.length ? 'Live' : 'Between games') : 'Not your team'}</span></div>
           <div class="lv-versus" aria-live="polite">${side(a, 'l')}<div class="lv-vs" aria-hidden="true">vs</div>${side(b, 'r')}</div>
           <div class="lv-leadline">
-            <span>${leader ? `<b>${esc(leader.manager)}</b> leads by <b>${f2(liveGap(game))}</b>` : `Tied at <b>${f2(a.points)}</b>`}</span>
+            <span>${leader ? `<b>${esc(leader.manager)}</b> leads by <b>${f2(liveGap(game))}</b>${a.carry || b.carry ? ' over both weeks' : ''}` : `Tied at <b>${f2(a.points)}</b>`}</span>
             ${flipped ? '<span class="lv-sticker">Lead changed</span>' : ''}
             ${a.live_projection != null && b.live_projection != null ? `<span class="lv-hint">Projected ${esc(a.manager)} ${f1(a.live_projection)}, ${esc(b.manager)} ${f1(b.live_projection)}</span>` : ''}
           </div>
@@ -3303,8 +3303,8 @@ __BTS_SPRITE__<template id="bts-tpl">__BTS_PAGE__</template>
       <a class="lv-link" href="${base(w)}.game-${g.key}" aria-label="${esc(a.manager)} ${f2(a.points)}, ${esc(b.manager)} ${f2(b.points)}. ${leader ? `${esc(leader.manager)} leads by ${f1(liveGap(g))}. ` : 'Tied. '}${v ? `${v.label}, ${v.percent}% ${esc((v.favorite === 'left' ? a : b).manager)}. ` : ''}${flipped ? 'Lead changed. ' : ''}Open live box score">
         ${v ? `<div class="lv-card-head"><span class="lv-verdict ${v.tone}">${v.label}</span><span class="lv-pct">${v.percent}% ${esc((v.favorite === 'left' ? a : b).manager)}</span></div>` : ''}
         <div class="lv-top2">
-          <div class="lv-s"><div class="m">${esc(a.manager)}</div><div class="lv-sc num ${lead === a.team_id ? 'lead' : ''}">${f1(a.points)}${liveDelta(a.team_id)}</div></div>
-          <div class="lv-s r"><div class="m">${esc(b.manager)}</div><div class="lv-sc num ${lead === b.team_id ? 'lead' : ''}">${liveDelta(b.team_id)}${f1(b.points)}</div></div>
+          <div class="lv-s"><div class="m">${esc(a.manager)}</div><div class="lv-sc num ${lead === a.team_id ? 'lead' : ''}">${f1(a.points)}${liveDelta(a.team_id)}</div>${liveBanked(a)}</div>
+          <div class="lv-s r"><div class="m">${esc(b.manager)}</div><div class="lv-sc num ${lead === b.team_id ? 'lead' : ''}">${liveDelta(b.team_id)}${f1(b.points)}</div>${liveBanked(b)}</div>
         </div>
         <div class="lv-tug" role="img" aria-label="Share of points: ${esc(a.manager)} ${f1(a.points)}, ${esc(b.manager)} ${f1(b.points)}"><i class="l" style="width:${aw.toFixed(1)}%"></i><i class="r" style="width:${(100 - aw).toFixed(1)}%"></i><b class="mid"></b></div>
         <div class="lv-foot"><span>${leader ? `<b>${esc(leader.manager)}</b> leads by ${f1(liveGap(g))}` : 'Tied'}${flipped ? ' <span class="lv-sticker">Lead changed</span>' : ''}</span><span>${playing ? `<span class="live-dot" aria-hidden="true"></span>${playing} playing now` : 'No one on the field'}</span></div>
@@ -3343,6 +3343,11 @@ __BTS_SPRITE__<template id="bts-tpl">__BTS_PAGE__</template>
         ${scorePills(w)}
       </section>`;
   }
+
+  // In the second week of the two-week final a side's score is the game's, both weeks together
+  const liveBanked = (s) => (s.carry ? `<div class="lv-banked num">${f2(s.week_points)} this week, ${f2(s.carry)} from week one</div>` : '');
+  // ESPN's W, L or T for a side, or null while a two-week game is still undecided (week one)
+  const wlOf = (s) => (['W', 'L', 'T'].includes(s.result) ? s.result : null);
 
   function livePage(w) {
     const fmtDate = (iso) => new Date(iso).toLocaleString(undefined, { weekday: 'short', month: 'short', day: 'numeric' });
@@ -3422,6 +3427,8 @@ __BTS_SPRITE__<template id="bts-tpl">__BTS_PAGE__</template>
   // Sticker text is plain: sticker() escapes it, exactly once.
   function finalStickers(w) {
     const out = [];
+    // Week one of the two-week final decides nothing, so it has no winners to sticker
+    if (w.games.some((g) => !wlOf(g.winner))) return out;
     const margin = (g) => g.winner.points - g.loser.points;
     const byMargin = [...w.games].sort((a, b) => margin(b) - margin(a));
     const big = byMargin[0];
@@ -4051,7 +4058,7 @@ __BTS_SPRITE__<template id="bts-tpl">__BTS_PAGE__</template>
         ${secHead('board', 'Final scores')}
         <div class="final-lines">${w.games.map((g) => `
           <a href="#live.game-${g.key}">
-            <span class="w"><span class="ml-w">${isTie(g) ? 'T' : 'W'}</span><b>${esc(g.winner.manager)}</b><span class="num">${f2(g.winner.points)}</span></span>
+            <span class="w">${wlOf(g.winner) ? `<span class="ml-w">${isTie(g) ? 'T' : 'W'}</span>` : ''}<b>${esc(g.winner.manager)}</b><span class="num">${f2(g.winner.points)}</span></span>
             <span class="l">${esc(g.loser.manager)} <span class="num">${f2(g.loser.points)}</span></span>
           </a>`).join('')}</div>
       </section>
@@ -4118,10 +4125,10 @@ __BTS_SPRITE__<template id="bts-tpl">__BTS_PAGE__</template>
       <div class="crumbs"><a href="${base(w)}">${w.live ? 'Live · ' : ''}Week ${w.week}</a><span>›</span><span>${esc(W.manager)} vs ${esc(L.manager)}</span></div>
       ${draftBanner(w)}
       <div class="versus">
-        <div class="side winner"><div class="mgr">${mgrLink(W.manager)}</div><div class="team">${esc(W.team_name)}</div><div class="score">${f2(W.points)}</div></div>
+        <div class="side winner"><div class="mgr">${mgrLink(W.manager)}</div><div class="team">${esc(W.team_name)}</div><div class="score">${f2(W.points)}</div>${liveBanked(W)}</div>
         <div class="vs" aria-hidden="true">vs</div>
-        <div class="side right loser"><div class="mgr">${mgrLink(L.manager)}</div><div class="team">${esc(L.team_name)}</div><div class="score">${f2(L.points)}</div></div>
-        <div class="foot"><span>Week ${w.week} · ${w.complete ? 'Final' : `In progress · updated ${updated(w.captured_at)}`}</span><span>${esc(W.manager)} ${lead ? 'leads' : 'by'} ${f2(W.points - L.points)}</span></div>
+        <div class="side right loser"><div class="mgr">${mgrLink(L.manager)}</div><div class="team">${esc(L.team_name)}</div><div class="score">${f2(L.points)}</div>${liveBanked(L)}</div>
+        <div class="foot"><span>Week ${w.week} · ${w.complete ? 'Final' : `In progress · updated ${updated(w.captured_at)}`}</span><span>${W.points === L.points ? 'Tied' : `${esc(W.manager)} ${lead || !wlOf(W) ? 'leads' : 'by'} ${f2(W.points - L.points)}`}${W.carry || L.carry ? ' over both weeks' : ''}</span></div>
       </div>
       ${lead ? `<div style="margin-top:14px" class="a-live">${liveStrip(g).replace('class="live-strip"', 'class="live-strip" style="border:2px solid var(--edge);border-radius:14px"')}</div>` : ''}
       ${g.blurb ? `<p class="dek" style="color:var(--ink);margin-top:22px">${esc(g.blurb)}</p>` : ''}
@@ -4635,7 +4642,7 @@ __BTS_SPRITE__<template id="bts-tpl">__BTS_PAGE__</template>
     const hasPj = (g) => typeof g.projected === 'number' && g.projected > 0;
     const anyPj = weeks.some(hasPj);
     const max = Math.max(...weeks.map((g) => Math.max(g.points, hasPj(g) ? g.projected : 0)), t.avg || 0, 1) * 1.08;
-    const said = (r) => (r === 'W' ? 'won' : r === 'L' ? 'lost' : 'tied');
+    const said = (r) => (r === 'W' ? 'won' : r === 'L' ? 'lost' : r === 'T' ? 'tied' : 'week one of two');
     // Points over (+) or under (−) her projection: whole points under the bars, exact in the panel.
     const diff = (g) => Math.round((g.points - g.projected) * 100) / 100;
     const rnd = (n) => Math.sign(n) * Math.round(Math.abs(n));
@@ -4656,7 +4663,7 @@ __BTS_SPRITE__<template id="bts-tpl">__BTS_PAGE__</template>
             <span>beat it ${t.beat_proj} of ${t.proj_weeks}</span></p>`;
     const g = weeks.find((x) => x.week === pick);
     const aw = t.awards.filter((a) => a.week === pick);
-    const result = g.result === 'W' ? 'Won' : g.result === 'L' ? 'Lost' : 'Tied';
+    const result = g.result === 'W' ? 'Won' : g.result === 'L' ? 'Lost' : g.result === 'T' ? 'Tied' : 'Week one of two';
     const balls = t.awards.filter((a) => a.kind === 'game_balls').length, flags = t.awards.filter((a) => a.kind === 'flags').length;
     return `
       <section class="sn-sec sn-story" aria-labelledby="sn-st-h" data-sn-story="${id}">
