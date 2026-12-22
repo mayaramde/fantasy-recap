@@ -1,7 +1,7 @@
 const test = require('node:test');
 const assert = require('node:assert/strict');
 const { decide, decideWithSwaps, poWindowOf, poLastName } = require('../../site/playoffs/decider.js');
-const { game, byName, sideOf, swapItem } = require('./fixture.js');
+const { KICK, game, byName, sideOf, swapItem } = require('./fixture.js');
 
 const after = (r, label) => r.margins.find((m) => m.label === label);
 
@@ -170,4 +170,32 @@ test('a window is labelled and timed by its earliest kickoff, whoever is listed 
   const b = decide(g.kyraMaya).margins.find((m) => m.day === 'Sunday' && /AM$/.test(m.label));
   assert.equal(a.label, 'Sunday 6:30 AM');
   assert.equal(b.label, 'Sunday 6:30 AM');
+});
+
+test('a swing window already played is never named: the lead is already hers', () => {
+  const g = game();
+  const amie = sideOf(g.amieMarlee, 2), marlee = sideOf(g.amieMarlee, 1);
+  // Monday afternoon. Everything through Sunday night is final: Amie had nothing until Hockenson's 200 on
+  // Sunday night took the lead for good, and only Walker is left. That swing window is over.
+  for (const x of marlee.starters) Object.assign(x, { state: 'post', points: x.projected });
+  for (const x of amie.starters) if (x.kickoff !== KICK.mon) Object.assign(x, { state: 'post', points: 0 });
+  byName(amie, 'T.J. Hockenson').points = 200;
+  const r = decide(g.amieMarlee);
+  assert.equal(r.margins.find((m) => m.label === 'Sunday afternoon').leader, 1);
+  assert.equal(r.margins.find((m) => m.label === 'Sunday night').leader, 2);
+  assert.equal(r.type, 'early');
+  assert.equal(r.title, 'Amie is projected to lead from Sunday on');
+  // The same lead taken in a window still to come is a swing, as before.
+  byName(amie, 'T.J. Hockenson').state = 'in';
+  assert.equal(decide(g.amieMarlee).title, 'It comes down to Hockenson on Sunday night');
+});
+
+test('the named player is one still to play in that window', () => {
+  const g = game();
+  const kyra = sideOf(g.kyraMaya, 6);
+  // Gibbs's game is on: his window is still upcoming, and he is still the one.
+  Object.assign(byName(kyra, 'Jahmyr Gibbs'), { state: 'in', points: 5 });
+  const r = decide(g.kyraMaya);
+  assert.equal(r.type, 'swing');
+  assert.equal(r.decider.last, 'Gibbs');
 });

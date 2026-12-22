@@ -67,9 +67,9 @@ const poSides = (g) => [g.winner, g.loser].sort((a, b) => a.team_id - b.team_id)
 /* decide(game) -> {type, title, winner, margin, decider, window, margins, stillToPlay, totals}
 
    type is one of:
-     swing   the projected winner takes the lead for good in a window that starts Sunday afternoon or later;
-             `decider` is her highest-valued starter in that window
-     early   she takes it for good in an earlier window ("from Saturday on")
+     swing   the projected winner takes the lead for good in a window that starts Sunday afternoon or later
+             and still has someone to play; `decider` is her highest-valued starter in it still to play
+     early   she takes it for good in an earlier window ("from Saturday on"), or in one already played
      wire    she leads after every window
      final   nobody is left to play
      tie     the projections finish level, to the hundredth (no winner to name)
@@ -139,10 +139,12 @@ function decide(game, opts) {
     if (i === 0 || i >= order.length) return { ...out, type: 'wire', title: `${mgr[winner]} is projected to lead from start to finish` };
     const w = order[i];
     const win = { key: w.key, label: w.label, day: w.day, start: w.start };
-    if (!poLateEnough(w, order)) {
+    // Only an upcoming window can be the one it comes down to: once it's played, the lead is already hers.
+    const ahead = w.players.filter((r) => poLeft(r.player));
+    if (!ahead.length || !poLateEnough(w, order)) {
       return { ...out, window: win, type: 'early', title: `${mgr[winner]} is projected to lead from ${w.day} on` };
     }
-    const top = w.players.filter((r) => r.team_id === winner).sort((x, y) => y.value - x.value)[0];
+    const top = ahead.filter((r) => r.team_id === winner).sort((x, y) => y.value - x.value)[0];
     const decider = top ? { player_id: top.player.player_id, name: top.player.name, last: poLastName(top.player.name),
       slot: top.player.slot, value: poRound(top.value), team_id: winner } : null;
     return { ...out, window: win, decider, type: 'swing',

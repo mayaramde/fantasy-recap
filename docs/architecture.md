@@ -109,9 +109,9 @@ ESPN's league settings, mirrored in `league.json` (the source of truth; edit it,
   (final points once his game is over, points plus what is left of his projection while it is on, his projection
   before kickoff), groups starters into Pacific-time windows read from their kickoffs (a day plus morning, before
   noon; afternoon, noon to 4 PM; night, 4 PM on), and keeps the running score after each window. The swing
-  window is the first of the unbroken run of windows the projected winner leads after: from Sunday afternoon on
-  it is a `swing` and names her highest-valued starter in it ("It comes down to Gibbs on Sunday night"); earlier
-  it is `early` ("from Saturday on"); leading after every window is `wire`; nobody left to play is `final`;
+  window is the first of the unbroken run of windows the projected winner leads after: from Sunday afternoon on,
+  while it still has someone to play, it is a `swing` and names her highest-valued starter in it still to play
+  ("It comes down to Gibbs on Sunday night"); earlier, or once that window is over, it is `early` ("from Saturday on"); leading after every window is `wire`; nobody left to play is `final`;
   a missing projection or kickoff is `unknown`, and nothing there throws. `decideWithSwaps` reruns it with the
   Coach advice swaps made. The championship is two weeks, so in its second week the caller passes week one's
   score as `decide(game, {carry})`; the payload doesn't carry it. `lineup_news.js` makes one card per
