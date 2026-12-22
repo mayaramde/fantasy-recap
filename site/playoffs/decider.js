@@ -58,7 +58,7 @@ function poLastName(name) {
   const w = s.split(/\s+/).filter((x) => !/^(jr\.?|sr\.?|ii|iii|iv|v)$/i.test(x));
   if (w.length < 2) return w[0] || s;
   const pre = w[w.length - 2];
-  return /^(st\.?|van|von|de|del|la|le|da|di|du|mc)$/i.test(pre) ? `${pre} ${w[w.length - 1]}` : w[w.length - 1];
+  return w.length > 2 && /^(st\.?|van|von|de|del|la|le|da|di|du|mc)$/i.test(pre) ? `${pre} ${w[w.length - 1]}` : w[w.length - 1];
 }
 
 // The two sides of a game in a fixed order (lower team id first), whatever the payload calls them.
@@ -75,18 +75,23 @@ const poSides = (g) => [g.winner, g.loser].sort((a, b) => a.team_id - b.team_id)
      tie     the projections finish level, to the hundredth (no winner to name)
      unknown a starter still to play has no projection or no readable kickoff, or the game is malformed
    margins: the running score after each window, [{key, label, day, totals: {id: pts}, leader, by}], leader null when level.
+   opts.carry ({team_id: pts}): points a side already banked in an earlier week of the same matchup (the
+   two-week final); they count toward the totals and the running score from the start.
    Never throws: anything it can't read comes back as unknown. */
-function decide(game) {
+function decide(game, opts) {
   try {
     const sides = poSides(game);
     // Two real sides, each with a lineup, or there is nothing to decide.
     if (!sides.every((s) => s && typeof s.team_id === 'number' && Array.isArray(s.starters) && s.starters.length)) throw new Error('shape');
     const ids = sides.map((s) => s.team_id);
     const mgr = Object.fromEntries(sides.map((s) => [s.team_id, s.manager]));
-    const totals = {}, stillToPlay = {}, windows = new Map();
+    const carry = (opts && opts.carry) || {};
+    const banked = (id) => (typeof carry[id] === 'number' ? carry[id] : 0);
+    const totals = {}, stillToPlay = {}, windows = new Map(), before = {};
     let missing = false;
     for (const s of sides) {
-      totals[s.team_id] = 0;
+      totals[s.team_id] = banked(s.team_id);
+      before[s.team_id] = banked(s.team_id);
       stillToPlay[s.team_id] = 0;
       for (const p of s.starters || []) {
         const v = poValue(p);
@@ -95,8 +100,10 @@ function decide(game) {
         if (poLeft(p)) stillToPlay[s.team_id] += 1;
         if (p.bye) continue;
         const w = poWindowOf(p.kickoff);
-        if (!w) { if (poLeft(p)) missing = true; continue; }
+        // A finished starter with no readable kickoff still counts, from the start of the running score.
+        if (!w) { if (poLeft(p)) missing = true; else before[s.team_id] += v; continue; }
         if (!windows.has(w.key)) windows.set(w.key, { ...w, players: [] });
+        else if (w.start < windows.get(w.key).start) Object.assign(windows.get(w.key), { label: w.label, start: w.start });
         windows.get(w.key).players.push({ team_id: s.team_id, player: p, value: v });
       }
     }
@@ -115,7 +122,7 @@ function decide(game) {
 
     // The running score after each window, in kickoff order.
     const order = [...windows.values()].sort((x, y) => (x.date < y.date ? -1 : x.date > y.date ? 1 : x.part - y.part));
-    const run = { [a]: 0, [b]: 0 };
+    const run = { [a]: before[a], [b]: before[b] };
     const margins = order.map((w) => {
       for (const r of w.players) run[r.team_id] += r.value;
       const d = poRound(run[a] - run[b]);
@@ -129,7 +136,7 @@ function decide(game) {
     let i = margins.length;
     while (i > 0 && margins[i - 1].leader === winner) i -= 1;
     const out = { ...base, margins, winner, margin };
-    if (i === 0) return { ...out, type: 'wire', title: `${mgr[winner]} is projected to lead from start to finish` };
+    if (i === 0 || i >= order.length) return { ...out, type: 'wire', title: `${mgr[winner]} is projected to lead from start to finish` };
     const w = order[i];
     const win = { key: w.key, label: w.label, day: w.day, start: w.start };
     if (!poLateEnough(w, order)) {

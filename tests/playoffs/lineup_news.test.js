@@ -81,5 +81,38 @@ test('injured bench and IR players are one separate list', () => {
 });
 
 test('garbage in, empty out', () => {
-  for (const bad of [null, undefined, [], [null], [{}], 'x']) assert.deepEqual(lineupNews(bad), { cards: [], injured: [] });
+  for (const bad of [null, undefined, [], [null], [{}], 'x']) assert.deepEqual(lineupNews(bad), { cards: [], injured: [], unsure: false });
+});
+
+test('an empty alive list means nobody, not everybody', () => {
+  const r = lineupNews(games(), []);
+  assert.deepEqual([r.cards.length, r.injured.length], [0, 0]);
+});
+
+test('no game state (scoreboard read failed): the card stays, flagged unsure', () => {
+  const g = game();
+  for (const s of [g.kyraMaya.winner, g.kyraMaya.loser]) for (const x of [...s.starters, ...s.bench]) delete x.state;
+  const r = lineupNews([g.kyraMaya]);
+  assert.equal(r.unsure, true);
+  assert.deepEqual(r.cards.map((c) => [c.player.name, c.replacement && c.replacement.name, c.cost]), [['Jahmyr Gibbs', 'Jaylen Warren', 6.63]]);
+  assert.equal(lineupNews(games()).unsure, false);
+});
+
+test('a missing projection leaves cost and margin unknown, never built from zeros', () => {
+  const g = game();
+  byName(sideOf(g.kyraMaya, 6), 'Jahmyr Gibbs').projected = null;
+  let [c] = lineupNews([g.kyraMaya]).cards;
+  assert.deepEqual([c.cost, c.margin, c.player.projected], [null, null, null]);
+  const h = game();
+  delete byName(sideOf(h.kyraMaya, 5), 'Bijan Robinson').projected;
+  [c] = lineupNews([h.kyraMaya]).cards;
+  assert.equal(c.cost, 6.63);
+  assert.equal(c.margin, null);
+});
+
+test('a projection that shows as 0.0 counts as zero', () => {
+  const g = game();
+  byName(sideOf(g.kyraMaya, 5), 'Tre Coleman').projected = 0.03;
+  const r = lineupNews([g.kyraMaya]);
+  assert.deepEqual(r.cards.map((c) => [c.player.name, c.reason]), [['Tre Coleman', PO_ZERO], ['Jahmyr Gibbs', 'Questionable']]);
 });

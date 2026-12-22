@@ -113,10 +113,13 @@ ESPN's league settings, mirrored in `league.json` (the source of truth; edit it,
   it is a `swing` and names her highest-valued starter in it ("It comes down to Gibbs on Sunday night"); earlier
   it is `early` ("from Saturday on"); leading after every window is `wire`; nobody left to play is `final`;
   a missing projection or kickoff is `unknown`, and nothing there throws. `decideWithSwaps` reruns it with the
-  Coach advice swaps made. `lineup_news.js` makes one card per pre-kickoff starter on a semifinal team with an
+  Coach advice swaps made. The championship is two weeks, so in its second week the caller passes week one's
+  score as `decide(game, {carry})`; the payload doesn't carry it. `lineup_news.js` makes one card per
+  pre-kickoff starter on a team still alive (the semifinal four, then the two finalists) with an
   ESPN designation (`injury` on the row) or a 0.0 projection without a bye, priced against the best healthy
-  bench player who fits his slot, with her projected margin if he sits, plus one list of injured bench and IR
-  players. Tests: `node --test tests/playoffs/*.test.js`, on a hand-written Week 15 fixture.
+  bench player who fits his slot, with her projected margin if he sits (null while any projection is
+  missing), plus one list of injured bench and IR players. With no game state on the rows (a failed scoreboard
+  read) cards still show, flagged `unsure`. Tests: `node --test tests/playoffs/*.test.js`, on a hand-written Week 15 fixture.
 - The "Still to come" meter uses `remaining_projection` (`scripts/analyze.py`): full projection for starters whose
   game is ahead, what is left of it for one mid-game, nothing once his game is over. ESPN's own team figure
   (`live_projection`) is not points plus remaining, so it is shown only as "Projected".

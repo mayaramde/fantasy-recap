@@ -137,4 +137,37 @@ test('last names', () => {
   assert.equal(poLastName('Harold Fannin Jr.'), 'Fannin');
   assert.equal(poLastName('Broncos D/ST'), 'Broncos');
   assert.equal(poLastName('Jaxon Smith-Njigba'), 'Smith-Njigba');
+  assert.equal(poLastName('Van Jefferson'), 'Jefferson');
+  assert.equal(poLastName('Equanimeous St. Brown'), 'St. Brown');
+});
+
+test('the two-week final: points banked in week one count from the start', () => {
+  // This week alone Kyra leads 132.43 to 125.62; bank Maya 30 from week one and she leads throughout.
+  const r = decide(game().kyraMaya, { carry: { 5: 30, 6: 0 } });
+  assert.deepEqual(r.totals, { 5: 155.62, 6: 132.43 });
+  assert.equal(r.winner, 5);
+  assert.equal(r.type, 'wire');
+  assert.equal(r.title, 'Maya is projected to lead from start to finish');
+  assert.deepEqual(decide(game().kyraMaya, { carry: {} }).totals, decide(game().kyraMaya).totals);
+});
+
+test('a finished starter with no readable kickoff still counts, and never turns the game unknown', () => {
+  const g = game();
+  const amie = sideOf(g.amieMarlee, 2);
+  Object.assign(byName(amie, 'Jaxon Smith-Njigba'), { state: 'post', points: 40, kickoff: null });
+  const r = decide(g.amieMarlee);
+  assert.notEqual(r.type, 'unknown');
+  assert.equal(r.margins[0].totals[2] >= 40, true);
+});
+
+test('a window is labelled and timed by its earliest kickoff, whoever is listed first', () => {
+  const g = game();
+  const kyra = sideOf(g.kyraMaya, 6);
+  kyra.starters.unshift({ ...byName(kyra, 'Joe Burrow'), player_id: 999, name: 'Early Guy', kickoff: '2026-12-20T14:30Z' });
+  kyra.starters.splice(kyra.starters.findIndex((x) => x.name === 'Joe Burrow'), 1);
+  const a = decide(g.kyraMaya).margins.find((m) => m.day === 'Sunday' && /AM$/.test(m.label));
+  kyra.starters.reverse();
+  const b = decide(g.kyraMaya).margins.find((m) => m.day === 'Sunday' && /AM$/.test(m.label));
+  assert.equal(a.label, 'Sunday 6:30 AM');
+  assert.equal(b.label, 'Sunday 6:30 AM');
 });
