@@ -133,6 +133,13 @@ ESPN's league settings, mirrored in `league.json` (the source of truth; edit it,
   bench player who fits his slot, with her projected margin if he sits (null while any projection is
   missing), plus one list of injured bench and IR players. With no game state on the rows (a failed scoreboard
   read) cards still show, flagged `unsure`. Tests: `node --test tests/playoffs/*.test.js`, on a hand-written Week 15 fixture.
+  The tab itself is `page.js` and `playoffs.css`: `poPage(LIVE, season, weeks)` builds its model, null (and the
+  Playoffs nav item hidden) until a live game carries ESPN's `WINNERS_BRACKET` tier. Semifinal week shows both title
+  games; the final shows the bracket with Week 15's scores, the title game (`decide` as set, and with Coach's swaps
+  behind a toggle when they change the totals), a lead bar per window, the third-place game in one line, the
+  lineup news for the two finalists (margins include `carry`), each finalist's weekly scores, and their earlier
+  meetings. Once Week 17 is final it names the champion. Every sentence is a fixed template around ESPN's numbers;
+  `/api/live` refreshes redraw it like the Live page.
 - The "Still to come" meter uses `remaining_projection` (`scripts/analyze.py`): full projection for starters whose
   game is ahead, what is left of it for one mid-game, nothing once his game is over. ESPN's own team figure
   (`live_projection`) is not points plus remaining, so it is shown only as "Projected".

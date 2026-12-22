@@ -2106,11 +2106,12 @@ def render(recap_weeks, captured, preview, ahead=None, fp=None, news=None, live_
     template = template.replace("__LIVE_JS__", live_js).replace("__LIVE_CSS__", (live / "live.css").read_text())
     # The Playoffs tab's logic (who each game comes down to, the news that changes a lineup): pure
     # functions over LIVE.games and LIVE.advice, so they re-run on every /api/live refresh. Tested with
-    # `node --test tests/playoffs/*.test.js`. Order matters: lineup_news.js uses decider.js.
+    # `node --test tests/playoffs/*.test.js`. Order matters: lineup_news.js uses decider.js, and
+    # page.js (the tab itself) uses both.
     po = SITE / "playoffs"
     playoffs_js = "\n".join(re.sub(r"^if \(typeof module.*\n?", "", (po / f"{n}.js").read_text(), flags=re.M)
-                            for n in ("decider", "lineup_news"))
-    template = template.replace("__PLAYOFFS_JS__", playoffs_js)
+                            for n in ("decider", "lineup_news", "page"))
+    template = template.replace("__PLAYOFFS_JS__", playoffs_js).replace("__PLAYOFFS_CSS__", (po / "playoffs.css").read_text())
     template = template.replace("__COACH_JS__", coach_js).replace("__COACH_CSS__", (coach / "coach.css").read_text())
     template = (template.replace("__BTS_CSS__", (bts / "bts.css").read_text())
                 .replace("__BTS_JS__", (bts / "bts.js").read_text())

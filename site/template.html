@@ -1567,6 +1567,7 @@
 
 __COACH_CSS__
 __LIVE_CSS__
+__PLAYOFFS_CSS__
   /* Coach: two side-by-side cards (stacked on a phone): waiver order and the injury report */
   .coach-duo { display: grid; grid-template-columns: minmax(0, 1fr); gap: 22px; margin-top: 34px; }
   @media (min-width: 900px) { .coach-duo { grid-template-columns: minmax(0, 5fr) minmax(0, 8fr); align-items: start; } }
@@ -2075,6 +2076,7 @@ __BTS_CSS__
     <nav class="site-nav" id="nav" aria-label="Site">
       <a href="#live" data-nav="live" id="nav-live" hidden><span class="live-dot" aria-hidden="true"></span>Live</a>
       <a href="#coach" data-nav="coach" id="nav-coach" hidden>Coach</a>
+      <a href="#playoffs" data-nav="playoffs" id="nav-playoffs" hidden>Playoffs</a>
       <a href="#" data-nav="week" id="nav-week">Recaps</a>
       <a href="#standings" data-nav="standings">Standings</a>
       <a href="#glossary" data-nav="glossary">Glossary</a>
@@ -2120,6 +2122,9 @@ __BTS_SPRITE__<template id="bts-tpl">__BTS_PAGE__</template>
   // Read through to LIVE every time: refreshLive() swaps the whole object's contents,
   // so a captured reference to LIVE.advice would go stale after the first refresh.
   const advice = () => (LIVE && LIVE.advice) || null;
+  // The Playoffs tab's model (site/playoffs/page.js), or null while there is no playoff game on the
+  // board. Rebuilt from LIVE every time, so a refresh moves it along with the scores.
+  const poModel = () => { try { return poPage(LIVE, DATA.season, WEEKS); } catch { return null; } };
   // The week-ahead preview is baked at build time (next week's numbers move about once a
   // day, not once a minute), so a live refresh leaves it exactly as it was.
   const ahead = () => (LIVE && LIVE.next) || null;
@@ -5304,9 +5309,12 @@ __BTS_JS__
     otherTeam = false;
     const h = location.hash.replace(/^#/, '');
     let m, html, nav = 'week';
+    let po = null;
     if (h === 'glossary') { html = glossaryPage(); nav = 'glossary'; }
     else if ((m = /^behind-the-scenes(?:\.(big|data|api|harness|deploy|safe|cheat))?$/.exec(h))) { html = btsPage(); nav = 'behind-the-scenes'; btsSection = m[1] || ''; }
     else if (h === 'live' && LIVE) { html = liveOrLanding(LIVE); nav = 'live'; }
+    else if (h === 'playoffs' && (po = poModel())) { try { html = playoffsPage(po); } catch { html = '<div class="empty"><h1>Playoffs</h1><p>This page hit a snag. The Live page has every score.</p></div>'; } nav = 'playoffs'; }
+    else if (h === 'playoffs') { location.replace(LIVE ? '#live' : '#'); return; }
     else if ((m = /^live\.game-(\d+-\d+)$/.exec(h)) && LIVE) { html = matchupPage(LIVE, m[1]); nav = 'live'; }
     // With a pick, Coach is her team's Game day; without one, the name picker.
     else if ((h === 'coach' || h === 'coach-next') && myTeam.get()) { location.replace(`#team-${myTeam.get()}`); return; }
@@ -5344,6 +5352,7 @@ __BTS_JS__
     document.querySelectorAll('#nav a').forEach((a) =>
       a.dataset.nav === nav ? a.setAttribute('aria-current', 'page') : a.removeAttribute('aria-current'));
     if (nav === 'behind-the-scenes') btsMount(btsSection);
+    $('#nav-playoffs').hidden = !(po || poModel());
     viewingAs.sync();
     $('#pgn').textContent = (document.querySelector('#nav a[aria-current]') || {}).textContent || '';
     siteHead.measure();
@@ -5581,7 +5590,7 @@ __BTS_JS__
       // Nor does an open Switch team sheet: a redraw would close it under her thumb.
       // The championship pop-up is the same: no redraw, step reset or focus move behind it.
       const picking = (document.getElementById('who-dialog') || {}).open || (document.getElementById('finale-dialog') || {}).open || (document.getElementById('tp-sheet') || {}).open;
-      const liveView = h.startsWith('live') || h.startsWith('coach') || h.startsWith('team-') || h.startsWith('league-') || h === '';
+      const liveView = h.startsWith('live') || h === 'playoffs' || h.startsWith('coach') || h.startsWith('team-') || h.startsWith('league-') || h === '';
       if (liveView && finale.isOpen()) finale.redrawOnClose();
       if (!picking && liveView) {
         // A re-render rebuilds the swipe row of stickers; put it back where her thumb left it.

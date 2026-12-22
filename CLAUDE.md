@@ -124,8 +124,9 @@ run and what the Live and Coach pages compute. `docs/vercel.md` covers deploys a
   golden values in `tests/fixtures/week-06/`. `tests/coach_preview.py` renders the Coach tab for a look in a browser (the league modules are in `tests/hub_preview.py`'s pages).
 - `site/live/`: the Live scoreboard's logic (`live.js`, pure, tested by `node --test tests/live/*.test.js`) and CSS;
   `site/build.py` inlines them into `template.html`. `tests/live_preview.py` renders its states for a look in a browser.
-- `site/playoffs/`: the Playoffs tab's logic, `decider.js` (who each game comes down to) and `lineup_news.js` (the
-  injuries that change a lineup), pure functions over the live payload; `site/build.py` inlines them like
+- `site/playoffs/`: the Playoffs tab (`#playoffs`, shown only while a playoff game is on the board): `decider.js` (who
+  each game comes down to), `lineup_news.js` (the injuries that change a lineup), `page.js` (the tab's model and
+  markup) and `playoffs.css`, pure functions over the live payload; `site/build.py` inlines them like
   `site/live/live.js`, and `node --test tests/playoffs/*.test.js` (also in CI) checks them
 - `site/team_profile.py`: the team profile's audit cards (and their keys) and roster moves; pure functions shared by
   `site/build.py` and `scripts/coach_brief.py`
