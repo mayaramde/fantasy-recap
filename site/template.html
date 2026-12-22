@@ -1439,6 +1439,65 @@
   .pick-dialog .pick-hint { display: flex; align-items: center; gap: 8px; margin: 14px 0 0; font-size: 13.5px; color: var(--muted); }
   .pick-dialog .dot, .pick-grid .dot { display: inline-flex; align-items: center; justify-content: center; width: 15px; height: 15px; border-radius: 50%; background: var(--pink); border: 1.5px solid var(--edge); font: 800 10px/1 var(--display); color: var(--on-pop); }
 
+  /* The championship pop-up (one-off, Week 16 of 2026): the finale module below opens it once per device. The two
+     light cobalt tints (#a9b8ff sky, #8ea0ff panel) aren't tokens; they and the scene stay the same in dark mode. */
+  #finale-dialog { width: min(440px, calc(100vw - 32px)); max-width: none; max-height: calc(100dvh - 32px); margin: auto; padding: 0; overflow: hidden;
+    background: var(--card); color: var(--ink); font: 400 15.5px/1.5 var(--body); border: 2px solid var(--edge); border-radius: 16px; box-shadow: 5px 5px 0 var(--drop); }
+  #finale-dialog[open] { display: flex; flex-direction: column; }
+  #finale-dialog::backdrop { background: rgba(10, 20, 50, 0.66); }
+  #finale-dialog:focus { outline: none; }
+  #finale-dialog h2, #finale-dialog p { margin: 0; }
+  #finale-dialog button { font: inherit; color: inherit; cursor: pointer; touch-action: manipulation; }
+  #finale-dialog .fin-step { position: relative; flex: 0 1 auto; min-height: 0; overflow-x: hidden; overflow-y: auto; overscroll-behavior: contain; }
+  #finale-dialog .fin-step[hidden] { display: none; }
+  #finale-dialog .fin-x { position: absolute; z-index: 3; top: 10px; right: 10px; width: 44px; height: 44px; padding: 0; display: grid; place-items: center;
+    background: var(--card); color: var(--ink); border: 2px solid var(--edge); border-radius: 50%; }
+  #finale-dialog .fin-x svg { width: 16px; height: 16px; }
+  #finale-dialog .fin-tag { display: inline-block; font: 600 13px/1 var(--script); color: var(--on-pop); background: var(--pink); border: 2px solid var(--edge); border-radius: 999px; padding: 6px 11px; transform: rotate(-2deg); }
+  #finale-dialog .fin-tag.top { position: absolute; top: 14px; left: 14px; z-index: 2; background: var(--lime); }
+  #finale-dialog .fin-body { display: flex; flex-direction: column; align-items: flex-start; gap: 12px; padding: 18px 20px 20px; }
+  #finale-dialog h2 { font: 900 38px/0.96 var(--display); }
+  /* flex, not grid: a sticky grid item may only move inside its own cell */
+  #finale-dialog .fin-btns { position: sticky; bottom: 0; align-self: stretch; margin: 0 -20px -20px; padding: 8px 20px 20px; background: var(--card); }
+  #finale-dialog .fin-go { width: 100%; min-height: 50px; padding: 10px 14px; font: 700 16px/1.1 var(--body); color: var(--on-accent); background: var(--accent); border: 2px solid var(--edge); border-radius: 12px; box-shadow: 3px 3px 0 var(--drop); }
+  #finale-dialog .fin-go:active { transform: translate(2px, 2px); box-shadow: 1px 1px 0 var(--drop); }
+  #finale-dialog .fin-plot { position: relative; display: block; width: 100%; padding: 0; line-height: 0; overflow: hidden; background: #a9b8ff; border: 0; border-bottom: 2px solid var(--edge); border-radius: 0; }
+  #finale-dialog .fin-plot:focus-visible { outline-color: var(--on-pop); outline-offset: -6px; }
+  #finale-dialog .fin-plot svg { display: block; width: 100%; }
+  #finale-dialog .fin-hint { position: absolute; left: 10px; top: 12px; font: 600 13px/1 var(--script); color: var(--on-pop); background: var(--lime); border: 2px solid var(--on-pop); border-radius: 999px; padding: 7px 11px; }
+  #finale-dialog .fin-sign { font: 600 17px/1.2 var(--script); }
+  #finale-dialog .fin-sign small { display: block; margin-top: 3px; font: 400 13px/1.35 var(--body); color: var(--muted); }
+  #finale-dialog .fin-bout { position: relative; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); min-height: 200px; border-bottom: 2px solid var(--edge); }
+  #finale-dialog .fin-side { display: grid; grid-template-columns: minmax(0, 1fr); grid-template-rows: auto auto 1fr; gap: 4px; padding: 60px 12px 0; overflow: hidden; text-align: center; color: var(--on-pop); background: var(--pink); }
+  #finale-dialog .fin-side.a { background: #8ea0ff; border-right: 2px solid var(--edge); }
+  #finale-dialog .fin-nm { font: 900 46px/0.9 var(--display); text-transform: uppercase; }
+  #finale-dialog .fin-rec { font: 500 13px/1.3 var(--mono); }
+  #finale-dialog .fin-side img { display: block; align-self: end; width: 130%; max-width: none; height: auto; margin: 4px -15% 0; }
+  #finale-dialog .fin-vs { position: absolute; z-index: 1; left: 50%; top: 66%; width: 66px; height: 66px; margin: -33px; display: grid; place-items: center; font: 900 27px/1 var(--display); color: var(--on-pop); }
+  #finale-dialog .fin-vs svg { position: absolute; inset: 0; z-index: -1; }
+  #finale-dialog .fin-rest { align-self: stretch; padding: 12px 14px; background: var(--lime-soft); border: 2px solid var(--edge); border-radius: 12px; }
+  #finale-dialog .fin-conf { position: absolute; inset: 0; z-index: 2; overflow: hidden; pointer-events: none; }
+  #finale-dialog .fin-conf i { position: absolute; top: -20px; width: 9px; height: 14px; border: 1.5px solid var(--on-pop); opacity: 0; }
+  #finale-dialog .fin-flower { transform-box: fill-box; transform-origin: 50% 100%; }
+  @media (prefers-reduced-motion: no-preference) {
+    #finale-dialog .fin-step { animation: fin-pop 0.32s cubic-bezier(0.2, 1.3, 0.5, 1) both; }
+    #finale-dialog .fin-flower { animation: fin-grow 0.4s cubic-bezier(0.2, 1.6, 0.4, 1) both; }
+    #finale-dialog .fin-drop { animation: fin-rain 1.1s linear infinite; }
+    #finale-dialog .fin-penn { animation: fin-sag 3s ease-in-out infinite alternate; transform-origin: 336px 86px; }
+    #finale-dialog .fin-conf i { animation: fin-fall 2.6s ease-in both; }
+    @keyframes fin-pop { from { opacity: 0; transform: translateY(16px) scale(0.97); } }
+    @keyframes fin-grow { from { transform: scale(0); } }
+    @keyframes fin-rain { from { transform: translateY(-30px); } to { transform: translateY(190px); } }
+    @keyframes fin-sag { to { transform: rotate(5deg); } }
+    @keyframes fin-fall { 0% { opacity: 1; transform: none; } 85% { opacity: 1; } 100% { opacity: 0; transform: translateY(620px) rotate(560deg); } }
+  }
+  @media (min-width: 700px) {
+    #finale-dialog { width: 480px; }
+    #finale-dialog h2 { font-size: 44px; }
+    #finale-dialog .fin-body { padding: 22px 26px 26px; }
+    #finale-dialog .fin-btns { margin: 0 -26px -26px; padding: 8px 26px 26px; }
+  }
+
   /* the split win-probability bar: filled halves, navy or white ink on top */
   .fo-bar { display: flex; height: 28px; border: 2px solid var(--edge); border-radius: 999px; overflow: hidden; background: var(--card); }
   .fo-bar span { display: flex; align-items: center; min-width: 3.6em; padding: 0 10px; font: 500 12px/1 var(--mono); }
@@ -2025,6 +2084,7 @@ __BTS_CSS__
 </header>
 <div class="ticker" id="ticker" role="region" aria-label="ESPN headlines about players on league rosters" hidden></div>
 <dialog class="pick-dialog who-dialog" id="who-dialog" aria-labelledby="who-h"></dialog>
+<dialog id="finale-dialog" aria-labelledby="finale-h1" tabindex="-1"></dialog>
 <div class="va-toast" id="va-toast" role="status" aria-live="polite" hidden></div>
 <div class="wrap">
   <main id="main" tabindex="-1"></main>
@@ -4979,8 +5039,8 @@ __PLAYOFFS_JS__
       dlg.showModal();
     }
 
-    // First visit with nothing saved: ask once, politely.
-    function greet() { if (!myTeam.asked() && !myTeam.get()) ask(); }
+    // First visit with nothing saved: ask once, politely. The championship pop-up goes first, then calls this.
+    function greet() { if (!finale.isOpen() && !myTeam.asked() && !myTeam.get()) ask(); }
 
     host.addEventListener('click', (e) => {
       const as = e.target.closest('[data-as]');
@@ -5021,6 +5081,141 @@ __PLAYOFFS_JS__
     dlg.addEventListener('close', () => { if (!myTeam.asked()) { myTeam.clear(); route(); } });
 
     return { sync, greet, ask, pickCard };
+  })();
+
+  /* ---------- the championship pop-up: a one-off for Week 16 of 2026 ----------
+     Two steps, once per device, ahead of "Who are you?". It opens only while the live week is the final's
+     first week and that game is really on the board: SEASON.playoffs.bracket.final is a projection, not the
+     result. Seeds and records are the regular-season finish, hard-coded because standings move once Week 15
+     is recapped. The copy is Maya's, word for word. */
+  const FINALE = {
+    week: 16, game: '2-6', key: 'ffg-finale-2026',
+    sides: [
+      { team_id: 2, seed: 2, record: '8-6', player_id: 4430878, player: 'Jaxon Smith-Njigba' },
+      { team_id: 6, seed: 1, record: '11-3', player_id: 4429795, player: 'Jahmyr Gibbs' },
+    ],
+  };
+  const finale = (() => {
+    const dlg = $('#finale-dialog');
+    const POP = ['var(--orange)', 'var(--pink)', 'var(--lime)', 'var(--accent)'];
+    const SPOTS = [[150, 198], [182, 201], [214, 197], [246, 202], [122, 200], [166, 204], [198, 205], [230, 205], [94, 203]];
+    const SAID = ['Leave a flower', 'Too kind', 'One more?', 'Getting pricey', 'It\'s a garden'];
+    let seenMem = false, flowers = 0, stale = false;
+
+    // Same deal as myTeam: blocked storage falls back to memory, so it shows once per page load.
+    const seen = () => { try { return localStorage.getItem(FINALE.key) === '1' || seenMem; } catch { return seenMem; } };
+    const markSeen = () => { seenMem = true; try { localStorage.setItem(FINALE.key, '1'); } catch { /* no memory, no harm */ } };
+    const due = () => !!(LIVE && LIVE.week === FINALE.week && (LIVE.games || []).some((g) => g.key === FINALE.game)
+      && FINALE.sides.every((x) => TEAMS[x.team_id]) && dlg.showModal && !seen());
+
+    const rain = () => Array.from({ length: 18 }, (_, i) => `<path class="fin-drop" style="animation-delay:-${((i * 0.37) % 1.1).toFixed(2)}s" d="M${12 + i * 23} ${(i * 47) % 130}l-3 12"/>`).join('');
+    const burst = () => Array.from({ length: 24 }, (_, i) => { const r = i % 2 ? 25 : 31, a = i * Math.PI / 12; return `${(33 + r * Math.cos(a)).toFixed(1)},${(33 + r * Math.sin(a)).toFixed(1)}`; }).join(' ');
+    const confetti = () => Array.from({ length: 34 }, (_, i) => `<i style="left:${(i * 37) % 100}%;background:${POP[i % 4]};animation-delay:${(((i * 13) % 20) / 14).toFixed(2)}s"></i>`).join('');
+    const side = (x, cls) => `<div class="fin-side ${cls}"><span class="fin-nm">${esc(TEAMS[x.team_id].manager)}</span><span class="fin-rec">No. ${x.seed} seed, ${x.record}</span><img src="${esc(HEADSHOT_URL(x.player_id))}" alt="${esc(x.player)}" width="350" height="254" onerror="this.style.display='none'"></div>`;
+
+    const markup = () => `
+      <button type="button" class="fin-x" data-fin="close" aria-label="Close"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" aria-hidden="true"><path d="M3 3l10 10M13 3L3 13"/></svg></button>
+      <div class="fin-step" data-step="1">
+        <button type="button" class="fin-plot" data-fin="flower" aria-describedby="finale-stone">
+          <svg viewBox="0 0 400 208" aria-hidden="true" stroke="var(--on-pop)" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round">
+            <g stroke="color-mix(in srgb, var(--accent) 70%, var(--board-2))" stroke-width="2" opacity="0.75">${rain()}</g>
+            <g fill="var(--on-board)"><path transform="translate(8 62)" d="M28 50q-14 0-14-12t14-12q4-14 20-12 14-8 24 6 16-2 16 14t-16 16z"/></g>
+            <path d="M336 26V190" stroke-width="6"/><path class="fin-penn" d="M336 86q-24 5-44 1l10 17-8 19q22 4 42-2z" fill="var(--pink)"/>
+            <path d="M-5 176Q100 154 200 164T405 168V215H-5z" fill="var(--lime)"/>
+            <g transform="translate(18 0) rotate(-3 190 120)">
+              <path d="M122 178V78q0-52 68-52t68 52v100z" fill="var(--on-board)"/><path d="M122 178V78q0-52 68-52t68 52v100z" fill="var(--on-pop)" fill-opacity="0.1" stroke="none"/>
+              <path d="M244 172V80q0-34-36-44" fill="none" stroke="var(--on-board-muted)" stroke-width="5"/>
+              <g stroke="none" fill="var(--on-pop)" text-anchor="middle">
+                <text x="190" y="66" font-family="var(--script)" font-weight="600" font-size="14">Here lies</text>
+                <text x="190" y="97" font-family="var(--display)" font-weight="900" font-size="31">MAYA'S</text>
+                <text x="190" y="125" font-family="var(--display)" font-weight="900" font-size="31">TITLE RUN</text>
+                <text x="190" y="144" font-family="var(--mono)" font-size="12.5">Week 1 to Week 15</text>
+                <text x="190" y="161" font-family="var(--body)" font-weight="600" font-size="12.5">Survived by her bench</text>
+              </g>
+            </g>
+            <g transform="translate(300 178) rotate(8)"><path d="M-27 4q8-17 25-12 6 4 12-1 14 0 17 13-26 12-54 0z" fill="var(--orange)"/><path d="M-8-1l14 1M-4-4v6M2-4v6" fill="none" stroke-width="2"/></g>
+            <g data-flowers></g>
+          </svg>
+          <span class="fin-hint">${SAID[0]}</span>
+        </button>
+        <span id="finale-stone" hidden>Here lies Maya's title run. Week 1 to Week 15. Survived by her bench.</span>
+        <div class="fin-body">
+          <span class="fin-tag">A statement from management</span>
+          <h2 id="finale-h1">It is with a heavy heart that your web designer writes this.</h2>
+          <p>She has been brutally drop-kicked out of title contention, on the website she built, and then had to build the winners a pop-up about it.</p>
+          <p>Thank you for entertaining my neurodivergent passions and leaning all the way into this website. The ESPN app was right there. You chose this.</p>
+          <p class="fin-sign">Maya<small>Marty the cat is fine. Marty has not been told.</small></p>
+          <div class="fin-btns"><button type="button" class="fin-go" data-fin="next">Fine. Who made the final?</button></div>
+        </div>
+      </div>
+      <div class="fin-step" data-step="2" hidden>
+        <div class="fin-conf" aria-hidden="true"></div>
+        <span class="fin-tag top">The championship</span>
+        <div class="fin-bout">
+          ${side(FINALE.sides[0], 'a')}
+          ${side(FINALE.sides[1], 'k')}
+          <span class="fin-vs"><svg viewBox="0 0 66 66" aria-hidden="true"><polygon fill="var(--lime)" stroke="var(--on-pop)" stroke-width="2.5" stroke-linejoin="round" points="${burst()}"/></svg>VS</span>
+        </div>
+        <div class="fin-body">
+          <h2 id="finale-h2">Congrats, ${FINALE.sides.map((x) => esc(TEAMS[x.team_id].team_name)).join(' and ')}.</h2>
+          <p>You deserve it. One of those names is about to be league champion, and the rest of us will have to say it out loud with respect.</p>
+          <p><b>Weeks 16 and 17, combined points.</b> Nobody gets to celebrate early.</p>
+          <p class="fin-rest"><b>As for the rest of us:</b> see you in March for the madness.</p>
+          <div class="fin-btns"><button type="button" class="fin-go" data-fin="close">Let them fight</button></div>
+        </div>
+      </div>`;
+
+    function flower() {
+      if (flowers >= SPOTS.length) return;
+      const [x, y] = SPOTS[flowers], c = POP[flowers % 3];
+      dlg.querySelector('[data-flowers]').insertAdjacentHTML('beforeend', `<g transform="translate(${x} ${y})"><g class="fin-flower"><path d="M0 0V-20" stroke-width="2.5"/>${[0, 72, 144, 216, 288].map((a) => `<circle cx="0" cy="-26" r="5" fill="${c}" stroke-width="1.8" transform="rotate(${a} 0 -20)"/>`).join('')}<circle cy="-20" r="3.4" fill="var(--logo-chip)" stroke-width="1.8"/></g></g>`);
+      flowers += 1;
+      dlg.querySelector('.fin-hint').textContent = flowers >= SPOTS.length ? SAID[4] : SAID[Math.min(flowers, 3)];
+    }
+
+    function next() {
+      const [one, two] = dlg.querySelectorAll('.fin-step');
+      one.hidden = true; two.hidden = false;
+      two.scrollTop = 0;
+      dlg.setAttribute('aria-labelledby', 'finale-h2');
+      if (!noMotion()) dlg.querySelector('.fin-conf').innerHTML = confetti();
+      // Safari leaves focus on the dialog after a button tap; let go first so the new heading is announced.
+      dlg.blur();
+      dlg.focus({ preventScroll: true });
+    }
+
+    // Called by every route(). Never on top of another dialog: it waits for the next route instead.
+    function show() {
+      if (!due() || document.querySelector('dialog[open]')) return;
+      flowers = 0;
+      dlg.innerHTML = markup();
+      dlg.setAttribute('aria-labelledby', 'finale-h1');
+      dlg.showModal();
+      markSeen();
+      dlg.focus({ preventScroll: true });
+    }
+
+    dlg.addEventListener('click', (e) => {
+      if (e.target === dlg) {
+        // Only a click outside the box is the backdrop (its border still counts as the dialog).
+        const r = dlg.getBoundingClientRect();
+        if (e.clientX < r.left || e.clientX > r.right || e.clientY < r.top || e.clientY > r.bottom) dlg.close();
+        return;
+      }
+      const b = e.target.closest('[data-fin]');
+      if (!b) return;
+      if (b.dataset.fin === 'flower') flower();
+      else if (b.dataset.fin === 'next') next();
+      else dlg.close();
+    });
+    // However it closes, a first-time visitor still gets asked who she is. A live refresh that landed behind
+    // it is drawn now (route() ends in greet() too), so nobody closes it onto old scores.
+    dlg.addEventListener('close', () => {
+      dlg.innerHTML = '';
+      if (stale) { stale = false; route(); } else viewingAs.greet();
+    });
+
+    return { show, isOpen: () => dlg.open, redrawOnClose() { stale = true; } };
   })();
 
   /* ---------- the phone header's collapse ---------- */
@@ -5146,6 +5341,7 @@ __BTS_JS__
     $('#pgn').textContent = (document.querySelector('#nav a[aria-current]') || {}).textContent || '';
     siteHead.measure();
     tpSticky.sync();
+    finale.show();
     viewingAs.greet();
   }
 
@@ -5376,8 +5572,11 @@ __BTS_JS__
       // moment a refresh lands the final score that flips it over to the recap.
       // The "Who are you?" prompt has nothing live in it; redrawing would reset its focus every minute.
       // Nor does an open Switch team sheet: a redraw would close it under her thumb.
-      const picking = (document.getElementById('who-dialog') || {}).open || (document.getElementById('tp-sheet') || {}).open;
-      if (!picking && (h.startsWith('live') || h.startsWith('coach') || h.startsWith('team-') || h.startsWith('league-') || h === '')) {
+      // The championship pop-up is the same: no redraw, step reset or focus move behind it.
+      const picking = (document.getElementById('who-dialog') || {}).open || (document.getElementById('finale-dialog') || {}).open || (document.getElementById('tp-sheet') || {}).open;
+      const liveView = h.startsWith('live') || h.startsWith('coach') || h.startsWith('team-') || h.startsWith('league-') || h === '';
+      if (liveView && finale.isOpen()) finale.redrawOnClose();
+      if (!picking && liveView) {
         // A re-render rebuilds the swipe row of stickers; put it back where her thumb left it.
         const chips = document.querySelector('.hub-chips');
         const left = chips ? chips.scrollLeft : 0;
