@@ -25,6 +25,7 @@ run and what the Live and Coach pages compute. `docs/vercel.md` covers deploys a
 
 | Date | Change | Target | Reason |
 |---|---|---|---|
+| 2026-12-22 | `coach-daily` runs as a daily cloud scheduled task (4:37 AM Pacific); the Mac task is paused | `docs/architecture.md` | First full cloud run merged and deployed on its own; no cards had shipped since Dec 2 |
 | 2026-12-01 | `coach-daily` can run in a cloud routine (Pacific dates, REST open-PR lookup, waits for voice checks, never commits captures); trades removed completely (Step 5a is in git history); one voice round (flat or over-dialed: the checker's rewrite word for word or drop; rule break or no verdict: drop); hooks never authorize a commit | `coach-daily`, `fantasy-orchestrator`, `docs/architecture.md` | No run pushed Nov 24-30: Mac sleep, usage limits and failed voice checks. Round 2 alone cost about 339k tokens on Nov 30, and the trade deadline is Dec 2 |
 | 2026-11-24 | Voice-first recap pipeline: write → `check.py` → voice-check → one truth-only fact-check; Week 11 becomes the calibration; scoreboard-led fields score ≤2 | `voice-check`, `recap-fact-checker`, `recap-write`, `fantasy-orchestrator`, Voice section | Recaps kept reading flat: the calibration and formula were fact-first, and each voice rewrite went back through a literal fact-check that sanded the jokes down |
 
@@ -141,7 +142,7 @@ run and what the Live and Coach pages compute. `docs/vercel.md` covers deploys a
   `fetch_news.py` (ESPN headlines for the Week hub, best effort),
   `snapshot_history.py` (archives `fantasypros/latest.json` into `history/`),
   `make_icons.py` (draws the home-screen app icon into `site/icons/`, committed; `site/build.py` copies it and writes `manifest.webmanifest`)
-- `.github/workflows/`: `checks.yml`, `live-update.yml` (capture + deploy) and `coach-daily-pr.yml` (opens coach-daily's auto-merging PR from its pushed branch); the scheduled Claude routines run on Maya's Mac (`coach-daily` can also run in a cloud routine), see `docs/architecture.md`
+- `.github/workflows/`: `checks.yml`, `live-update.yml` (capture + deploy) and `coach-daily-pr.yml` (opens coach-daily's auto-merging PR from its pushed branch); `coach-daily` runs as a Claude cloud scheduled task and the weekly recap routine on Maya's Mac, see `docs/architecture.md`
 - `tests/`: unittest suites for `check_recaps.py`, the Bash guard hook, the Coach page's written copy, the team
   profile and its playoff odds chip, the playoff odds, the trade evaluation, the Week hub's wire, stakes and headlines, and the news filter (also run by `checks`);
   `hub_preview.py` renders the Week hub's two states for a look in a browser

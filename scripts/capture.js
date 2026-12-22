@@ -305,7 +305,7 @@ async function captureNextWeek(WEEK) {
 const { SEASON, SLOT, round2, get, trimPlayer, proGames, addInjuryDetails } = espnHelpers();
 
 const [sched, rosterRes, teamsRes, statusRes, games] = await Promise.all([
-  get(`view=mMatchupScore&scoringPeriodId=${WEEK}`),
+  get(`view=mMatchupScore&view=mSettings&scoringPeriodId=${WEEK}`),
   get(`view=mRoster&scoringPeriodId=${WEEK}`),
   get('view=mTeam'),
   get('view=mStatus'),
@@ -332,8 +332,13 @@ const side = (teamId) => {
   };
 };
 
+// ESPN numbers matchups by period, not by week, and the two part ways in the final: period
+// 16 is Weeks 16 and 17 together, so Week 17's pairings are filed under 16. The league
+// settings say which weeks each period covers ({"16": [16, 17]}).
+const periods = Object.entries(sched.settings?.scheduleSettings?.matchupPeriods || {});
+const period = Number(periods.find(([, weeks]) => weeks.includes(WEEK))?.[0] ?? WEEK);
 const matchups = (sched.schedule || [])
-  .filter((m) => m.matchupPeriodId === WEEK)
+  .filter((m) => m.matchupPeriodId === period)
   .map((m) => ({ id: m.id, winner: 'UNDECIDED', home: side(m.home?.teamId), away: side(m.away?.teamId) }));
 
 const teams = (teamsRes.teams || []).map((t) => ({
