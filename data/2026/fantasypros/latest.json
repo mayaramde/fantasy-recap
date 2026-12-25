@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-24T14:03:29Z",
+  "generated_at": "2026-12-25T14:01:53Z",
   "league_key": "nfl~884a4682-063e-47e5-acf1-14ae4bbc8db6",
   "trade_finder_disclosure_shown": false,
   "fantasypros": {
     "reached": true,
-    "checked_at": "2026-12-24T13:55:49Z"
+    "checked_at": "2026-12-25T13:55:58Z"
   },
   "weeks": {
     "16": {
@@ -13,39 +13,27 @@
           "advice_cards": [],
           "roster_ideas": [
             {
+              "title": "Pat Bryant is one step up from DJ Moore",
+              "text": "If you're filling Amon-Ra St. Brown's spot, claim Pat Bryant before Friday afternoon's Broncos game. FantasyPros ranks him fourteenth among receivers this week, a few spots ahead of DJ Moore, and nobody in the league owns him, per its ownership numbers. He and Moore play in the same game, so whichever one you pick, you'll know immediately how to feel about it.",
               "kind": "waiver",
               "level": "now",
-              "pos": "FLEX",
-              "title": "Claim Pat Bryant for your flex plans",
-              "stat": "WR16 this week",
-              "text": "Flex, the wild-card spot, is your weakest lately, and Amon-Ra St. Brown may not play. FantasyPros ranks Pat Bryant sixteenth among receivers this week, ahead of every receiver on your bench, and nobody in the league owns him, per its ownership numbers. He plays Friday, so move soon. He has scored in three straight games and is somehow still between jobs."
-            },
-            {
-              "kind": "waiver",
-              "level": "watch",
-              "pos": "RB",
-              "title": "Braelon Allen is your missing backup",
-              "stat": "RB24 this week",
-              "text": "Josh Jacobs is questionable, and the one running back on your bench is on injured reserve. FantasyPros ranks Braelon Allen twenty-fourth at the position this week, and nobody in the league owns him, per its ownership numbers. He plays Sunday, two days after Jacobs. Every party needs a guest who brings a folding chair."
+              "pos": "WR",
+              "stat": "WR14 this week"
             }
           ],
           "coach_cards": {
-            "watch:4047365:QUESTIONABLE:none:none": {
-              "title": "Josh Jacobs looks good for Christmas Day",
-              "text": "Keep Josh Jacobs in and check the news Friday morning. FantasyPros has him limited in practice with a finger injury and an illness, but trending toward playing. The only running back on your bench is on injured reserve, so the backup plan is mostly optimism."
-            },
-            "matchup:5:4360310:QUESTIONABLE": {
-              "title": "Next up: Maya",
-              "text": "Set your own lineup first, because Maya's is still a rough draft. Trevor Lawrence is the biggest projection over there, and FantasyPros says he's still in concussion protocol. Check back Sunday to see who you're actually playing."
-            },
             "watch:4374302:QUESTIONABLE:3915416:ACTIVE": {
-              "title": "Decide on St. Brown before Christmas",
-              "text": "Amon-Ra St. Brown hurt his ribs Sunday and doesn't play until Monday night, but your best swap, DJ Moore, plays Friday and locks first. FantasyPros says Detroit's coach expects to know more by Wednesday or Thursday, so make the call then. You named the team after him. Nobody expects you to be neutral."
+              "title": "Start DJ Moore for Amon-Ra St. Brown",
+              "text": "Put DJ Moore in before Friday afternoon's Bills game, because he locks then and Amon-Ra St. Brown doesn't play until Monday night. FantasyPros says St. Brown missed Thursday's practice with a rib injury and is still up in the air, and it ranks Moore well ahead of him this week. You named the team after St. Brown. The lineup is under no such obligation."
+            },
+            "back:4047365:starting": {
+              "title": "Josh Jacobs is cleared for Christmas Day",
+              "text": "Start Josh Jacobs with no conditions attached. FantasyPros has him off the injury report for Friday's game against the Bears and ranks him twelfth among running backs this week. He got off the list just in time for the holiday. Very considerate."
             }
           },
           "summary": {
-            "key": "watch|watch:4047365:QUESTIONABLE:none:none|watch:4374302:QUESTIONABLE:3915416:ACTIVE",
-            "text": "Settle St. Brown before Christmas, because DJ Moore locks Friday. Santa isn't the only one checking twice."
+            "key": "watch|watch:4374302:QUESTIONABLE:3915416:ACTIVE",
+            "text": "DJ Moore in for St. Brown before Friday afternoon. Everyone else can stay in their pajamas."
           }
         },
         "2": {
@@ -55,10 +43,6 @@
             "clear:open": {
               "title": "Nothing to fix in the final",
               "text": "Leave it alone. Every starter is off the injury report, and nobody on your bench has a strong case to replace one. You're in the championship with a finished lineup. This is historically the part where people start touching things."
-            },
-            "matchup:6:4429795:ACTIVE": {
-              "title": "Next up: Kyra, for the title",
-              "text": "This is the championship, and it's Weeks 16 and 17 added together, so nobody wins it this weekend. Kyra's biggest projection is Jahmyr Gibbs, and he plays Monday night. Whatever lead you have on Sunday, write it in pencil."
             }
           },
           "summary": {
@@ -70,30 +54,26 @@
           "advice_cards": [],
           "roster_ideas": [
             {
+              "title": "Swap the Bengals defense for the Saints",
+              "text": "Defense is your weakest spot lately, so claim the Saints before the Bengals play Saturday. FantasyPros ranks New Orleans fourth among defenses this week and Cincinnati twelfth, and nobody in the league owns the Saints, per its ownership numbers. The Bengals finished below zero for you last week. The bar was on the floor, and they brought a shovel.",
               "kind": "waiver",
               "level": "now",
               "pos": "DST",
-              "title": "Swap the Bengals defense for the Saints",
-              "stat": "DST4 this week",
-              "text": "Defense is your weakest spot lately. FantasyPros ranks New Orleans fourth among defenses this week and Cincinnati eleventh, and nobody in the league owns the Saints, per its ownership numbers. Cincinnati plays Saturday, so switch before then. The Bengals finished below zero for you last week, which means an empty slot would have won that audition."
+              "stat": "DST4 this week"
             }
           ],
           "coach_cards": {
             "swap:4685720:QB:2577417:ACTIVE": {
               "title": "Start Dak Prescott over Bryce Young",
-              "text": "Start Dak Prescott. ESPN gives him the bigger projection, and FantasyPros ranks him fourth at quarterback this week with Bryce Young twelfth. Young has been excellent for you two weeks running, which is exactly how he gets you."
+              "text": "Start Dak Prescott. ESPN gives him the bigger projection, and FantasyPros ranks him fourth at quarterback this week with Bryce Young sixteenth. Young plays first on Sunday, so switch before then. He threw four touchdowns for you last week, and he would like that entered into the record."
             },
             "watch:4362238:QUESTIONABLE:4685472:ACTIVE": {
-              "title": "Chase Brown has a chance to play",
-              "text": "Hold Chase Brown at flex until Saturday's news, then decide. FantasyPros reports he's been limited in practice with a sprained ankle, and his coach says he has a chance to play. Tetairoa McMillan doesn't play until Sunday, so waiting costs you nothing. Fantasy football almost never offers that."
+              "title": "Call up Tetairoa McMillan for flex",
+              "text": "Go with Tetairoa McMillan over Chase Brown at flex, the wild-card spot, and switch before Brown's game locks Saturday. FantasyPros says Brown practiced fully Thursday but is officially questionable with an ankle injury, and it ranks McMillan far higher among flex options. McMillan scored two touchdowns on Sunday, per FantasyPros. He has made his case, and he had visual aids."
             },
             "back:4723086:bench": {
               "title": "Colston Loveland is off the injury report",
               "text": "Leave Colston Loveland on the bench. FantasyPros says he practiced fully but calls him a risky start in his first game back, and it ranks Isaiah Likely fourth among tight ends this week. Welcome back, Colston. Your seat is over there."
-            },
-            "matchup:4:3117251:ACTIVE": {
-              "title": "Next up: Tara",
-              "text": "Christian McCaffrey is the one to worry about on Tara's side. You have Chuba Hubbard and Jonathan Taylor to answer with, and FantasyPros ranks all three among its top ten running backs this week. It's a heavyweight fight on the undercard."
             }
           },
           "summary": {
@@ -104,227 +84,196 @@
         "4": {
           "advice_cards": [
             {
+              "title": "Get Parker Washington out of the IR spot",
+              "text": "Start Parker Washington over Khalil Shakir, and do it before Shakir's Bills play Friday afternoon. FantasyPros ranks Washington seventh among receivers this week and Shakir twenty-third. Washington is healthy but still in your IR spot, so you'll have to drop someone to make room, like the backup Jets defense. He's the healthiest patient in the building.",
               "kind": "consensus",
               "level": "now",
-              "title": "Move Parker Washington from IR to flex",
-              "stat": "WR7 this week",
-              "text": "Put Parker Washington in at flex before Thursday's kickoff, when Saquon Barkley locks. Washington is healthy but parked in your IR spot, where he can't score for you. Barkley is on injured reserve now, so he can take that spot, with nobody dropped. FantasyPros ranks Washington seventh among receivers this week. He's ready when you are."
+              "stat": "WR7 vs WR23"
             }
           ],
           "roster_ideas": [],
           "coach_cards": {
-            "out:3929630:FLEX:INJURY_RESERVE:3126486:QUESTIONABLE": {
-              "title": "Saquon Barkley is on injured reserve",
-              "text": "Take Saquon Barkley out of flex before Thursday's kickoff, because FantasyPros reports the Eagles placed him on injured reserve with a neck injury, ending his season, and we're wishing him a full recovery."
-            },
             "swap:4426348:QB:4361741:ACTIVE": {
               "title": "Start Brock Purdy over Jayden Daniels",
-              "text": "Start Brock Purdy. ESPN has him well ahead, and FantasyPros ranks him third at quarterback this week with Jayden Daniels twentieth. Purdy has outscored Daniels from your bench four times since Week 11. Nobody has ever been more ready to stand up."
+              "text": "Start Brock Purdy, and switch before Jayden Daniels plays Saturday night. ESPN has Purdy well ahead, and FantasyPros ranks him third at quarterback this week with Daniels twenty-first. Purdy has outscored Daniels from your bench four times since Week 11. A fifth would just be showing off."
             },
             "watch:4569173:QUESTIONABLE:4685702:QUESTIONABLE": {
               "title": "Rhamondre Stevenson is questionable",
               "text": "Keep Rhamondre Stevenson in and check back Sunday morning. FantasyPros has him limited in practice with a knee injury, and Quinshon Judkins, your backup, practiced fully but is still in concussion protocol. Stevenson had twenty-seven touches Monday night, per FantasyPros. The Patriots do not appear to be saving him for a special occasion."
             },
-            "news:3042519:QUESTIONABLE:bench:open": {
-              "title": "Aaron Jones Sr. is questionable",
-              "text": "Nothing to change. FantasyPros has Aaron Jones Sr. limited in practice with a knee injury but on track for Saturday, and he's on your bench either way. Making it to Saturday is one application. Making it into your lineup is a separate form."
-            },
-            "matchup:3:4241416:ACTIVE": {
-              "title": "Next up: Maddie",
-              "text": "Win this one at quarterback, where you have an easy upgrade waiting. Maddie has Chuba Hubbard, who ran for five touchdowns over the last two weeks, per FantasyPros. Benching him would help enormously, but the app only lets you do that to your own team."
+            "news:3929630:INJURY_RESERVE:starting:locked": {
+              "title": "Saquon Barkley is on injured reserve",
+              "text": "There's nothing to change for Week 16, because Saquon Barkley's game has already kicked off and the flex spot is locked, and we're wishing him a full recovery."
             }
           },
           "summary": {
-            "key": "now|out:3929630:FLEX:INJURY_RESERVE:3126486:QUESTIONABLE|swap:4426348:QB:4361741:ACTIVE",
-            "text": "Parker Washington in at flex before Thursday's kickoff, Purdy over Daniels. Then the turf is tidy."
+            "key": "now|swap:4426348:QB:4361741:ACTIVE",
+            "text": "Brock Purdy in at quarterback, Parker Washington in at receiver. Two upgrades, both already yours."
           }
         },
         "5": {
           "advice_cards": [
             {
-              "kind": "fp_news",
+              "title": "Trevor Lawrence is cleared to play",
+              "text": "Keep Trevor Lawrence in at quarterback. FantasyPros says he cleared concussion protocol and will start Sunday night, and it ranks him fifth at the position this week. C.J. Stroud has already played, so the great quarterback debate is closed until Week 17. Please enjoy the silence.",
+              "kind": "fp_back",
               "level": "info",
-              "title": "Davante Adams is out this week",
-              "stat": "Ruled out",
-              "text": "Leave Davante Adams in your IR spot. FantasyPros says the Rams ruled him out for Friday after Wednesday's practice, so the comeback waits at least another week. You have seven other receivers. They'll try to cope."
+              "stat": "Cleared"
             }
           ],
           "roster_ideas": [
             {
-              "kind": "waiver",
-              "level": "now",
-              "pos": "QB",
-              "title": "Cam Ward is your spare quarterback",
-              "stat": "QB9 this week",
-              "text": "If you're waiting on Trevor Lawrence, hold Cam Ward too. He plays Sunday, FantasyPros ranks him ninth at quarterback this week, ahead of C.J. Stroud, and nobody in the league owns him, per its ownership numbers. With luck you'll never use him. That's the whole charm of a spare tire."
-            },
-            {
+              "title": "Emanuel Wilson can start for you Friday",
+              "text": "Claim Emanuel Wilson and start him over RJ Harvey before Friday afternoon's Broncos game. FantasyPros says Wilson will lead Seattle's backfield this week and ranks him eighteenth among running backs, with Harvey twenty-fifth. Nobody in the league owns Wilson, per its ownership numbers. Running back is your weakest spot lately, and it's been a whole day since your last pickup.",
               "kind": "waiver",
               "level": "now",
               "pos": "RB",
-              "title": "Claim the other Robinson",
-              "stat": "Free agent",
-              "text": "Bijan Robinson missed Wednesday's practice. If he sits, FantasyPros expects Brian Robinson Jr. to get a large workload, and nobody in the league owns him, per its ownership numbers. They play in the same Sunday game, so you'll know before he locks. Same team, same last name. You could do this without changing the jersey."
+              "stat": "RB18 vs RB25"
+            },
+            {
+              "title": "Stash Brian Robinson Jr. before Sunday",
+              "text": "Pick up Brian Robinson Jr. before Sunday's early games. FantasyPros says he should be stashed in every league while Bijan Robinson trends toward missing Week 16, and nobody in the league owns him, per its ownership numbers. One Robinson steps out, another steps in, and the scoreboard only has to change a first name.",
+              "kind": "waiver",
+              "level": "now",
+              "pos": "RB",
+              "stat": "Free agent"
             }
           ],
           "coach_cards": {
-            "watch:4360310:QUESTIONABLE:4432577:ACTIVE": {
-              "title": "Pick your quarterback before Thursday's kickoff",
-              "text": "Decide before Thursday's game, because C.J. Stroud locks then and Trevor Lawrence doesn't play until Sunday night. FantasyPros says Lawrence practiced fully Wednesday and is trending the right way, but he's still in concussion protocol. If you wait on him, hold a spare quarterback who plays Sunday. If you won't, start Stroud. Every other decision this week comes with a snooze button."
-            },
             "watch:4430807:QUESTIONABLE:none:none": {
-              "title": "Move Bijan Robinson to flex",
-              "text": "Before Friday's Broncos game, slide Bijan Robinson to flex and Jonah Coleman to running back. FantasyPros says Robinson missed Wednesday's practice with a knee injury, and flex, the wild-card spot, lets a receiver step in on Sunday if he sits. Nobody gets benched. It's just better seating."
-            },
-            "watch:4432665:QUESTIONABLE:none:none": {
-              "title": "Brock Bowers should be good to go",
-              "text": "Start Brock Bowers. FantasyPros has him limited in practice with an ankle injury but expects him to play Sunday, and it ranks him first among tight ends this week. Nobody else on your roster plays the position, which makes this the shortest lineup meeting of the week."
+              "title": "Move Bijan Robinson to flex on Friday",
+              "text": "Slide Bijan Robinson to flex and Jonah Coleman to running back before Friday afternoon's Broncos game locks Coleman in place. FantasyPros says Robinson missed practice again Thursday with a knee injury and is trending the wrong way. Flex, the wild-card spot, takes a receiver, so Ladd McConkey can step in Sunday if Robinson sits. You collected all those receivers for a reason, and here it is."
             },
             "news:4596448:DOUBTFUL:bench:open": {
               "title": "Bucky Irving is doubtful",
-              "text": "Leave Bucky Irving on the bench, because FantasyPros says he missed Wednesday's practice and his status is uncertain, and we're wishing him well."
+              "text": "Leave Bucky Irving on the bench, because FantasyPros says he missed practice again Thursday and is unlikely to play this week, and we're wishing him well."
+            },
+            "news:4695883:QUESTIONABLE:bench:open": {
+              "title": "Jalen Coker is questionable",
+              "text": "Keep Jalen Coker on the bench, where KC Concepcion and Mike Evans are questionable too. FantasyPros says Coker missed Thursday's practice with a quad injury that could keep him out this week. Happily, this is advice you can follow lying down."
             },
             "news:4870653:QUESTIONABLE:bench:open": {
               "title": "KC Concepcion is questionable",
               "text": "Keep KC Concepcion on the bench. FantasyPros has him limited in practice with a knee injury he's been playing through. He's one of eight receivers on your roster, and at that size you're basically running a group chat."
-            },
-            "back:4241478:starting": {
-              "title": "DeVonta Smith is off the injury report",
-              "text": "Leave DeVonta Smith in. FantasyPros ranks him fifteenth among receivers this week, and he plays first, on Thursday. Last week he scored a touchdown for you. The week before, he didn't catch a single pass. Enjoy the range."
-            },
-            "matchup:1:4374302:QUESTIONABLE": {
-              "title": "Next up: Marlee",
-              "text": "Fix your own lineup before you study Marlee's. Amon-Ra St. Brown is the top projection over there, and FantasyPros says his status is uncertain with a rib injury. Two teams, one week, and the injury report is the best-read thing in either house."
             }
           },
           "summary": {
-            "key": "watch|watch:4360310:QUESTIONABLE:4432577:ACTIVE|watch:4430807:QUESTIONABLE:none:none|watch:4432665:QUESTIONABLE:none:none",
-            "text": "Pick a quarterback Thursday, move Bijan Robinson to flex by Friday. Even your lineup has holiday homework."
+            "key": "watch|watch:4430807:QUESTIONABLE:none:none",
+            "text": "Move Bijan Robinson to flex before the Broncos play Friday. One small tap, then back to the pie."
           }
         },
         "6": {
           "advice_cards": [
             {
+              "title": "Start Omarion Hampton over Jaylen Warren",
+              "text": "Give Omarion Hampton the running back spot. FantasyPros ranks him thirteenth at the position this week and Jaylen Warren, your starter, twenty-first, and ESPN projects Hampton a little higher too. They play at the same time Sunday, so switch before then. When two sets of strangers agree about your bench, it's worth hearing them out.",
               "kind": "consensus",
               "level": "now",
-              "title": "Omarion Hampton has a case over Jaylen Warren",
-              "stat": "RB14 vs RB23",
-              "text": "Think about starting Omarion Hampton. FantasyPros ranks him fourteenth among running backs this week and Jaylen Warren, your starter, twenty-third. They kick off at the same time Sunday, so choose before then. Running back has been your weakest spot lately, and the help has been living in your house."
+              "stat": "RB13 vs RB21"
             }
           ],
-          "roster_ideas": [
-            {
-              "kind": "waiver",
-              "level": "now",
-              "pos": "DST",
-              "title": "Grab the Texans defense before Thursday's kickoff",
-              "stat": "DST1 this week",
-              "text": "Claim the Texans defense before kickoff, because they play Thursday. FantasyPros ranks Houston first among defenses this week and your Broncos twentieth, and nobody in the league owns the Texans, per its ownership numbers. The top-ranked defense is sitting there free in championship week, and Amie has the same waiver wire you do."
-            }
-          ],
+          "roster_ideas": [],
           "coach_cards": {
+            "swap:-16007:DST:-16024:none": {
+              "title": "Start the Chargers defense over the Broncos",
+              "text": "Make the switch before the Broncos play Friday afternoon. ESPN projects the Chargers higher, and FantasyPros ranks them sixth among defenses this week with Denver twenty-third. Hold on to the Broncos, because ESPN likes them better for Week 17. You picked up the Chargers on Thursday, which was the hard part. Buying the umbrella only works if you open it."
+            },
             "watch:4426502:QUESTIONABLE:4682648:ACTIVE": {
-              "title": "Drake London is trending toward playing",
-              "text": "Keep Drake London in for now. FantasyPros reports he was limited in practice Wednesday and looks likely to clear concussion protocol before Sunday. If he doesn't, Keenan Allen is its highest-ranked receiver on your bench, and he plays later that day. This is good news. Accept it quickly and ask no follow-up questions."
+              "title": "Drake London is still in concussion protocol",
+              "text": "Keep Drake London in for now and check the news before Sunday's early games. FantasyPros says he was limited in practice Wednesday and Thursday but hasn't cleared concussion protocol. If he doesn't, Keenan Allen is its highest-ranked receiver on your bench, and he plays later that day. Your Sunday alarm has exactly one job."
             },
-            "matchup:2:4430878:ACTIVE": {
-              "title": "Next up: Amie, for the title",
-              "text": "Play this one for two weeks, not one. The championship is Weeks 16 and 17 combined, so nothing is lost by Monday. Amie's biggest projection is Jaxon Smith-Njigba, FantasyPros' top receiver this week, and he plays Friday, so your holiday mood will be decided early."
-            },
-            "watch:3915511:QUESTIONABLE:12483:ACTIVE": {
-              "title": "Joe Burrow is questionable",
-              "text": "Keep Joe Burrow in. He turned up on last week's report with a rib injury, played anyway, and FantasyPros ranks him second at quarterback this week. Matthew Stafford plays Friday, a day before Burrow, so he's no use as a last-minute backup. Your gut has settled this pair all season. Give it the week off."
+            "back:3915511:starting": {
+              "title": "Joe Burrow is good to go",
+              "text": "Start Joe Burrow on Saturday. FantasyPros says his sore ribs won't affect his availability, and it ranks him second at quarterback this week with Matthew Stafford twenty-eighth. Even your gut can't make this one interesting."
             }
           },
           "summary": {
-            "key": "watch|watch:3915511:QUESTIONABLE:12483:ACTIVE|watch:4426502:QUESTIONABLE:4682648:ACTIVE",
-            "text": "Grab a better defense by Thursday's kickoff, then settle in. Jahmyr Gibbs plays last, so pace your snacks."
+            "key": "now|swap:-16007:DST:-16024:none",
+            "text": "Chargers defense in before the Broncos play Friday. It's the final. Bring out the good defense."
           }
         },
         "7": {
-          "advice_cards": [],
+          "advice_cards": [
+            {
+              "title": "Christian Watson is cleared for Friday",
+              "text": "Start Christian Watson and stop refreshing. FantasyPros has him off the injury report for Friday's game against the Bears and ranks him fifth among receivers this week. He has scored in five of his last six games, per FantasyPros. At this point he should have his mail sent to the end zone.",
+              "kind": "fp_back",
+              "level": "info",
+              "stat": "Off the injury report"
+            }
+          ],
           "roster_ideas": [],
           "coach_cards": {
             "watch:4882093:QUESTIONABLE:4711533:QUESTIONABLE": {
               "title": "Bhayshul Tuten should be on track",
               "text": "Start Bhayshul Tuten, but check on him before Sunday's early games, because he plays that night and every running back on your bench plays first. FantasyPros has him limited in practice and on track to play, and ranks him eighth at the position this week. The projection has taken him to court before. It lost."
-            },
-            "watch:4248528:QUESTIONABLE:2976212:QUESTIONABLE": {
-              "title": "Christian Watson is trending toward playing",
-              "text": "Start Christian Watson and check the news Friday morning, because he plays the first game on Christmas Day. FantasyPros has him limited in practice with a quad injury but gearing up to play, and ranks him fifth among receivers. If he sits, Stefon Diggs doesn't play until Saturday. Even your backup plan gets the holiday off."
-            },
-            "news:2976212:QUESTIONABLE:bench:open": {
-              "title": "Stefon Diggs is questionable",
-              "text": "Leave Stefon Diggs on the bench unless Christian Watson sits. FantasyPros says Diggs practiced Wednesday and should be on track to play. He has spent most of this season in that exact seat. By now it knows his order."
-            },
-            "matchup:8:3916148:ACTIVE": {
-              "title": "Next up: Cambri",
-              "text": "Leave your lineup alone and let it work. Tony Pollard is the big projection on Cambri's side, and FantasyPros ranks him fifth among running backs this week. Yours is Josh Allen, who ranks first at quarterback. The defense may call its next witness."
             }
           },
           "summary": {
-            "key": "watch|watch:4248528:QUESTIONABLE:2976212:QUESTIONABLE|watch:4882093:QUESTIONABLE:4711533:QUESTIONABLE",
-            "text": "Check Watson on Friday and Tuten by Sunday morning. Everyone else can be left unsupervised."
+            "key": "watch|watch:4882093:QUESTIONABLE:4711533:QUESTIONABLE",
+            "text": "Check on Bhayshul Tuten before Sunday's early games. The rest of the firm has the holiday off."
           }
         },
         "8": {
-          "advice_cards": [
+          "advice_cards": [],
+          "roster_ideas": [
             {
-              "kind": "fp_news",
-              "level": "info",
-              "title": "Jeremiyah Love is expected back",
-              "stat": "Expected to return",
-              "text": "Keep Jeremiyah Love on your bench for now. FantasyPros reports he's expected to come off injured reserve for Week 16. Derrick Henry, Tony Pollard and Travis Etienne Jr. are all better bets this week. He worked his way back to a waiting list, and it's a very good waiting list."
+              "title": "Cam Ward is a better bet than Bo Nix",
+              "text": "Claim Cam Ward and sit Bo Nix before Friday afternoon's Broncos game. FantasyPros ranks Ward ninth at quarterback this week and Nix fourteenth, and nobody in the league owns Ward, per its ownership numbers. Ward and Tony Pollard are both Titans, so one short pass between them could pay you twice. That isn't greed. It's carpooling.",
+              "kind": "waiver",
+              "level": "now",
+              "pos": "QB",
+              "stat": "QB9 vs QB14"
             }
           ],
-          "roster_ideas": [],
           "coach_cards": {
-            "watch:4426385:QUESTIONABLE:3043078:ACTIVE": {
-              "title": "Start Derrick Henry for Zach Charbonnet",
-              "text": "Put Derrick Henry at flex, because FantasyPros says Zach Charbonnet missed Wednesday's practice with a concussion and is trending toward sitting out Friday, and we hope he feels better soon."
+            "news:4870808:QUESTIONABLE:bench:open": {
+              "title": "Jeremiyah Love is questionable",
+              "text": "Leave Jeremiyah Love on the bench this week. FantasyPros says he was limited in practice Thursday with an ankle injury and has a chance to return. Derrick Henry, Tony Pollard and Travis Etienne Jr. already have your running back and flex spots. It's a popular restaurant, and he's on the list."
             },
-            "matchup:7:3918298:ACTIVE": {
-              "title": "Next up: Samantha",
-              "text": "Get your receivers right, because you won't win this at quarterback. Samantha has Josh Allen, who has thrown eight touchdowns in his last two games, per FantasyPros. That isn't a hot streak, it's a weather event."
-            },
-            "watch:4871023:QUESTIONABLE:4239993:ACTIVE": {
-              "title": "Start Tee Higgins for Carnell Tate",
-              "text": "Put Tee Higgins in before he plays Saturday, because FantasyPros has Carnell Tate week to week with a low-grade ankle sprain, and we hope it's a short stay."
+            "news:4426385:OUT:bench:open": {
+              "title": "Zach Charbonnet is out for Friday",
+              "text": "Nothing to change, because Zach Charbonnet is already on your bench. FantasyPros says he didn't clear concussion protocol in time for Friday's game. You put Derrick Henry in for him on Thursday, well before kickoff. Reading the injury report early is the cheapest superpower in this game."
             }
           },
           "summary": {
-            "key": "watch|watch:4426385:QUESTIONABLE:3043078:ACTIVE|watch:4871023:QUESTIONABLE:4239993:ACTIVE",
-            "text": "Tee Higgins in for Carnell Tate, Derrick Henry on call. A deep bench is lovely. Using it is even better."
+            "key": "clear",
+            "text": "Your lineup is set and nobody in it is hurt. That's a gift. Don't shake it."
           }
         }
-      },
-      "league": {
-        "key": "aa9cfff3b790",
-        "text": "Six of eight lineups have nothing to fix and nobody is on a bye, so the schedule finally got everyone the same present. Maddie and Tara still have work to do, and both have a better quarterback waiting on the bench. Several big names are questionable, so check each one before that game kicks off."
       }
     },
     "17": {
       "teams": {
         "1": {
           "advice_cards": [],
-          "roster_ideas": [],
+          "roster_ideas": [
+            {
+              "title": "Add Braelon Allen before Week 17",
+              "text": "Pick up a running back, because you don't have a healthy one on your bench. FantasyPros ranks Braelon Allen twenty-fourth at the position the rest of the way, and nobody in the league owns him, per its ownership numbers. There are two weeks of season left. As commitments go, it's a houseplant.",
+              "kind": "waiver",
+              "level": "watch",
+              "pos": "RB",
+              "stat": "RB24 rest of season"
+            }
+          ],
           "coach_cards": {
             "matchup:5:4430807:QUESTIONABLE": {
               "title": "Next up: Maya, again",
               "text": "Set your own lineup and leave Maya's for later. Bijan Robinson is the biggest projection over there for Week 17, and FantasyPros has him missing practice this week with a knee injury. Planning around someone else's injury report is like packing for someone else's trip."
             },
-            "watch:4047365:QUESTIONABLE:none:none": {
-              "title": "Josh Jacobs needs a backup by Week 17",
-              "text": "Plan on Josh Jacobs, but add a running back before next week. FantasyPros has him trending toward playing this Friday, and the only running back on your bench is on injured reserve. Right now your depth chart ends mid-sentence."
-            },
             "watch:4374302:QUESTIONABLE:3915416:ACTIVE": {
               "title": "Keep DJ Moore close for Week 17",
-              "text": "Plan on Amon-Ra St. Brown, with DJ Moore ready behind him. FantasyPros reported good news on St. Brown's rib tests, and his week of practice will tell you more. Moore just had a monster game on your bench. He can clearly do that from anywhere."
+              "text": "Plan on Amon-Ra St. Brown next week, with DJ Moore ready behind him. FantasyPros says St. Brown missed Thursday's practice with a rib injury and is up in the air for Monday night, so look again once that game is done. Moore has covered this shift before. He knows where the spare key is."
+            },
+            "back:4047365:starting": {
+              "title": "Josh Jacobs is set for Week 17",
+              "text": "Keep Josh Jacobs in next week. FantasyPros has him off the injury report, and the only running back on your bench is on injured reserve. That makes Jacobs the plan and also the backup plan."
             }
           },
           "summary": {
-            "key": "watch|watch:4047365:QUESTIONABLE:none:none|watch:4374302:QUESTIONABLE:3915416:ACTIVE",
-            "text": "Two names to watch and a whole week to watch them. DJ Moore is your insurance, fully paid up."
+            "key": "watch|watch:4374302:QUESTIONABLE:3915416:ACTIVE",
+            "text": "St. Brown if he's healthy, DJ Moore if he isn't. Then do nothing, beautifully."
           }
         },
         "2": {
@@ -349,6 +298,10 @@
           "advice_cards": [],
           "roster_ideas": [],
           "coach_cards": {
+            "matchup:4:3117251:ACTIVE": {
+              "title": "Next up: Tara, again",
+              "text": "Make your own quarterback switch before you worry about Tara's side. Christian McCaffrey is the biggest projection over there for Week 17, and he runs and catches, so he has two separate ways to ruin your Sunday. Fortunately, you're bringing two very good running backs of your own."
+            },
             "swap:4685720:QB:2577417:ACTIVE": {
               "title": "Dak Prescott again for Week 17",
               "text": "Plan on Dak Prescott next week too, because ESPN likes him by even more in Week 17. Set it now, while you're thinking clearly. Bryce Young gets very persuasive around kickoff."
@@ -383,13 +336,9 @@
               "title": "Brock Purdy for Week 17, too",
               "text": "Start Brock Purdy next week as well. ESPN's gap between him and Jayden Daniels nearly doubles in Week 17. It was already a gap. Now it needs a bridge."
             },
-            "watch:4569173:QUESTIONABLE:3042519:QUESTIONABLE": {
-              "title": "Rhamondre Stevenson, with backup",
-              "text": "Keep Rhamondre Stevenson in for Week 17, with Aaron Jones Sr. next in line. FantasyPros has both limited in practice with knee injuries this week, so check again once their games are done. Until then, this decision belongs in the drafts folder."
-            },
-            "news:3042519:QUESTIONABLE:bench:open": {
-              "title": "Aaron Jones Sr. gets a tryout Saturday",
-              "text": "No move needed for Week 17. Aaron Jones Sr. is on your bench and on track to play Saturday, per FantasyPros. Watch that game as a free sample, with no obligation to start him."
+            "watch:4569173:QUESTIONABLE:4429059:ACTIVE": {
+              "title": "Woody Marks is your late-night backup",
+              "text": "Keep Rhamondre Stevenson in for Week 17, with Woody Marks next in line. FantasyPros has Stevenson limited in practice with a knee injury but expects him to play this Sunday. Next week he plays Sunday night and Marks plays Monday, so you can wait for news right up to kickoff. Procrastinators, this is your moment."
             }
           },
           "summary": {
@@ -409,29 +358,25 @@
               "title": "Start Luther Burden III for Bucky Irving",
               "text": "Put Luther Burden III at flex for Week 17, because FantasyPros says Bucky Irving's status is uncertain, and we're wishing him well."
             },
-            "watch:4360310:QUESTIONABLE:4432577:ACTIVE": {
-              "title": "Keep both quarterbacks for Week 17",
-              "text": "Hold on to Trevor Lawrence and C.J. Stroud. FantasyPros says Lawrence practiced fully Wednesday but is still in concussion protocol, and ESPN leans toward Stroud for Week 17. You've been switching between these two since Week 11. What's one more lap?"
-            },
             "watch:4430807:QUESTIONABLE:4568490:ACTIVE": {
-              "title": "RJ Harvey is ready behind Bijan Robinson",
-              "text": "Let this week's news answer Week 17 for you. Bijan Robinson missed Wednesday's practice with a knee injury, per FantasyPros, and RJ Harvey is your best backup. You picked Harvey up that same Wednesday. Take the bow."
+              "title": "RJ Harvey is next behind Bijan Robinson",
+              "text": "Leave Bijan Robinson in for Week 17 and keep RJ Harvey ready. FantasyPros says Robinson missed practice again Thursday with a knee injury, though tests found nothing torn. You have a full week before you need an answer. Try not to spend it on the waiver wire. We both know you will."
             },
             "watch:16737:QUESTIONABLE:4258173:ACTIVE": {
               "title": "Have Nico Collins ready for Mike Evans",
-              "text": "Plan on Nico Collins in Mike Evans's spot for Week 17, because FantasyPros says Evans missed Wednesday's practice with injuries to both Achilles, and we hope he heals up soon."
+              "text": "Plan on Nico Collins in Mike Evans's spot for Week 17, because FantasyPros says Evans has missed two straight practices with an Achilles injury, and we hope he heals up soon."
             },
-            "watch:4432665:QUESTIONABLE:none:none": {
-              "title": "Add a second tight end by Week 17",
-              "text": "Pick up a backup tight end before next week. FantasyPros expects Brock Bowers to play Sunday, but he's questionable and he's the only one you have. Your roster is currently eight receivers and one tight end. Somebody has to say something."
+            "news:4695883:QUESTIONABLE:bench:open": {
+              "title": "Jalen Coker can take his time",
+              "text": "Nothing to do for Week 17. FantasyPros says Jalen Coker missed Thursday's practice with a quad injury, and he's on your bench next week either way. Your lineup won't notice. Break it to him gently."
             },
             "news:4870653:QUESTIONABLE:bench:open": {
               "title": "KC Concepcion can stay put",
               "text": "Nothing to do for Week 17. FantasyPros has KC Concepcion limited in practice with a knee injury, and he's on your bench next week too. Great view, no responsibilities."
             },
-            "back:4241478:starting": {
-              "title": "Keep DeVonta Smith in for Week 17",
-              "text": "Leave DeVonta Smith in your lineup next week. He's off the injury report, and you know what happened the last time he sat on your bench. It was Week 12. We don't have to discuss it."
+            "back:4360310:starting": {
+              "title": "Trevor Lawrence is back for Week 17",
+              "text": "Keep Trevor Lawrence in for now and compare him with C.J. Stroud next week. FantasyPros says Lawrence cleared concussion protocol, and ESPN gives Stroud a slightly bigger projection for Week 17. Lawrence plays Saturday and Stroud plays Monday, so you'll have to decide before either one gives you a hint."
             }
           },
           "summary": {
@@ -447,18 +392,18 @@
               "title": "Next up: Amie, the second half",
               "text": "Wait for the Week 16 score before you change anything, because it carries into Week 17 and the total decides the title. Kenneth Walker III is Amie's biggest projection next week. You'll be chasing or protecting. Either way, wear the lucky socks."
             },
-            "watch:3915511:QUESTIONABLE:12483:ACTIVE": {
-              "title": "Joe Burrow stays in for Week 17",
-              "text": "Leave Joe Burrow in next week. FantasyPros has him limited in practice with a rib injury, and ESPN projects Matthew Stafford well behind him. Not every quarterback decision has to be a mystery novel."
-            },
             "watch:4426502:QUESTIONABLE:4682648:ACTIVE": {
               "title": "Drake London stays in your Week 17 plans",
-              "text": "Keep Drake London in for next week. FantasyPros says he looks likely to clear concussion protocol before Sunday, and Malachi Fields is next in line for Week 17 if that changes. The best news in championship week is the dull kind."
+              "text": "Keep Drake London in for next week. FantasyPros says he practiced on a limited basis Wednesday and Thursday but is still in concussion protocol, and Malachi Fields is ESPN's next man up on your bench. Nothing has to be decided until this Sunday is over. Patience is free, and nobody ever claims it."
+            },
+            "back:3915511:starting": {
+              "title": "Joe Burrow plays first in Week 17",
+              "text": "Leave Joe Burrow in next week, and set it early, because the Bengals play Thursday. FantasyPros says his rib soreness isn't a serious issue, and ESPN projects him far ahead of Matthew Stafford. Your New Year's Eve plans are settled. It's Burrow."
             }
           },
           "summary": {
-            "key": "watch|watch:3915511:QUESTIONABLE:12483:ACTIVE|watch:4426502:QUESTIONABLE:4682648:ACTIVE",
-            "text": "Week 17 is the other half of the final. Leave Burrow and London in, and save the nerves for Monday."
+            "key": "watch|watch:4426502:QUESTIONABLE:4682648:ACTIVE",
+            "text": "Put the Broncos defense back in for Week 17, then touch nothing. Boring is how trophies get polished."
           }
         },
         "7": {
@@ -476,19 +421,11 @@
             "watch:4882093:QUESTIONABLE:4427366:ACTIVE": {
               "title": "Bhayshul Tuten, with Breece Hall behind him",
               "text": "Keep Bhayshul Tuten in for Week 17, with Breece Hall as the backup. FantasyPros has Tuten limited in practice but on track to play this week. Most teams keep a spare. Yours happens to be Breece Hall."
-            },
-            "watch:4248528:QUESTIONABLE:2976212:QUESTIONABLE": {
-              "title": "Christian Watson stays in for Week 17",
-              "text": "Leave Christian Watson in next week and see how Friday goes. FantasyPros has him gearing up to play through a quad injury. Stefon Diggs is next in line, and he's questionable too. Your plan B comes with the same footnote as plan A."
-            },
-            "news:2976212:QUESTIONABLE:bench:open": {
-              "title": "Stefon Diggs is on track",
-              "text": "No move needed for Week 17. FantasyPros has Stefon Diggs on track to play this week, and he's still on your bench for the next one. He led Washington in receiving on Sunday, per FantasyPros, which makes him a wildly overqualified spectator."
             }
           },
           "summary": {
             "key": "now|swap:4430871:RB:4711533:QUESTIONABLE",
-            "text": "Week 17 needs one running back decision, and you have six running backs. The odds are with you."
+            "text": "Settle one running back spot for Week 17. You have five of them, so somebody is bound to volunteer."
           }
         },
         "8": {
@@ -499,40 +436,36 @@
               "title": "Next up: Samantha, again",
               "text": "Get your healthiest receivers in, because Josh Allen is Samantha's biggest projection again for Week 17. You can't stop him, so outnumber him. You have more good receivers than places to put them."
             },
-            "swap:4239996:RB:3043078:ACTIVE": {
-              "title": "Start Derrick Henry over Travis Etienne Jr.",
-              "text": "Start Derrick Henry in Week 17. ESPN gives him a small edge over Travis Etienne Jr., and he has fourteen touchdowns this season, per FantasyPros. That's a strange thing to use as a seat cushion."
+            "news:4870808:QUESTIONABLE:bench:open": {
+              "title": "Jeremiyah Love gets a test drive",
+              "text": "No move yet for Week 17. FantasyPros says Jeremiyah Love was limited in practice Thursday with an ankle injury and has a chance to return this week. See how much work he gets while he's still on your bench. It's a test drive with no salesman in the back seat."
             },
-            "watch:4871023:QUESTIONABLE:4239993:ACTIVE": {
-              "title": "Keep Tee Higgins ready for Carnell Tate",
-              "text": "Plan on Tee Higgins for Week 17 as well, because Carnell Tate missed Wednesday's practice and FantasyPros has him week to week with an ankle sprain, and we hope he mends quickly."
-            },
-            "watch:4426385:QUESTIONABLE:4239993:ACTIVE": {
-              "title": "Zach Charbonnet is still questionable",
-              "text": "Have Tee Higgins or Jameson Williams ready for flex in Week 17, because FantasyPros says Zach Charbonnet missed Wednesday's practice with a concussion, and we're wishing him an easy recovery."
+            "news:4426385:OUT:bench:open": {
+              "title": "Zach Charbonnet's seat is taken for now",
+              "text": "Leave Derrick Henry at flex for Week 17 until Zach Charbonnet is cleared. FantasyPros says Charbonnet didn't clear concussion protocol in time for Friday's game, so check on him midweek. Henry is keeping the seat warm and does not appear to be in a hurry."
             }
           },
           "summary": {
-            "key": "now|swap:4239996:RB:3043078:ACTIVE",
-            "text": "Start Henry over Etienne and keep Tee Higgins close. Your bench is where you keep the good china."
+            "key": "clear",
+            "text": "Week 17 looks right already. Check on Zach Charbonnet midweek, and otherwise admire your work."
           }
         }
       },
       "league": {
-        "key": "4f1b694befb2",
-        "text": "Three lineups are already clean for Week 17: Amie, Kyra and Marlee. The other five have at least one thing to change and a full week to do it. Nobody is on a bye, which leaves one fewer thing to blame."
+        "key": "465ec66c851a",
+        "text": "Four lineups already look right for Week 17: Marlee, Amie, Kyra and Cambri. Maddie, Tara, Maya and Samantha each have at least one spot to sort out and a whole week to do it. Nobody is on a bye. The fantasy gods get one more weekend with this league, and they've been taking notes."
       }
     }
   },
   "audit": {
     "1": {
-      "pos:now:K2:FLEX8": {
-        "title": "Your kicker is outworking your flex",
-        "text": "Put your next pickup at flex, the wild-card spot, where your starters rank last in the league over the last three weeks. Your starters at kicker rank second. The spot that can be almost anyone is losing to the spot that can only be one guy."
-      },
       "lineup:C:4360761:w8": {
         "title": "The bench has been the better half",
         "text": "Worth tightening: a lot of points have spent this season on your bench. Week 8 is the one that stings, when Tre Tucker took a receiver slot and scored nothing while Michael Wilson went off behind him. The fix is boring and free, which is to check the projections before kickoff every week. Your bench has better taste than your lineup."
+      },
+      "pos:now:K3:WR8": {
+        "title": "Wide receiver needs the next pickup",
+        "text": "Spend your next pickup at wide receiver, where your starters rank last in the league over the last three weeks. Your starters at kicker rank third. Somehow the foot is outperforming the hands."
       },
       "proj:under:-16016:4360761": {
         "title": "The forecasts have been a little generous",
@@ -540,6 +473,10 @@
       }
     },
     "2": {
+      "lineup:B:4696981:w10": {
+        "title": "Mostly the right calls, with one big exception",
+        "text": "Biggest miss: Week 10, when Kenneth Walker III put up a zero at running back while Cam Skattebo had a huge day on the bench, where points don't count. You've set a perfect lineup more than once this season. You're allowed one of these."
+      },
       "pos:now:RB2:K8": {
         "title": "Your weak spot is the kicker",
         "text": "Take a look at kicker, where your starters rank last in the league over the last three weeks. Your starters at running back rank second. If something has to be last, make it the position with the cleanest uniform."
@@ -547,20 +484,16 @@
       "proj:over:4431611:4360248": {
         "title": "Caleb Williams keeps clearing the bar",
         "text": "Keep trusting Caleb Williams, who has beaten his projection by more than anyone else in your lineup this season. Kyle Pitts fell the furthest short of his, and he left your roster long ago. The breakup is aging well."
-      },
-      "lineup:B:4696981:w10": {
-        "title": "Mostly the right calls, with one big exception",
-        "text": "Biggest miss: Week 10, when Kenneth Walker III put up a zero at running back while Cam Skattebo had a huge day on the bench, where points don't count. You've set a perfect lineup more than once this season. You're allowed one of these."
       }
     },
     "3": {
-      "pos:now:RB1:DST8": {
-        "title": "Running back is great, defense isn't",
-        "text": "Change your defense first. Your starters there rank last in the league over the last three weeks, while your starters at running back rank first. One group keeps finding the end zone. The other keeps giving directions to it."
-      },
       "lineup:C:4242335:w12": {
         "title": "Week 12 hid its best back on the bench",
         "text": "Check your bench backs before you lock the lineup. Your biggest miss was Week 12, when Chase Brown started at running back and Jonathan Taylor had a huge day on the bench, where points don't count. As hiding places go, it was excellent."
+      },
+      "pos:now:RB1:DST8": {
+        "title": "Running back is great, defense isn't",
+        "text": "Change your defense first. Your starters there rank last in the league over the last three weeks, while your starters at running back rank first. One group keeps finding the end zone. The other keeps giving directions to it."
       },
       "proj:under:4241416:4047650": {
         "title": "Chuba Hubbard is covering the shortfall",
@@ -568,27 +501,27 @@
       }
     },
     "4": {
+      "lineup:C:4569173:w12": {
+        "title": "Week 12 had a better bench than lineup",
+        "text": "Give your running backs one last comparison before kickoff. Rhamondre Stevenson's huge Week 12 is your biggest miss, because Saquon Barkley had the running back spot and bench points don't count. It was a lovely gift, delivered to the wrong address."
+      },
       "pos:now:DST1:QB7": {
         "title": "Defense first, quarterback seventh",
         "text": "Fix quarterback before anything else. Your starters there rank seventh in the league over the last three weeks, while your starters at defense rank first. Right now your best offense is other people's mistakes."
       },
       "proj:under:4373678:4426348": {
-        "title": "Khalil Shakir is the one to trust",
-        "text": "Keep starting Khalil Shakir, who has beaten his projection by more than anyone else in your lineup. Jayden Daniels has missed his by the most. ESPN is grading one of them on his work and the other on his reputation."
-      },
-      "lineup:C:4569173:w12": {
-        "title": "Week 12 had a better bench than lineup",
-        "text": "Give your running backs one last comparison before kickoff. Rhamondre Stevenson's huge Week 12 is your biggest miss, because Saquon Barkley had the running back spot and bench points don't count. It was a lovely gift, delivered to the wrong address."
+        "title": "Khalil Shakir keeps beating his number",
+        "text": "Give Khalil Shakir the benefit of the doubt when a call is close, because he has beaten his projection by more than anyone else in your lineup this season. Jayden Daniels has missed his by the most. One of them reads the forecast as a dare, and the other reads it as a suggestion."
       }
     },
     "5": {
-      "pos:now:TE2:RB8": {
-        "title": "Running back is the project",
-        "text": "Shop for running backs, where your starters rank last in the league over the last three weeks. Your starters at tight end rank second. You've never needed an excuse to visit the waiver wire, but here's a really good one."
-      },
       "lineup:C:4241478:w12": {
         "title": "Week 12's best seat was the bench",
         "text": "Take a second look at your receivers before kickoff. In Week 12, DeVonta Smith had a huge day on your bench, where points don't count, while Mike Evans had the wide receiver spot. It's your biggest miss, and there's a version of it where you're still bragging."
+      },
+      "pos:now:TE2:RB8": {
+        "title": "Running back is the project",
+        "text": "Shop for running backs, where your starters rank last in the league over the last three weeks. Your starters at tight end rank second. You've never needed an excuse to visit the waiver wire, but here's a really good one."
       },
       "proj:under:2577417:4695883": {
         "title": "ESPN has been dreaming big for you",
@@ -596,13 +529,13 @@
       }
     },
     "6": {
-      "pos:now:TE1:RB7": {
-        "title": "Tight end is spoiling you",
-        "text": "Work on running back, where your starters rank seventh in the league over the last three weeks. Your starters at tight end rank first. Tight end is the position everyone else complains about, so you've nailed the soufflé and burned the toast."
-      },
       "lineup:B:4431459:w5": {
         "title": "Mostly right, with one tight end regret",
         "text": "Your lineup calls have been among the better ones in this league, so the fix here is small. The week that stings is Week 5, when Harold Fannin got the tight end slot and Tyler Warren went off on your bench. You owned both tight ends and still picked wrong, which is the purest form of this game."
+      },
+      "pos:now:TE1:RB7": {
+        "title": "Tight end is spoiling you",
+        "text": "Work on running back, where your starters rank seventh in the league over the last three weeks. Your starters at tight end rank first. Tight end is the position everyone else complains about, so you've nailed the soufflé and burned the toast."
       },
       "proj:over:4429795:4870795": {
         "title": "Your starters keep beating the forecast",
@@ -610,17 +543,17 @@
       }
     },
     "7": {
-      "pos:now:QB1:TE8": {
-        "title": "Quarterback is covering for tight end",
-        "text": "Look for tight end help first, since your starters there rank last in the league over the last three weeks. Your starters at quarterback rank first. It's a sports car with one cardboard door."
+      "lineup:C:4431299:w12": {
+        "title": "Odunze had the big day, from the bench",
+        "text": "Compare your receivers fresh every week, because Week 12 was your biggest miss. Ja'Marr Chase got the wide receiver spot, and Rome Odunze had a huge day on the bench, where points don't count. Rome wasn't built in a day, but he certainly had one."
+      },
+      "pos:now:WR1:TE8": {
+        "title": "Receivers first, tight end last",
+        "text": "Look for tight end help, since your starters there rank last in the league over the last three weeks. Your starters at wide receiver rank first. Both jobs are mostly catching footballs, and only one department got the memo."
       },
       "proj:under:-16034:4429160": {
         "title": "The projections owe you an apology",
         "text": "Trust your own eyes over the forecast, because your starters have landed well short of their projections this season. De'Von Achane missed his by the most. The Texans defense beat its number by the most, and neither one is on your roster now. The good news and the bad news left together."
-      },
-      "lineup:C:4431299:w12": {
-        "title": "Odunze had the big day, from the bench",
-        "text": "Compare your receivers fresh every week, because Week 12 was your biggest miss. Ja'Marr Chase got the wide receiver spot, and Rome Odunze had a huge day on the bench, where points don't count. Rome wasn't built in a day, but he certainly had one."
       }
     },
     "8": {
@@ -628,9 +561,9 @@
         "title": "Week 7 is still the one that stings",
         "text": "Your worst call of the season was Week 7, starting Derrick Henry while Tony Pollard put up a monster week from your bench. You have started Pollard since and he has repaid it twice. The bench was right; it just filed the complaint late."
       },
-      "pos:now:WR1:RB6": {
-        "title": "Wide receiver is the best in the league",
-        "text": "Leave wide receiver alone, since your starters there rank first over the last three weeks. Your starters at running back rank sixth, and there are more backs on your bench to try before you go shopping. It's the fantasy version of eating what's in the fridge first."
+      "pos:now:K1:FLEX7": {
+        "title": "Flex is the spot to fix",
+        "text": "Take another look at flex, the wild-card spot, where your starters rank seventh in the league over the last three weeks. Your starters at kicker rank first. The choice with the most options is losing to the one with a tee."
       },
       "proj:under:4239993:4241985": {
         "title": "Trust Tee Higgins to beat his number",
@@ -784,16 +717,6 @@
         "rec_tar": 66,
         "rec_rec": 31,
         "rec_yds": 544,
-        "rec_tds": 2
-      },
-      "4430539": {
-        "games": 13,
-        "rush_att": 0,
-        "rush_yds": 0,
-        "rush_tds": 0,
-        "rec_tar": 51,
-        "rec_rec": 42,
-        "rec_yds": 459,
         "rec_tds": 2
       },
       "4430878": {
@@ -1117,6 +1040,16 @@
         "rec_yds": 710,
         "rec_tds": 6
       },
+      "4685278": {
+        "games": 14,
+        "rush_att": 10,
+        "rush_yds": 33,
+        "rush_tds": 0,
+        "rec_tar": 95,
+        "rec_rec": 67,
+        "rec_yds": 886,
+        "rec_tds": 6
+      },
       "4360310": {
         "games": 13,
         "rush_att": 42,
@@ -1135,16 +1068,6 @@
         "rec_rec": 31,
         "rec_yds": 229,
         "rec_tds": 0
-      },
-      "4258173": {
-        "games": 12,
-        "rush_att": 2,
-        "rush_yds": 12,
-        "rush_tds": 0,
-        "rec_tar": 91,
-        "rec_rec": 61,
-        "rec_yds": 773,
-        "rec_tds": 6
       },
       "2971573": {
         "games": 14,
@@ -1182,16 +1105,6 @@
         "rec_rec": 30,
         "rec_yds": 480,
         "rec_tds": 4
-      },
-      "4685278": {
-        "games": 14,
-        "rush_att": 10,
-        "rush_yds": 33,
-        "rush_tds": 0,
-        "rec_tar": 95,
-        "rec_rec": 67,
-        "rec_yds": 886,
-        "rec_tds": 6
       },
       "16737": {
         "games": 11,
@@ -1232,6 +1145,16 @@
         "rec_yds": 719,
         "rec_tds": 2
       },
+      "4258173": {
+        "games": 12,
+        "rush_att": 2,
+        "rush_yds": 12,
+        "rush_tds": 0,
+        "rec_tar": 91,
+        "rec_rec": 61,
+        "rec_yds": 773,
+        "rec_tds": 6
+      },
       "4612826": {
         "games": 11,
         "rush_att": 0,
@@ -1252,6 +1175,16 @@
         "rec_yds": 983,
         "rec_tds": 6
       },
+      "3043078": {
+        "games": 14,
+        "rush_att": 243,
+        "rush_yds": 942,
+        "rush_tds": 13,
+        "rec_tar": 32,
+        "rec_rec": 25,
+        "rec_yds": 109,
+        "rec_tds": 1
+      },
       "4239996": {
         "games": 9,
         "rush_att": 107,
@@ -1262,15 +1195,15 @@
         "rec_yds": 144,
         "rec_tds": 0
       },
-      "4871023": {
+      "4239993": {
         "games": 12,
         "rush_att": 0,
         "rush_yds": 0,
         "rush_tds": 0,
-        "rec_tar": 88,
-        "rec_rec": 59,
-        "rec_yds": 932,
-        "rec_tds": 4
+        "rec_tar": 90,
+        "rec_rec": 64,
+        "rec_yds": 1009,
+        "rec_tds": 8
       },
       "15847": {
         "games": 14,
@@ -1291,16 +1224,6 @@
         "rec_rec": 35,
         "rec_yds": 186,
         "rec_tds": 2
-      },
-      "4426385": {
-        "games": 7,
-        "rush_att": 113,
-        "rush_yds": 488,
-        "rush_tds": 2,
-        "rec_tar": 15,
-        "rec_rec": 12,
-        "rec_yds": 72,
-        "rec_tds": 1
       },
       "4426338": {
         "games": 14,
@@ -1328,16 +1251,6 @@
         "rec_yds": 715,
         "rec_tds": 4
       },
-      "3043078": {
-        "games": 14,
-        "rush_att": 243,
-        "rush_yds": 942,
-        "rush_tds": 13,
-        "rec_tar": 32,
-        "rec_rec": 25,
-        "rec_yds": 109,
-        "rec_tds": 1
-      },
       "4870808": {
         "games": 6,
         "rush_att": 76,
@@ -1347,16 +1260,6 @@
         "rec_rec": 11,
         "rec_yds": 36,
         "rec_tds": 1
-      },
-      "4239993": {
-        "games": 12,
-        "rush_att": 0,
-        "rush_yds": 0,
-        "rush_tds": 0,
-        "rec_tar": 90,
-        "rec_rec": 64,
-        "rec_yds": 1009,
-        "rec_tds": 8
       },
       "4426388": {
         "games": 14,
@@ -1368,6 +1271,16 @@
         "rec_yds": 917,
         "rec_tds": 7
       },
+      "4871023": {
+        "games": 12,
+        "rush_att": 0,
+        "rush_yds": 0,
+        "rush_tds": 0,
+        "rec_tar": 88,
+        "rec_rec": 59,
+        "rec_yds": 932,
+        "rec_tds": 4
+      },
       "3916433": {
         "games": 14,
         "rush_att": 2,
@@ -1377,6 +1290,16 @@
         "rec_rec": 57,
         "rec_yds": 724,
         "rec_tds": 3
+      },
+      "4426385": {
+        "games": 7,
+        "rush_att": 113,
+        "rush_yds": 488,
+        "rush_tds": 2,
+        "rec_tar": 15,
+        "rec_rec": 12,
+        "rec_yds": 72,
+        "rec_tds": 1
       },
       "4572680": {
         "games": 13,
@@ -1446,13 +1369,6 @@
         "rec_yds": 585,
         "rec_tds": 4
       },
-      "4571557": {
-        "games": 14,
-        "fg": 29,
-        "fga": 35,
-        "xpt": 27,
-        "xpa": 28
-      },
       "4248528": {
         "games": 14,
         "rush_att": 0,
@@ -1472,6 +1388,13 @@
         "rec_rec": 1,
         "rec_yds": 9,
         "rec_tds": 0
+      },
+      "4249087": {
+        "games": 14,
+        "fg": 32,
+        "fga": 35,
+        "xpt": 29,
+        "xpa": 29
       },
       "4428331": {
         "games": 12,
@@ -1513,6 +1436,13 @@
         "rec_yds": 112,
         "rec_tds": 0
       },
+      "4571557": {
+        "games": 14,
+        "fg": 29,
+        "fga": 35,
+        "xpt": 27,
+        "xpa": 28
+      },
       "4036378": {
         "games": 14,
         "rush_att": 22,
@@ -1530,16 +1460,6 @@
         "rec_tar": 11,
         "rec_rec": 8,
         "rec_yds": 57,
-        "rec_tds": 0
-      },
-      "5081397": {
-        "games": 9,
-        "rush_att": 45,
-        "rush_yds": 208,
-        "rush_tds": 1,
-        "rec_tar": 38,
-        "rec_rec": 28,
-        "rec_yds": 248,
         "rec_tds": 0
       },
       "4242335": {
@@ -1846,423 +1766,423 @@
     "week": 16,
     "teams": {
       "ARI": {
-        "WR": {
-          "rank": 26,
-          "stars": 1.6
+        "QB": {
+          "rank": 14,
+          "stars": 3.6
         },
         "RB": {
           "rank": 3,
           "stars": 4.7
         },
-        "K": {
+        "TE": {
           "rank": 2,
           "stars": 5.0
         },
-        "QB": {
-          "rank": 14,
-          "stars": 3.6
+        "K": {
+          "rank": 2,
+          "stars": 5.0
         },
         "DST": {
           "rank": 10,
           "stars": 4.1
         },
-        "TE": {
-          "rank": 2,
-          "stars": 5.0
+        "WR": {
+          "rank": 26,
+          "stars": 1.6
         }
       },
       "ATL": {
-        "WR": {
-          "rank": 24,
+        "QB": {
+          "rank": 27,
           "stars": 1.9
         },
         "RB": {
           "rank": 26,
           "stars": 2.1
         },
+        "TE": {
+          "rank": 21,
+          "stars": 2.4
+        },
         "K": {
           "rank": 8,
           "stars": 4.0
-        },
-        "QB": {
-          "rank": 27,
-          "stars": 1.9
         },
         "DST": {
           "rank": 6,
           "stars": 4.6
         },
-        "TE": {
-          "rank": 21,
-          "stars": 2.4
+        "WR": {
+          "rank": 24,
+          "stars": 1.9
         }
       },
       "BAL": {
-        "WR": {
-          "rank": 22,
+        "QB": {
+          "rank": 25,
           "stars": 2.2
         },
         "RB": {
           "rank": 15,
           "stars": 3.1
         },
+        "TE": {
+          "rank": 12,
+          "stars": 3.8
+        },
         "K": {
           "rank": 23,
           "stars": 2.4
-        },
-        "QB": {
-          "rank": 25,
-          "stars": 2.2
         },
         "DST": {
           "rank": 9,
           "stars": 4.3
         },
-        "TE": {
-          "rank": 12,
-          "stars": 3.8
+        "WR": {
+          "rank": 22,
+          "stars": 2.2
         }
       },
       "BUF": {
-        "WR": {
-          "rank": 21,
-          "stars": 2.4
+        "QB": {
+          "rank": 16,
+          "stars": 3.4
         },
         "RB": {
           "rank": 14,
           "stars": 3.1
         },
+        "TE": {
+          "rank": 11,
+          "stars": 3.9
+        },
         "K": {
           "rank": 15,
           "stars": 3.3
-        },
-        "QB": {
-          "rank": 16,
-          "stars": 3.4
         },
         "DST": {
           "rank": 25,
           "stars": 1.7
         },
-        "TE": {
-          "rank": 11,
-          "stars": 3.9
+        "WR": {
+          "rank": 21,
+          "stars": 2.4
         }
       },
       "CAR": {
-        "WR": {
-          "rank": 23,
-          "stars": 2.1
+        "QB": {
+          "rank": 31,
+          "stars": 1.0
         },
         "RB": {
           "rank": 20,
           "stars": 2.7
         },
+        "TE": {
+          "rank": 28,
+          "stars": 1.3
+        },
         "K": {
           "rank": 3,
           "stars": 4.5
-        },
-        "QB": {
-          "rank": 31,
-          "stars": 1.0
         },
         "DST": {
           "rank": 16,
           "stars": 2.9
         },
-        "TE": {
-          "rank": 28,
-          "stars": 1.3
+        "WR": {
+          "rank": 23,
+          "stars": 2.1
         }
       },
       "CHI": {
-        "WR": {
-          "rank": 15,
-          "stars": 3.3
+        "QB": {
+          "rank": 24,
+          "stars": 2.2
         },
         "RB": {
           "rank": 8,
           "stars": 4.2
         },
+        "TE": {
+          "rank": 29,
+          "stars": 1.1
+        },
         "K": {
           "rank": 31,
           "stars": 1.0
-        },
-        "QB": {
-          "rank": 24,
-          "stars": 2.2
         },
         "DST": {
           "rank": 22,
           "stars": 2.0
         },
-        "TE": {
-          "rank": 29,
-          "stars": 1.1
+        "WR": {
+          "rank": 15,
+          "stars": 3.3
         }
       },
       "CIN": {
-        "WR": {
-          "rank": 29,
-          "stars": 1.1
+        "QB": {
+          "rank": 17,
+          "stars": 3.4
         },
         "RB": {
           "rank": 9,
           "stars": 3.6
+        },
+        "TE": {
+          "rank": 7,
+          "stars": 4.6
         },
         "K": {
           "rank": 13,
           "stars": 3.7
         },
-        "QB": {
-          "rank": 17,
-          "stars": 3.4
-        },
         "DST": {
           "rank": 1,
           "stars": 5.0
         },
-        "TE": {
-          "rank": 7,
-          "stars": 4.6
+        "WR": {
+          "rank": 29,
+          "stars": 1.1
         }
       },
       "CLE": {
-        "WR": {
-          "rank": 16,
-          "stars": 3.2
+        "QB": {
+          "rank": 8,
+          "stars": 4.1
         },
         "RB": {
           "rank": 24,
           "stars": 2.2
         },
+        "TE": {
+          "rank": 6,
+          "stars": 4.7
+        },
         "K": {
           "rank": 9,
           "stars": 4.0
-        },
-        "QB": {
-          "rank": 8,
-          "stars": 4.1
         },
         "DST": {
           "rank": 11,
           "stars": 3.6
         },
-        "TE": {
-          "rank": 6,
-          "stars": 4.7
+        "WR": {
+          "rank": 16,
+          "stars": 3.2
         }
       },
       "DAL": {
-        "WR": {
-          "rank": 12,
-          "stars": 3.8
+        "QB": {
+          "rank": 23,
+          "stars": 2.3
         },
         "RB": {
+          "rank": 32,
+          "stars": 1.0
+        },
+        "TE": {
           "rank": 32,
           "stars": 1.0
         },
         "K": {
           "rank": 21,
           "stars": 2.6
-        },
-        "QB": {
-          "rank": 23,
-          "stars": 2.3
         },
         "DST": {
           "rank": 31,
           "stars": 1.0
         },
-        "TE": {
-          "rank": 32,
-          "stars": 1.0
+        "WR": {
+          "rank": 12,
+          "stars": 3.8
         }
       },
       "DEN": {
-        "WR": {
-          "rank": 13,
-          "stars": 3.6
+        "QB": {
+          "rank": 19,
+          "stars": 3.1
         },
         "RB": {
           "rank": 10,
           "stars": 3.4
         },
+        "TE": {
+          "rank": 26,
+          "stars": 1.6
+        },
         "K": {
           "rank": 20,
           "stars": 2.6
-        },
-        "QB": {
-          "rank": 19,
-          "stars": 3.1
         },
         "DST": {
           "rank": 28,
           "stars": 1.1
         },
-        "TE": {
-          "rank": 26,
-          "stars": 1.6
+        "WR": {
+          "rank": 13,
+          "stars": 3.6
         }
       },
       "DET": {
-        "WR": {
-          "rank": 11,
-          "stars": 3.9
+        "QB": {
+          "rank": 6,
+          "stars": 4.6
         },
         "RB": {
           "rank": 18,
           "stars": 3.0
+        },
+        "TE": {
+          "rank": 18,
+          "stars": 2.8
         },
         "K": {
           "rank": 26,
           "stars": 2.3
         },
-        "QB": {
-          "rank": 6,
-          "stars": 4.6
-        },
         "DST": {
           "rank": 12,
           "stars": 3.6
         },
-        "TE": {
-          "rank": 18,
-          "stars": 2.8
+        "WR": {
+          "rank": 11,
+          "stars": 3.9
         }
       },
       "GB": {
-        "WR": {
-          "rank": 10,
-          "stars": 4.1
+        "QB": {
+          "rank": 9,
+          "stars": 4.0
         },
         "RB": {
           "rank": 22,
           "stars": 2.4
         },
+        "TE": {
+          "rank": 19,
+          "stars": 2.7
+        },
         "K": {
           "rank": 28,
           "stars": 1.7
-        },
-        "QB": {
-          "rank": 9,
-          "stars": 4.0
         },
         "DST": {
           "rank": 21,
           "stars": 2.2
         },
-        "TE": {
-          "rank": 19,
-          "stars": 2.7
+        "WR": {
+          "rank": 10,
+          "stars": 4.1
         }
       },
       "HOU": {
-        "WR": {
-          "rank": 8,
+        "QB": {
+          "rank": 7,
           "stars": 4.4
         },
         "RB": {
           "rank": 13,
           "stars": 3.2
         },
+        "TE": {
+          "rank": 20,
+          "stars": 2.5
+        },
         "K": {
           "rank": 1,
           "stars": 5.0
-        },
-        "QB": {
-          "rank": 7,
-          "stars": 4.4
         },
         "DST": {
           "rank": 7,
           "stars": 4.5
         },
-        "TE": {
-          "rank": 20,
-          "stars": 2.5
+        "WR": {
+          "rank": 8,
+          "stars": 4.4
         }
       },
       "IND": {
-        "WR": {
-          "rank": 6,
+        "QB": {
+          "rank": 5,
           "stars": 4.7
         },
         "RB": {
           "rank": 21,
           "stars": 2.5
         },
+        "TE": {
+          "rank": 5,
+          "stars": 4.9
+        },
         "K": {
           "rank": 16,
           "stars": 3.2
-        },
-        "QB": {
-          "rank": 5,
-          "stars": 4.7
         },
         "DST": {
           "rank": 26,
           "stars": 1.4
         },
-        "TE": {
-          "rank": 5,
-          "stars": 4.9
+        "WR": {
+          "rank": 6,
+          "stars": 4.7
         }
       },
       "JAX": {
-        "WR": {
-          "rank": 3,
-          "stars": 5.0
+        "QB": {
+          "rank": 4,
+          "stars": 4.8
         },
         "RB": {
           "rank": 2,
           "stars": 5.0
         },
+        "TE": {
+          "rank": 22,
+          "stars": 2.2
+        },
         "K": {
           "rank": 7,
           "stars": 4.3
-        },
-        "QB": {
-          "rank": 4,
-          "stars": 4.8
         },
         "DST": {
           "rank": 27,
           "stars": 1.2
         },
-        "TE": {
-          "rank": 22,
-          "stars": 2.2
+        "WR": {
+          "rank": 3,
+          "stars": 5.0
         }
       },
       "KC": {
-        "WR": {
-          "rank": 7,
-          "stars": 4.6
+        "QB": {
+          "rank": 15,
+          "stars": 3.5
         },
         "RB": {
           "rank": 28,
           "stars": 1.2
         },
+        "TE": {
+          "rank": 17,
+          "stars": 3.0
+        },
         "K": {
           "rank": 19,
           "stars": 3.0
-        },
-        "QB": {
-          "rank": 15,
-          "stars": 3.5
         },
         "DST": {
           "rank": 29,
           "stars": 1.0
         },
-        "TE": {
-          "rank": 17,
-          "stars": 3.0
+        "WR": {
+          "rank": 7,
+          "stars": 4.6
         }
       },
       "LV": {
-        "WR": {
+        "QB": {
           "rank": 1,
           "stars": 5.0
         },
@@ -2270,285 +2190,285 @@
           "rank": 12,
           "stars": 3.4
         },
+        "TE": {
+          "rank": 16,
+          "stars": 3.2
+        },
         "K": {
           "rank": 5,
           "stars": 4.4
-        },
-        "QB": {
-          "rank": 1,
-          "stars": 5.0
         },
         "DST": {
           "rank": 20,
           "stars": 2.6
         },
-        "TE": {
-          "rank": 16,
-          "stars": 3.2
+        "WR": {
+          "rank": 1,
+          "stars": 5.0
         }
       },
       "LAC": {
-        "WR": {
-          "rank": 27,
-          "stars": 1.4
+        "QB": {
+          "rank": 21,
+          "stars": 3.1
         },
         "RB": {
           "rank": 4,
           "stars": 4.6
         },
+        "TE": {
+          "rank": 9,
+          "stars": 4.2
+        },
         "K": {
           "rank": 4,
           "stars": 4.4
-        },
-        "QB": {
-          "rank": 21,
-          "stars": 3.1
         },
         "DST": {
           "rank": 5,
           "stars": 4.7
         },
-        "TE": {
-          "rank": 9,
-          "stars": 4.2
+        "WR": {
+          "rank": 27,
+          "stars": 1.4
         }
       },
       "LAR": {
-        "WR": {
-          "rank": 30,
+        "QB": {
+          "rank": 29,
           "stars": 1.0
         },
         "RB": {
           "rank": 29,
           "stars": 1.1
+        },
+        "TE": {
+          "rank": 31,
+          "stars": 1.0
         },
         "K": {
           "rank": 30,
           "stars": 1.5
         },
-        "QB": {
-          "rank": 29,
-          "stars": 1.0
-        },
         "DST": {
           "rank": 14,
           "stars": 3.0
         },
-        "TE": {
-          "rank": 31,
+        "WR": {
+          "rank": 30,
           "stars": 1.0
         }
       },
       "MIA": {
-        "WR": {
-          "rank": 5,
-          "stars": 4.9
+        "QB": {
+          "rank": 18,
+          "stars": 3.3
         },
         "RB": {
           "rank": 6,
           "stars": 4.4
         },
+        "TE": {
+          "rank": 14,
+          "stars": 3.5
+        },
         "K": {
           "rank": 10,
           "stars": 4.0
-        },
-        "QB": {
-          "rank": 18,
-          "stars": 3.3
         },
         "DST": {
           "rank": 2,
           "stars": 5.0
         },
-        "TE": {
-          "rank": 14,
-          "stars": 3.5
+        "WR": {
+          "rank": 5,
+          "stars": 4.9
         }
       },
       "MIN": {
-        "WR": {
-          "rank": 19,
-          "stars": 2.7
+        "QB": {
+          "rank": 11,
+          "stars": 3.9
         },
         "RB": {
           "rank": 25,
           "stars": 2.1
         },
+        "TE": {
+          "rank": 8,
+          "stars": 4.4
+        },
         "K": {
           "rank": 17,
           "stars": 3.1
-        },
-        "QB": {
-          "rank": 11,
-          "stars": 3.9
         },
         "DST": {
           "rank": 19,
           "stars": 2.6
         },
-        "TE": {
-          "rank": 8,
-          "stars": 4.4
+        "WR": {
+          "rank": 19,
+          "stars": 2.7
         }
       },
       "NE": {
-        "WR": {
-          "rank": 14,
-          "stars": 3.5
+        "QB": {
+          "rank": 13,
+          "stars": 3.7
         },
         "RB": {
           "rank": 16,
           "stars": 3.1
         },
+        "TE": {
+          "rank": 13,
+          "stars": 3.6
+        },
         "K": {
           "rank": 27,
           "stars": 1.8
-        },
-        "QB": {
-          "rank": 13,
-          "stars": 3.7
         },
         "DST": {
           "rank": 15,
           "stars": 3.0
         },
-        "TE": {
-          "rank": 13,
-          "stars": 3.6
+        "WR": {
+          "rank": 14,
+          "stars": 3.5
         }
       },
       "NO": {
-        "WR": {
-          "rank": 20,
-          "stars": 2.5
+        "QB": {
+          "rank": 10,
+          "stars": 4.0
         },
         "RB": {
           "rank": 11,
           "stars": 3.4
         },
+        "TE": {
+          "rank": 1,
+          "stars": 5.0
+        },
         "K": {
           "rank": 11,
           "stars": 3.8
-        },
-        "QB": {
-          "rank": 10,
-          "stars": 4.0
         },
         "DST": {
           "rank": 3,
           "stars": 4.9
         },
-        "TE": {
-          "rank": 1,
-          "stars": 5.0
+        "WR": {
+          "rank": 20,
+          "stars": 2.5
         }
       },
       "NYG": {
-        "WR": {
-          "rank": 4,
+        "QB": {
+          "rank": 3,
           "stars": 5.0
         },
         "RB": {
           "rank": 23,
           "stars": 2.4
         },
+        "TE": {
+          "rank": 4,
+          "stars": 5.0
+        },
         "K": {
           "rank": 32,
           "stars": 1.0
-        },
-        "QB": {
-          "rank": 3,
-          "stars": 5.0
         },
         "DST": {
           "rank": 32,
           "stars": 1.0
         },
-        "TE": {
+        "WR": {
           "rank": 4,
           "stars": 5.0
         }
       },
       "NYJ": {
-        "WR": {
-          "rank": 17,
-          "stars": 3.0
+        "QB": {
+          "rank": 22,
+          "stars": 2.3
         },
         "RB": {
           "rank": 19,
           "stars": 2.9
         },
+        "TE": {
+          "rank": 24,
+          "stars": 1.9
+        },
         "K": {
           "rank": 22,
           "stars": 2.5
-        },
-        "QB": {
-          "rank": 22,
-          "stars": 2.3
         },
         "DST": {
           "rank": 13,
           "stars": 3.3
         },
-        "TE": {
-          "rank": 24,
-          "stars": 1.9
+        "WR": {
+          "rank": 17,
+          "stars": 3.0
         }
       },
       "PHI": {
-        "WR": {
-          "rank": 18,
-          "stars": 2.8
+        "QB": {
+          "rank": 26,
+          "stars": 1.9
         },
         "RB": {
           "rank": 17,
           "stars": 3.0
         },
+        "TE": {
+          "rank": 27,
+          "stars": 1.4
+        },
         "K": {
           "rank": 12,
           "stars": 3.7
-        },
-        "QB": {
-          "rank": 26,
-          "stars": 1.9
         },
         "DST": {
           "rank": 24,
           "stars": 1.8
         },
-        "TE": {
-          "rank": 27,
-          "stars": 1.4
+        "WR": {
+          "rank": 18,
+          "stars": 2.8
         }
       },
       "PIT": {
-        "WR": {
-          "rank": 25,
-          "stars": 1.8
+        "QB": {
+          "rank": 12,
+          "stars": 3.9
         },
         "RB": {
           "rank": 1,
           "stars": 5.0
         },
+        "TE": {
+          "rank": 10,
+          "stars": 4.1
+        },
         "K": {
           "rank": 18,
           "stars": 3.0
-        },
-        "QB": {
-          "rank": 12,
-          "stars": 3.9
         },
         "DST": {
           "rank": 23,
           "stars": 1.9
         },
-        "TE": {
-          "rank": 10,
-          "stars": 4.1
+        "WR": {
+          "rank": 25,
+          "stars": 1.8
         }
       },
       "SF": {
-        "WR": {
+        "QB": {
           "rank": 32,
           "stars": 1.0
         },
@@ -2556,29 +2476,33 @@
           "rank": 27,
           "stars": 1.4
         },
+        "TE": {
+          "rank": 23,
+          "stars": 2.1
+        },
         "K": {
           "rank": 14,
           "stars": 3.6
-        },
-        "QB": {
-          "rank": 32,
-          "stars": 1.0
         },
         "DST": {
           "rank": 30,
           "stars": 1.0
         },
-        "TE": {
-          "rank": 23,
-          "stars": 2.1
+        "WR": {
+          "rank": 32,
+          "stars": 1.0
         }
       },
       "SEA": {
-        "WR": {
+        "QB": {
           "rank": 28,
-          "stars": 1.3
+          "stars": 1.4
         },
         "RB": {
+          "rank": 30,
+          "stars": 1.0
+        },
+        "TE": {
           "rank": 30,
           "stars": 1.0
         },
@@ -2586,47 +2510,43 @@
           "rank": 6,
           "stars": 4.3
         },
-        "QB": {
-          "rank": 28,
-          "stars": 1.4
-        },
         "DST": {
           "rank": 17,
           "stars": 2.7
         },
-        "TE": {
-          "rank": 30,
-          "stars": 1.0
+        "WR": {
+          "rank": 28,
+          "stars": 1.3
         }
       },
       "TB": {
-        "WR": {
-          "rank": 9,
-          "stars": 4.2
+        "QB": {
+          "rank": 20,
+          "stars": 3.1
         },
         "RB": {
           "rank": 5,
           "stars": 4.4
         },
+        "TE": {
+          "rank": 15,
+          "stars": 3.3
+        },
         "K": {
           "rank": 25,
           "stars": 2.3
-        },
-        "QB": {
-          "rank": 20,
-          "stars": 3.1
         },
         "DST": {
           "rank": 4,
           "stars": 4.8
         },
-        "TE": {
-          "rank": 15,
-          "stars": 3.3
+        "WR": {
+          "rank": 9,
+          "stars": 4.2
         }
       },
       "TEN": {
-        "WR": {
+        "QB": {
           "rank": 2,
           "stars": 5.0
         },
@@ -2634,47 +2554,47 @@
           "rank": 7,
           "stars": 4.3
         },
+        "TE": {
+          "rank": 3,
+          "stars": 5.0
+        },
         "K": {
           "rank": 24,
           "stars": 2.4
-        },
-        "QB": {
-          "rank": 2,
-          "stars": 5.0
         },
         "DST": {
           "rank": 18,
           "stars": 2.7
         },
-        "TE": {
-          "rank": 3,
+        "WR": {
+          "rank": 2,
           "stars": 5.0
         }
       },
       "WSH": {
-        "WR": {
-          "rank": 31,
+        "QB": {
+          "rank": 30,
           "stars": 1.0
         },
         "RB": {
           "rank": 31,
           "stars": 1.0
         },
+        "TE": {
+          "rank": 25,
+          "stars": 1.8
+        },
         "K": {
           "rank": 29,
           "stars": 1.7
-        },
-        "QB": {
-          "rank": 30,
-          "stars": 1.0
         },
         "DST": {
           "rank": 8,
           "stars": 4.5
         },
-        "TE": {
-          "rank": 25,
-          "stars": 1.8
+        "WR": {
+          "rank": 31,
+          "stars": 1.0
         }
       }
     }
