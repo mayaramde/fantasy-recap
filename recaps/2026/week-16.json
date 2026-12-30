@@ -1,0 +1,90 @@
+{
+  "season": 2026,
+  "week": 16,
+  "status": "draft",
+  "headline": "Maya dropped the Browns defense on Christmas Eve to make room for Houston's. Kyra picked up the Browns, and they scored 17 for her in the championship. Houston, we still have a problem.",
+  "dek": "Halfway through the championship, Kyra's lead over Amie is one Browns defense and some change.",
+  "matchups": {
+    "2-6": "Amie owns three perfect lineups this season, the most in the league. Her fourth will have to wait: 27.74 points sat on her bench. The perfect lineup is cordially invited to Week 17.",
+    "1-5": "George Pickens once beat Marlee from her own bench. This week he scored 31.3, the most of any player in the league, for her this time. Keep your enemies in your lineup.",
+    "7-8": "Cambri has left more points on her bench than anyone in the league three times in four weeks. Twice she won anyway, which made it look like a strategy. This time she trails Samantha with a week to play, and the strategy is under review.",
+    "3-4": "Maddie went with Dak Prescott at quarterback this week, and he outscored Bryce Young on her bench. Tara plays Week 17 without Saquon Barkley, who is out for the rest of the season."
+  },
+  "game_balls": [
+    {
+      "manager": "Kyra",
+      "title": "The gut makes the final",
+      "text": "All season Kyra's gut has been choosing between Joe Burrow and Matthew Stafford. In the championship it picked Burrow, and Stafford spent the day proving it right. The gut has asked to be engraved on the trophy.",
+      "stat": "+17.84 at QB",
+      "emoji": "🔮",
+      "player": "Joe Burrow"
+    },
+    {
+      "manager": "Samantha",
+      "title": "Hardest-working new associate",
+      "text": "Sean Tucker has been at Samantha's firm for one week and carried the ball 30 times. Ja'Marr Chase and Breece Hall would like it noted that they supervised.",
+      "stat": "30 carries, 21.9 pts",
+      "emoji": "💼",
+      "player": "Sean Tucker"
+    }
+  ],
+  "flags": [
+    {
+      "manager": "Amie",
+      "title": "The birthday present, returned",
+      "text": "Last week Amie started her own birthday present at quarterback. This week Caleb Williams scored 7.4, with Patrick Mahomes scoring 13.84 on her bench. Store credit only.",
+      "stat": "−6.44 at QB",
+      "emoji": "🧾",
+      "player": "Caleb Williams"
+    },
+    {
+      "manager": "Cambri",
+      "title": "Derrick Henry, double agent",
+      "text": "On Christmas Eve, Cambri moved Derrick Henry into her flex, the wild-card spot. He scored 0.4 for her, and his late fumble went back for a touchdown, 6 points for the Browns defense in Kyra's lineup. Wrong stocking.",
+      "stat": "0.4 pts at FLEX",
+      "emoji": "🕵️",
+      "player": "Derrick Henry"
+    }
+  ],
+  "tough_breaks": [
+    {
+      "manager": "Tara",
+      "title": "Saquon Barkley, done for the season",
+      "text": "Saquon Barkley went on injured reserve after a series of stingers and will finish the season there. Reports say he should be fully healthy for next season, and we're glad to hear it.",
+      "stat": "Out for the season",
+      "player": "Saquon Barkley"
+    },
+    {
+      "manager": "Amie",
+      "title": "CeeDee Lamb, concussion",
+      "text": "CeeDee Lamb suffered a concussion on a diving catch attempt late in the fourth quarter and will need to clear the protocol to play in Week 17. Get well soon, CeeDee.",
+      "stat": "Concussion, late 4th Q",
+      "player": "CeeDee Lamb"
+    },
+    {
+      "manager": "Maya",
+      "title": "Bijan Robinson, knee",
+      "text": "Bijan Robinson was ruled out on Christmas Day with a knee injury, and with no other running back available on Maya's bench, his zero stayed in her lineup. His coach calls him day-to-day.",
+      "stat": "0 pts at RB",
+      "player": "Bijan Robinson"
+    }
+  ],
+  "glossary": [
+    {
+      "term": "Drop",
+      "definition": "Releasing a player from your roster to make room for someone new, after which anyone in the league can claim them, which is how the Browns defense went from Maya to Kyra this week."
+    },
+    {
+      "term": "Carry",
+      "definition": "One running play where a player takes the handoff and runs with it, and Sean Tucker had 30 of them this week."
+    },
+    {
+      "term": "Ruled out",
+      "definition": "When an NFL team announces before kickoff that a player won't play, so he scores zero if he stays in your lineup."
+    },
+    {
+      "term": "Defensive touchdown",
+      "definition": "When a defense returns a fumble or interception to the end zone, worth 6 points to that D/ST in this league, like the Browns scoring off Derrick Henry's fumble this week."
+    }
+  ]
+}
