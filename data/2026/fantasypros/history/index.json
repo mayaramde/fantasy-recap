@@ -436,6 +436,20 @@
           "coach_cards": 30
         }
       }
+    },
+    {
+      "date": "2026-12-30",
+      "file": "2026-12-30.json",
+      "generated_at": "2026-12-30T14:00:01Z",
+      "fantasypros_reached": true,
+      "weeks": {
+        "17": {
+          "advice_cards": 2,
+          "roster_ideas": 5,
+          "trades": 0,
+          "coach_cards": 31
+        }
+      }
     }
   ]
 }
