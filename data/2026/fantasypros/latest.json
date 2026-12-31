@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-30T14:00:01Z",
+  "generated_at": "2026-12-31T13:59:50Z",
   "league_key": "nfl~884a4682-063e-47e5-acf1-14ae4bbc8db6",
   "trade_finder_disclosure_shown": false,
   "fantasypros": {
     "reached": true,
-    "checked_at": "2026-12-30T13:55:56Z"
+    "checked_at": "2026-12-31T13:55:56Z"
   },
   "weeks": {
     "17": {
@@ -13,9 +13,9 @@
           "advice_cards": [],
           "roster_ideas": [],
           "coach_cards": {
-            "matchup:5:4430807:QUESTIONABLE": {
+            "matchup:5:4430807:ACTIVE": {
               "title": "Next up: Maya, round two",
-              "text": "Keep your lineup as it is, because you carry a lead over Maya into Week 17 and both weeks count. Bijan Robinson is Maya's biggest projection, and ESPN lists him questionable. Maya has a few spots to sort out by kickoff. You have snacks to sort out."
+              "text": "Leave your lineup alone, because every spot is set and you're bringing a lead over from Week 16. Keep an eye on Bijan Robinson, who FantasyPros says is back at practice. He's missed one game all season, and he's on track to be back just in time for yours."
             },
             "news:3915416:QUESTIONABLE:bench:open": {
               "title": "Good news on DJ Moore",
@@ -42,19 +42,19 @@
               "kind": "waiver",
               "level": "watch",
               "title": "Give Evan McPherson a look at kicker",
-              "stat": "K3 vs K10 this week",
+              "stat": "K3 vs K12 this week",
               "pos": "K",
-              "text": "Claim Evan McPherson before Thursday night if you want a kicker upgrade for the final. FantasyPros ranks him third this week and Jason Sanders tenth, and nobody in the league owns McPherson, per its ownership numbers. It would be very funny to win a title by a foot."
+              "text": "Claim Evan McPherson before Thursday night's kickoff if you want a kicker upgrade for the final. FantasyPros ranks him third this week and Jason Sanders twelfth, and nobody in the league owns McPherson, per its ownership numbers. It would be very funny to win a title by a foot."
             }
           ],
           "coach_cards": {
-            "matchup:6:4429795:QUESTIONABLE": {
+            "matchup:6:4429795:ACTIVE": {
               "title": "Next up: Kyra, for the title",
-              "text": "Set the strongest lineup you have, because Kyra brings a lead from Week 16 and the two weeks are added together. Jahmyr Gibbs is Kyra's biggest projection, and ESPN lists him questionable, so look again before Sunday. You're close enough to the trophy to start measuring the shelf."
+              "text": "Settle your CeeDee Lamb backup first, because you're chasing Kyra's Week 16 lead and both weeks count toward the title. Jahmyr Gibbs is Kyra's biggest projection, and FantasyPros says he's off the injury report. The gap is smaller than one good Gibbs game, which is encouraging until you remember who has Gibbs."
             },
             "watch:4241389:QUESTIONABLE:4701936:ACTIVE": {
-              "title": "Have Matthew Golden ready for CeeDee Lamb",
-              "text": "Keep Matthew Golden ready to step in, because FantasyPros says CeeDee Lamb has to clear the concussion protocol before he can play in Week 17, and we hope he's feeling better soon."
+              "title": "Plan on Matthew Golden for CeeDee Lamb",
+              "text": "Have Matthew Golden ready to start, because FantasyPros says CeeDee Lamb was listed as missing Wednesday's practice with a concussion and his Week 17 status is very much in danger, and we hope he's feeling better soon."
             },
             "news:4608686:OUT:bench:open": {
               "title": "Plan the final without Kyle Monangai",
@@ -94,8 +94,8 @@
               "kind": "consensus",
               "level": "now",
               "title": "Parker Washington fits your flex",
-              "stat": "12.5 vs 10.2 projected",
-              "text": "Start Parker Washington at flex, and move Saquon Barkley into the injured reserve slot Washington is using. Washington is healthy, so he can come out. FantasyPros projects him ahead of Deebo Samuel Sr. this week, and he plays Saturday. A healthy receiver is hiding in the one spot nobody checks."
+              "stat": "Flex rank 25 vs 89",
+              "text": "Start Parker Washington at flex, and move Saquon Barkley into the injured reserve slot Washington is using. FantasyPros ranks Washington twenty-fifth among flex options this week and Quinshon Judkins eighty-ninth. Washington plays Saturday, so make the move before then. A healthy receiver is hiding in the one spot nobody checks."
             }
           ],
           "roster_ideas": [],
@@ -106,11 +106,19 @@
             },
             "out:3929630:FLEX:INJURY_RESERVE:3126486:QUESTIONABLE": {
               "title": "Take Saquon Barkley out of your flex",
-              "text": "Fill your flex, the wild-card spot, with Deebo Samuel Sr. if he's cleared or another healthy player if he isn't, because Saquon Barkley is finishing the season on injured reserve, per FantasyPros, and we're wishing him a smooth recovery."
+              "text": "Fill your flex, the wild-card spot, with Parker Washington or Quinshon Judkins, because FantasyPros has Saquon Barkley finishing the season on injured reserve and Deebo Samuel Sr. unlikely to play, and we're wishing them both a smooth recovery."
             },
             "swap:4426348:QB:4361741:ACTIVE": {
               "title": "Go back to Brock Purdy",
               "text": "Start Brock Purdy over Jayden Daniels, and do it before Saturday, when Daniels plays. ESPN gives Purdy a much bigger projection, and FantasyPros calls his matchup a more favorable one after a rough game Sunday. He's been auditioning from your bench since November. Give him the part."
+            },
+            "watch:4569173:QUESTIONABLE:4685702:ACTIVE": {
+              "title": "Have a late backup for Rhamondre Stevenson",
+              "text": "Keep Rhamondre Stevenson in for now. FantasyPros has him limited at Wednesday's practice with a knee injury, and he doesn't play until Sunday night. Quinshon Judkins plays earlier that day, so Woody Marks on Monday night is your late safety net. Keep your phone charged and your plans vague."
+            },
+            "watch:4361307:QUESTIONABLE:none:none": {
+              "title": "Check on Trey McBride before Sunday's game",
+              "text": "Start Trey McBride if he's active, and check before his kickoff Sunday. FantasyPros has him limited at Wednesday's practice with a knee injury. Nobody else on your roster plays tight end, so a backup would have to come off waivers. Your depth chart there is one man and a lot of faith."
             },
             "back:4685702:bench": {
               "title": "Quinshon Judkins is a backup plan",
@@ -136,14 +144,6 @@
             {
               "kind": "waiver",
               "level": "watch",
-              "title": "Add Braelon Allen as Bijan cover",
-              "stat": "RB20 this week",
-              "pos": "RB",
-              "text": "Add Braelon Allen in case Bijan Robinson sits. FantasyPros ranks Allen twentieth at running back this week, and nobody in the league owns him, per its ownership numbers. Your other two healthy running backs share the Broncos backfield. Your depth chart is a carpool."
-            },
-            {
-              "kind": "waiver",
-              "level": "watch",
               "title": "Swap the Texans defense for the Bills",
               "stat": "DST3 vs DST18 this week",
               "pos": "DST",
@@ -159,21 +159,21 @@
               "title": "Start RJ Harvey for Bucky Irving",
               "text": "Move RJ Harvey into flex, the wild-card spot, because ESPN lists Bucky Irving as out for Week 17, and we're wishing him well."
             },
-            "watch:4430807:QUESTIONABLE:none:none": {
-              "title": "Watch for Bijan Robinson news",
-              "text": "Leave Bijan Robinson in for now. FantasyPros says he's day to day, with a better update expected Wednesday. If he sits, put RJ Harvey at running back and Nico Collins in the flex. It's musical chairs, and you own most of the chairs."
+            "watch:4241478:QUESTIONABLE:4685278:ACTIVE": {
+              "title": "Have Nico Collins ready for DeVonta Smith",
+              "text": "Start DeVonta Smith only if he's cleared, because FantasyPros says he missed Wednesday's practice with a calf injury. Luther Burden III is already needed for Mike Evans, so Nico Collins is next in line, and he plays Monday, so he can wait for the news. You're carrying eight receivers. This is the weekend you were hoarding for."
             },
             "watch:16737:QUESTIONABLE:4685278:ACTIVE": {
-              "title": "Keep Luther Burden III ready",
-              "text": "Start Mike Evans only if he's cleared, because an Achilles injury kept him out of Week 16, per FantasyPros. Luther Burden III is your best swap. They kick off at the same time Sunday, so make the call before then. You've spent all season choosing between Evans and somebody. One more for the road."
+              "title": "Plan on Luther Burden III for Mike Evans",
+              "text": "Put Luther Burden III in for Mike Evans, because FantasyPros says Evans is unlikely to play Sunday with an Achilles injury, and we hope he heals up quickly."
             },
             "back:4360310:starting": {
               "title": "Trevor Lawrence or C.J. Stroud, by Saturday",
               "text": "Keep Trevor Lawrence in at quarterback. FantasyPros has him comfortably ahead of C.J. Stroud this week, and ESPN calls it nearly a tie. Lawrence plays Saturday and Stroud plays Monday, so there's no waiting to see. Commit now and second-guess all weekend, like a professional."
             },
-            "back:4241478:starting": {
-              "title": "DeVonta Smith stays in",
-              "text": "Keep DeVonta Smith in at receiver. He's off the injury report and plays the 49ers on Sunday. In Week 12 he had a huge game from your bench, so the new strategy is simply not doing that."
+            "back:4430807:starting": {
+              "title": "Bijan Robinson is trending your way",
+              "text": "Keep Bijan Robinson in. FantasyPros says he was back at practice Wednesday after a knee injury cost him Week 16, and ESPN has him off the injury report. You have a flex and two receivers to worry about this week. He's excused from the list."
             }
           },
           "summary": {
@@ -187,15 +187,11 @@
           "coach_cards": {
             "matchup:2:4430878:ACTIVE": {
               "title": "Next up: Amie, the second half",
-              "text": "Check Jahmyr Gibbs's status, then relax a little, because you lead Amie and both weeks count toward the title. Jaxon Smith-Njigba is Amie's biggest projection. He's the reason it's only a little."
+              "text": "Make the Drake London call and leave the rest alone, because you lead Amie and both weeks count toward the title. FantasyPros says Jahmyr Gibbs is off the injury report, so it's your biggest projection against Amie's, Jaxon Smith-Njigba. One of those two is going to be insufferable by Sunday night."
             },
             "swap:15818:WR:4426502:QUESTIONABLE": {
               "title": "Start Drake London if he's cleared",
-              "text": "Move Drake London in for Keenan Allen only if he clears the concussion protocol. FantasyPros says he's day to day, with a better update expected Wednesday, and ESPN has him well ahead of Allen. Allen led the 49ers in receiving on Sunday, so even your fallback comes with references."
-            },
-            "watch:4429795:QUESTIONABLE:4685382:ACTIVE": {
-              "title": "Keep Jahmyr Gibbs in, and keep watching",
-              "text": "Keep Jahmyr Gibbs in. FantasyPros says he has a hip contusion, meaning a bruise, and doesn't seem in danger of missing time, but follow the practice reports. He plays late Sunday afternoon, and Omarion Hampton, your best swap, plays Saturday night. The backup plan leaves before the news arrives. Very considerate scheduling."
+              "text": "Move Drake London in for Keenan Allen if he clears the concussion protocol. FantasyPros says he's trending toward playing after a limited practice Wednesday. London kicks off before Allen on Sunday, so if he's ruled out you can still go back to Allen. The schedule did you a favor. Accept it graciously."
             },
             "back:3915511:starting": {
               "title": "Set Joe Burrow by Thursday",
@@ -228,10 +224,6 @@
               "title": "Stefon Diggs can stay right there",
               "text": "Leave Stefon Diggs on the bench. FantasyPros has him missing Tuesday's practice with an illness, and Washington plays Saturday, so there isn't much time to wait and see. He has spent most of the season in that seat. The cushion has his initials on it."
             },
-            "back:4711533:bench": {
-              "title": "Ollie Gordon II goes back to backup",
-              "text": "Keep Ollie Gordon II on the bench for Week 17, because ESPN now has Sean Tucker well ahead of him. FantasyPros says Gordon led Miami's backfield Sunday and scored, so he's a strong backup. Gordon aced his Sunday, but Tucker had a hundred-yard game and wrecked the curve."
-            },
             "back:4682745:bench": {
               "title": "No rush on Jaylen Wright",
               "text": "Nothing to do for Week 17. ESPN has Jaylen Wright off the injury report, and Ollie Gordon II and Breece Hall are both ahead of him on your bench. He's holding a ticket at the deli counter, and they're not on his number yet."
@@ -248,8 +240,8 @@
               "kind": "consensus",
               "level": "now",
               "title": "Jameson Williams is the healthy flex pick",
-              "stat": "Flex rank 39 vs 70",
-              "text": "Start Jameson Williams if you'd rather not wait on Zach Charbonnet. FantasyPros ranks Williams thirty-ninth among flex options this week and Derrick Henry seventieth. Williams had 94 receiving yards Monday night, per FantasyPros, and Henry had 24 rushing yards on 17 carries Sunday. Traffic was heavy."
+              "stat": "Flex rank 41 vs 69",
+              "text": "Start Jameson Williams if you'd rather not wait on Zach Charbonnet. FantasyPros ranks Williams forty-first among flex options this week and Derrick Henry sixty-ninth. Williams had 94 receiving yards Monday night, per FantasyPros, and Henry had 24 rushing yards on 17 carries Sunday. Traffic was heavy."
             }
           ],
           "roster_ideas": [],
@@ -365,6 +357,10 @@
       }
     },
     "3": {
+      "lineup:C:4242335:w12": {
+        "title": "Jonathan Taylor deserved that start",
+        "text": "Compare your running backs before every kickoff. Your biggest miss was Week 12, when Chase Brown got a running back spot and Jonathan Taylor had a monster day on your bench, where points don't count. You won that week anyway, which is exactly how bad habits get started."
+      },
       "pos:now:RB1:WR5": {
         "title": "Running back leads, receiver is next up",
         "text": "Look at receiver if you're making a move, since your starters there rank fifth in the league over the last three weeks. Your starters at running back rank first. Fifth is a very glamorous weak spot. Several people here would like to borrow it."
@@ -1575,14 +1571,6 @@
     "week": 17,
     "teams": {
       "ARI": {
-        "DST": {
-          "rank": 19,
-          "stars": 2.7
-        },
-        "K": {
-          "rank": 25,
-          "stars": 2.2
-        },
         "QB": {
           "rank": 4,
           "stars": 4.7
@@ -1591,24 +1579,24 @@
           "rank": 7,
           "stars": 4.3
         },
+        "WR": {
+          "rank": 4,
+          "stars": 5.0
+        },
         "TE": {
           "rank": 2,
           "stars": 5.0
         },
-        "WR": {
-          "rank": 4,
-          "stars": 5.0
+        "K": {
+          "rank": 25,
+          "stars": 2.2
+        },
+        "DST": {
+          "rank": 19,
+          "stars": 2.7
         }
       },
       "ATL": {
-        "DST": {
-          "rank": 11,
-          "stars": 3.8
-        },
-        "K": {
-          "rank": 1,
-          "stars": 5.0
-        },
         "QB": {
           "rank": 18,
           "stars": 3.1
@@ -1617,24 +1605,24 @@
           "rank": 1,
           "stars": 5.0
         },
+        "WR": {
+          "rank": 26,
+          "stars": 1.6
+        },
         "TE": {
           "rank": 5,
           "stars": 4.9
         },
-        "WR": {
-          "rank": 26,
-          "stars": 1.6
+        "K": {
+          "rank": 1,
+          "stars": 5.0
+        },
+        "DST": {
+          "rank": 11,
+          "stars": 3.8
         }
       },
       "BAL": {
-        "DST": {
-          "rank": 30,
-          "stars": 1.0
-        },
-        "K": {
-          "rank": 16,
-          "stars": 3.0
-        },
         "QB": {
           "rank": 2,
           "stars": 4.9
@@ -1643,24 +1631,24 @@
           "rank": 21,
           "stars": 2.4
         },
+        "WR": {
+          "rank": 7,
+          "stars": 4.6
+        },
         "TE": {
           "rank": 1,
           "stars": 5.0
         },
-        "WR": {
-          "rank": 7,
-          "stars": 4.6
+        "K": {
+          "rank": 16,
+          "stars": 3.0
+        },
+        "DST": {
+          "rank": 30,
+          "stars": 1.0
         }
       },
       "BUF": {
-        "DST": {
-          "rank": 5,
-          "stars": 4.7
-        },
-        "K": {
-          "rank": 5,
-          "stars": 4.3
-        },
         "QB": {
           "rank": 16,
           "stars": 3.2
@@ -1669,24 +1657,24 @@
           "rank": 6,
           "stars": 4.3
         },
+        "WR": {
+          "rank": 22,
+          "stars": 2.2
+        },
         "TE": {
           "rank": 8,
           "stars": 4.4
         },
-        "WR": {
-          "rank": 22,
-          "stars": 2.2
+        "K": {
+          "rank": 5,
+          "stars": 4.3
+        },
+        "DST": {
+          "rank": 5,
+          "stars": 4.7
         }
       },
       "CAR": {
-        "DST": {
-          "rank": 17,
-          "stars": 2.7
-        },
-        "K": {
-          "rank": 28,
-          "stars": 1.7
-        },
         "QB": {
           "rank": 30,
           "stars": 1.0
@@ -1695,24 +1683,24 @@
           "rank": 29,
           "stars": 1.2
         },
+        "WR": {
+          "rank": 31,
+          "stars": 1.0
+        },
         "TE": {
           "rank": 30,
           "stars": 1.0
         },
-        "WR": {
-          "rank": 31,
-          "stars": 1.0
+        "K": {
+          "rank": 28,
+          "stars": 1.7
+        },
+        "DST": {
+          "rank": 17,
+          "stars": 2.7
         }
       },
       "CHI": {
-        "DST": {
-          "rank": 32,
-          "stars": 1.0
-        },
-        "K": {
-          "rank": 31,
-          "stars": 1.0
-        },
         "QB": {
           "rank": 1,
           "stars": 5.0
@@ -1721,24 +1709,24 @@
           "rank": 23,
           "stars": 2.2
         },
+        "WR": {
+          "rank": 6,
+          "stars": 4.7
+        },
         "TE": {
           "rank": 4,
           "stars": 5.0
         },
-        "WR": {
-          "rank": 6,
-          "stars": 4.7
+        "K": {
+          "rank": 31,
+          "stars": 1.0
+        },
+        "DST": {
+          "rank": 32,
+          "stars": 1.0
         }
       },
       "CIN": {
-        "DST": {
-          "rank": 10,
-          "stars": 4.0
-        },
-        "K": {
-          "rank": 8,
-          "stars": 4.1
-        },
         "QB": {
           "rank": 9,
           "stars": 4.0
@@ -1747,24 +1735,24 @@
           "rank": 24,
           "stars": 2.1
         },
+        "WR": {
+          "rank": 14,
+          "stars": 3.5
+        },
         "TE": {
           "rank": 7,
           "stars": 4.6
         },
-        "WR": {
-          "rank": 14,
-          "stars": 3.5
+        "K": {
+          "rank": 8,
+          "stars": 4.1
+        },
+        "DST": {
+          "rank": 10,
+          "stars": 4.0
         }
       },
       "CLE": {
-        "DST": {
-          "rank": 2,
-          "stars": 5.0
-        },
-        "K": {
-          "rank": 12,
-          "stars": 3.9
-        },
         "QB": {
           "rank": 13,
           "stars": 3.5
@@ -1773,24 +1761,24 @@
           "rank": 10,
           "stars": 4.0
         },
+        "WR": {
+          "rank": 28,
+          "stars": 1.3
+        },
         "TE": {
           "rank": 6,
           "stars": 4.7
         },
-        "WR": {
-          "rank": 28,
-          "stars": 1.3
+        "K": {
+          "rank": 12,
+          "stars": 3.9
+        },
+        "DST": {
+          "rank": 2,
+          "stars": 5.0
         }
       },
       "DAL": {
-        "DST": {
-          "rank": 13,
-          "stars": 3.5
-        },
-        "K": {
-          "rank": 26,
-          "stars": 2.0
-        },
         "QB": {
           "rank": 6,
           "stars": 4.4
@@ -1799,24 +1787,24 @@
           "rank": 17,
           "stars": 2.9
         },
+        "WR": {
+          "rank": 12,
+          "stars": 3.8
+        },
         "TE": {
           "rank": 21,
           "stars": 2.4
         },
-        "WR": {
-          "rank": 12,
-          "stars": 3.8
+        "K": {
+          "rank": 26,
+          "stars": 2.0
+        },
+        "DST": {
+          "rank": 13,
+          "stars": 3.5
         }
       },
       "DEN": {
-        "DST": {
-          "rank": 12,
-          "stars": 3.8
-        },
-        "K": {
-          "rank": 22,
-          "stars": 2.7
-        },
         "QB": {
           "rank": 22,
           "stars": 2.7
@@ -1825,24 +1813,24 @@
           "rank": 14,
           "stars": 3.2
         },
+        "WR": {
+          "rank": 15,
+          "stars": 3.3
+        },
         "TE": {
           "rank": 26,
           "stars": 1.6
         },
-        "WR": {
-          "rank": 15,
-          "stars": 3.3
+        "K": {
+          "rank": 22,
+          "stars": 2.7
+        },
+        "DST": {
+          "rank": 12,
+          "stars": 3.8
         }
       },
       "DET": {
-        "DST": {
-          "rank": 21,
-          "stars": 2.3
-        },
-        "K": {
-          "rank": 27,
-          "stars": 1.8
-        },
         "QB": {
           "rank": 11,
           "stars": 3.9
@@ -1851,24 +1839,24 @@
           "rank": 25,
           "stars": 2.0
         },
+        "WR": {
+          "rank": 9,
+          "stars": 4.2
+        },
         "TE": {
           "rank": 17,
           "stars": 3.0
         },
-        "WR": {
-          "rank": 9,
-          "stars": 4.2
+        "K": {
+          "rank": 27,
+          "stars": 1.8
+        },
+        "DST": {
+          "rank": 21,
+          "stars": 2.3
         }
       },
       "GB": {
-        "DST": {
-          "rank": 24,
-          "stars": 1.6
-        },
-        "K": {
-          "rank": 14,
-          "stars": 3.8
-        },
         "QB": {
           "rank": 27,
           "stars": 1.6
@@ -1877,24 +1865,24 @@
           "rank": 15,
           "stars": 3.1
         },
+        "WR": {
+          "rank": 23,
+          "stars": 2.1
+        },
         "TE": {
           "rank": 27,
           "stars": 1.4
         },
-        "WR": {
-          "rank": 23,
-          "stars": 2.1
+        "K": {
+          "rank": 14,
+          "stars": 3.8
+        },
+        "DST": {
+          "rank": 24,
+          "stars": 1.6
         }
       },
       "HOU": {
-        "DST": {
-          "rank": 22,
-          "stars": 2.1
-        },
-        "K": {
-          "rank": 32,
-          "stars": 1.0
-        },
         "QB": {
           "rank": 25,
           "stars": 1.9
@@ -1903,24 +1891,24 @@
           "rank": 9,
           "stars": 4.1
         },
+        "WR": {
+          "rank": 20,
+          "stars": 2.5
+        },
         "TE": {
           "rank": 29,
           "stars": 1.1
         },
-        "WR": {
-          "rank": 20,
-          "stars": 2.5
+        "K": {
+          "rank": 32,
+          "stars": 1.0
+        },
+        "DST": {
+          "rank": 22,
+          "stars": 2.1
         }
       },
       "IND": {
-        "DST": {
-          "rank": 8,
-          "stars": 4.3
-        },
-        "K": {
-          "rank": 19,
-          "stars": 2.9
-        },
         "QB": {
           "rank": 24,
           "stars": 2.2
@@ -1929,24 +1917,24 @@
           "rank": 16,
           "stars": 2.9
         },
+        "WR": {
+          "rank": 21,
+          "stars": 2.4
+        },
         "TE": {
           "rank": 12,
           "stars": 3.8
         },
-        "WR": {
-          "rank": 21,
-          "stars": 2.4
+        "K": {
+          "rank": 19,
+          "stars": 2.9
+        },
+        "DST": {
+          "rank": 8,
+          "stars": 4.3
         }
       },
       "JAX": {
-        "DST": {
-          "rank": 20,
-          "stars": 2.6
-        },
-        "K": {
-          "rank": 20,
-          "stars": 2.8
-        },
         "QB": {
           "rank": 10,
           "stars": 4.0
@@ -1955,24 +1943,24 @@
           "rank": 22,
           "stars": 2.3
         },
+        "WR": {
+          "rank": 18,
+          "stars": 2.8
+        },
         "TE": {
           "rank": 11,
           "stars": 3.9
         },
-        "WR": {
-          "rank": 18,
+        "K": {
+          "rank": 20,
           "stars": 2.8
+        },
+        "DST": {
+          "rank": 20,
+          "stars": 2.6
         }
       },
       "KC": {
-        "DST": {
-          "rank": 1,
-          "stars": 5.0
-        },
-        "K": {
-          "rank": 10,
-          "stars": 4.0
-        },
         "QB": {
           "rank": 17,
           "stars": 3.1
@@ -1981,24 +1969,24 @@
           "rank": 4,
           "stars": 4.5
         },
+        "WR": {
+          "rank": 1,
+          "stars": 5.0
+        },
         "TE": {
           "rank": 16,
           "stars": 3.2
         },
-        "WR": {
+        "K": {
+          "rank": 10,
+          "stars": 4.0
+        },
+        "DST": {
           "rank": 1,
           "stars": 5.0
         }
       },
       "LV": {
-        "DST": {
-          "rank": 3,
-          "stars": 5.0
-        },
-        "K": {
-          "rank": 11,
-          "stars": 4.0
-        },
         "QB": {
           "rank": 7,
           "stars": 4.3
@@ -2007,24 +1995,24 @@
           "rank": 8,
           "stars": 4.2
         },
+        "WR": {
+          "rank": 16,
+          "stars": 3.2
+        },
         "TE": {
           "rank": 3,
           "stars": 5.0
         },
-        "WR": {
-          "rank": 16,
-          "stars": 3.2
+        "K": {
+          "rank": 11,
+          "stars": 4.0
+        },
+        "DST": {
+          "rank": 3,
+          "stars": 5.0
         }
       },
       "LAC": {
-        "DST": {
-          "rank": 29,
-          "stars": 1.1
-        },
-        "K": {
-          "rank": 13,
-          "stars": 3.8
-        },
         "QB": {
           "rank": 29,
           "stars": 1.0
@@ -2032,25 +2020,25 @@
         "RB": {
           "rank": 30,
           "stars": 1.1
+        },
+        "WR": {
+          "rank": 30,
+          "stars": 1.0
         },
         "TE": {
           "rank": 25,
           "stars": 1.8
         },
-        "WR": {
-          "rank": 30,
-          "stars": 1.0
+        "K": {
+          "rank": 13,
+          "stars": 3.8
+        },
+        "DST": {
+          "rank": 29,
+          "stars": 1.1
         }
       },
       "LAR": {
-        "DST": {
-          "rank": 9,
-          "stars": 4.2
-        },
-        "K": {
-          "rank": 7,
-          "stars": 4.2
-        },
         "QB": {
           "rank": 26,
           "stars": 1.7
@@ -2059,24 +2047,24 @@
           "rank": 26,
           "stars": 1.7
         },
+        "WR": {
+          "rank": 24,
+          "stars": 1.9
+        },
         "TE": {
           "rank": 20,
           "stars": 2.5
         },
-        "WR": {
-          "rank": 24,
-          "stars": 1.9
+        "K": {
+          "rank": 7,
+          "stars": 4.2
+        },
+        "DST": {
+          "rank": 9,
+          "stars": 4.2
         }
       },
       "MIA": {
-        "DST": {
-          "rank": 28,
-          "stars": 1.2
-        },
-        "K": {
-          "rank": 17,
-          "stars": 3.0
-        },
         "QB": {
           "rank": 20,
           "stars": 3.1
@@ -2085,24 +2073,24 @@
           "rank": 12,
           "stars": 3.2
         },
+        "WR": {
+          "rank": 13,
+          "stars": 3.6
+        },
         "TE": {
           "rank": 28,
           "stars": 1.3
         },
-        "WR": {
-          "rank": 13,
-          "stars": 3.6
+        "K": {
+          "rank": 17,
+          "stars": 3.0
+        },
+        "DST": {
+          "rank": 28,
+          "stars": 1.2
         }
       },
       "MIN": {
-        "DST": {
-          "rank": 16,
-          "stars": 2.8
-        },
-        "K": {
-          "rank": 30,
-          "stars": 1.4
-        },
         "QB": {
           "rank": 21,
           "stars": 3.1
@@ -2111,24 +2099,24 @@
           "rank": 18,
           "stars": 2.9
         },
+        "WR": {
+          "rank": 19,
+          "stars": 2.7
+        },
         "TE": {
           "rank": 13,
           "stars": 3.6
         },
-        "WR": {
-          "rank": 19,
-          "stars": 2.7
+        "K": {
+          "rank": 30,
+          "stars": 1.4
+        },
+        "DST": {
+          "rank": 16,
+          "stars": 2.8
         }
       },
       "NE": {
-        "DST": {
-          "rank": 25,
-          "stars": 1.5
-        },
-        "K": {
-          "rank": 15,
-          "stars": 3.2
-        },
         "QB": {
           "rank": 14,
           "stars": 3.5
@@ -2137,24 +2125,24 @@
           "rank": 19,
           "stars": 2.9
         },
+        "WR": {
+          "rank": 17,
+          "stars": 3.0
+        },
         "TE": {
           "rank": 9,
           "stars": 4.2
         },
-        "WR": {
-          "rank": 17,
-          "stars": 3.0
+        "K": {
+          "rank": 15,
+          "stars": 3.2
+        },
+        "DST": {
+          "rank": 25,
+          "stars": 1.5
         }
       },
       "NO": {
-        "DST": {
-          "rank": 4,
-          "stars": 4.7
-        },
-        "K": {
-          "rank": 21,
-          "stars": 2.7
-        },
         "QB": {
           "rank": 19,
           "stars": 3.1
@@ -2163,24 +2151,24 @@
           "rank": 5,
           "stars": 4.3
         },
+        "WR": {
+          "rank": 8,
+          "stars": 4.4
+        },
         "TE": {
           "rank": 15,
           "stars": 3.3
         },
-        "WR": {
-          "rank": 8,
-          "stars": 4.4
+        "K": {
+          "rank": 21,
+          "stars": 2.7
+        },
+        "DST": {
+          "rank": 4,
+          "stars": 4.7
         }
       },
       "NYG": {
-        "DST": {
-          "rank": 27,
-          "stars": 1.2
-        },
-        "K": {
-          "rank": 3,
-          "stars": 4.6
-        },
         "QB": {
           "rank": 5,
           "stars": 4.6
@@ -2189,24 +2177,24 @@
           "rank": 2,
           "stars": 5.0
         },
+        "WR": {
+          "rank": 2,
+          "stars": 5.0
+        },
         "TE": {
           "rank": 24,
           "stars": 1.9
         },
-        "WR": {
-          "rank": 2,
-          "stars": 5.0
+        "K": {
+          "rank": 3,
+          "stars": 4.6
+        },
+        "DST": {
+          "rank": 27,
+          "stars": 1.2
         }
       },
       "NYJ": {
-        "DST": {
-          "rank": 6,
-          "stars": 4.7
-        },
-        "K": {
-          "rank": 29,
-          "stars": 1.6
-        },
         "QB": {
           "rank": 31,
           "stars": 1.0
@@ -2215,24 +2203,24 @@
           "rank": 27,
           "stars": 1.5
         },
+        "WR": {
+          "rank": 32,
+          "stars": 1.0
+        },
         "TE": {
           "rank": 22,
           "stars": 2.2
         },
-        "WR": {
-          "rank": 32,
-          "stars": 1.0
+        "K": {
+          "rank": 29,
+          "stars": 1.6
+        },
+        "DST": {
+          "rank": 6,
+          "stars": 4.7
         }
       },
       "PHI": {
-        "DST": {
-          "rank": 26,
-          "stars": 1.3
-        },
-        "K": {
-          "rank": 18,
-          "stars": 3.0
-        },
         "QB": {
           "rank": 15,
           "stars": 3.4
@@ -2241,24 +2229,24 @@
           "rank": 28,
           "stars": 1.3
         },
+        "WR": {
+          "rank": 5,
+          "stars": 4.9
+        },
         "TE": {
           "rank": 18,
           "stars": 2.8
         },
-        "WR": {
-          "rank": 5,
-          "stars": 4.9
+        "K": {
+          "rank": 18,
+          "stars": 3.0
+        },
+        "DST": {
+          "rank": 26,
+          "stars": 1.3
         }
       },
       "PIT": {
-        "DST": {
-          "rank": 15,
-          "stars": 3.0
-        },
-        "K": {
-          "rank": 4,
-          "stars": 4.4
-        },
         "QB": {
           "rank": 3,
           "stars": 4.8
@@ -2267,24 +2255,24 @@
           "rank": 11,
           "stars": 3.7
         },
+        "WR": {
+          "rank": 3,
+          "stars": 5.0
+        },
         "TE": {
           "rank": 14,
           "stars": 3.5
         },
-        "WR": {
-          "rank": 3,
-          "stars": 5.0
+        "K": {
+          "rank": 4,
+          "stars": 4.4
+        },
+        "DST": {
+          "rank": 15,
+          "stars": 3.0
         }
       },
       "SF": {
-        "DST": {
-          "rank": 7,
-          "stars": 4.4
-        },
-        "K": {
-          "rank": 2,
-          "stars": 4.7
-        },
         "QB": {
           "rank": 8,
           "stars": 4.2
@@ -2293,24 +2281,24 @@
           "rank": 13,
           "stars": 3.2
         },
+        "WR": {
+          "rank": 11,
+          "stars": 3.9
+        },
         "TE": {
           "rank": 19,
           "stars": 2.7
         },
-        "WR": {
-          "rank": 11,
-          "stars": 3.9
+        "K": {
+          "rank": 2,
+          "stars": 4.7
+        },
+        "DST": {
+          "rank": 7,
+          "stars": 4.4
         }
       },
       "SEA": {
-        "DST": {
-          "rank": 23,
-          "stars": 2.0
-        },
-        "K": {
-          "rank": 24,
-          "stars": 2.4
-        },
         "QB": {
           "rank": 12,
           "stars": 3.6
@@ -2319,24 +2307,24 @@
           "rank": 3,
           "stars": 4.7
         },
+        "WR": {
+          "rank": 27,
+          "stars": 1.4
+        },
         "TE": {
           "rank": 10,
           "stars": 4.1
         },
-        "WR": {
-          "rank": 27,
-          "stars": 1.4
+        "K": {
+          "rank": 24,
+          "stars": 2.4
+        },
+        "DST": {
+          "rank": 23,
+          "stars": 2.0
         }
       },
       "TB": {
-        "DST": {
-          "rank": 18,
-          "stars": 2.7
-        },
-        "K": {
-          "rank": 6,
-          "stars": 4.2
-        },
         "QB": {
           "rank": 28,
           "stars": 1.5
@@ -2345,24 +2333,24 @@
           "rank": 32,
           "stars": 1.0
         },
+        "WR": {
+          "rank": 29,
+          "stars": 1.1
+        },
         "TE": {
           "rank": 31,
           "stars": 1.0
         },
-        "WR": {
-          "rank": 29,
-          "stars": 1.1
+        "K": {
+          "rank": 6,
+          "stars": 4.2
+        },
+        "DST": {
+          "rank": 18,
+          "stars": 2.7
         }
       },
       "TEN": {
-        "DST": {
-          "rank": 14,
-          "stars": 3.4
-        },
-        "K": {
-          "rank": 9,
-          "stars": 4.1
-        },
         "QB": {
           "rank": 32,
           "stars": 1.0
@@ -2371,24 +2359,24 @@
           "rank": 20,
           "stars": 2.6
         },
+        "WR": {
+          "rank": 25,
+          "stars": 1.8
+        },
         "TE": {
           "rank": 32,
           "stars": 1.0
         },
-        "WR": {
-          "rank": 25,
-          "stars": 1.8
+        "K": {
+          "rank": 9,
+          "stars": 4.1
+        },
+        "DST": {
+          "rank": 14,
+          "stars": 3.4
         }
       },
       "WSH": {
-        "DST": {
-          "rank": 31,
-          "stars": 1.0
-        },
-        "K": {
-          "rank": 23,
-          "stars": 2.6
-        },
         "QB": {
           "rank": 23,
           "stars": 2.5
@@ -2397,13 +2385,21 @@
           "rank": 31,
           "stars": 1.0
         },
+        "WR": {
+          "rank": 10,
+          "stars": 4.1
+        },
         "TE": {
           "rank": 23,
           "stars": 2.1
         },
-        "WR": {
-          "rank": 10,
-          "stars": 4.1
+        "K": {
+          "rank": 23,
+          "stars": 2.6
+        },
+        "DST": {
+          "rank": 31,
+          "stars": 1.0
         }
       }
     }
